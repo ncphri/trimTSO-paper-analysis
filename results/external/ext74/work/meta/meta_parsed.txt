@@ -1,0 +1,43 @@
+SRX: ('SRX35412088', '100s_ONT') | lib: 100s_ONT | plat: MinION | layout: SINGLE
+  title: Metagenomic RNA sequencing of rotavirus A: stool sample from hospitalized child, Bolivia (Nanopore)
+  desc: Libraries prepared from stool RNA using Oxford Nanopore RLB-PCR-Barcoding kit with RT-9N priming, template switching, PCR barcoding, and SPRI bead clean-up. Sequenced on MinION.
+  sub: ('Unidad de Virus y Bacterias', 'Instituto de Biologia Molecular y Biotecnologia') | dates: []
+
+SRX: ('SRX35419753', '13s_ONT') | lib: 13s_ONT | plat: MinION | layout: SINGLE
+  title: 13s_Metagenomic RNA sequencing of rotavirus A: stool sample from hospitalized child, Bolivia (Nanopore)
+  desc: Libraries prepared from stool RNA using Oxford Nanopore RLB-PCR-Barcoding kit with RT-9N priming, template switching, PCR barcoding, and SPRI bead clean-up. Sequenced on MinION.
+  sub: ('Unidad de Virus y Bacterias', 'Instituto de Biologia Molecular y Biotecnologia') | dates: []
+
+SRX: ('SRX35412087', '100s_I') | lib: 100s_I | plat: Illumina NovaSeq X | layout: PAIRED
+  title: Metagenomic RNA sequencing of rotavirus A: stool sample from hospitalized child, Bolivia (Illumina)
+  desc: Libraries prepared from stool RNA using NEBNext Ultra II RNA kit with DNase I treatment, rRNA depletion (FastSelect), random priming, cDNA synthesis, adapter ligation, and PCR amplification. Sequenced on Illumina NovaSeq X.
+  sub: ('Unidad de Virus y Bacterias', 'Instituto de Biologia Molecular y Biotecnologia') | dates: []
+
+SRX: ('SRX35419750', '13s_I') | lib: 13s_I | plat: Illumina NovaSeq X | layout: PAIRED
+  title: 13s_Metagenomic RNA sequencing of rotavirus A: stool sample from hospitalized child, Bolivia (Illumina)
+  desc: Libraries prepared from stool RNA using NEBNext Ultra II RNA kit with DNase I treatment, rRNA depletion (FastSelect), random priming, cDNA synthesis, adapter ligation, and PCR amplification. Sequenced on Illumina NovaSeq X.
+  sub: ('Unidad de Virus y Bacterias', 'Instituto de Biologia Molecular y Biotecnologia') | dates: []
+
+=== BIOSAMPLE ===
+BioSample: ?
+    strain = RVA/Human-wt/BOL/11-EALA100sIBMB/2023/G12P[6]
+    isolate = 11-EALA100sIBMB
+    collected_by = UMSA-IBMB
+    collection_date = 2023-11-01
+    geo_loc_name = Bolivia: La Paz, El Alto
+    host = Homo sapiens
+    host_disease = Acute gastroenteritis
+    isolation_source = stool
+    lat_lon = missing
+    Title: Pathogen: clinical or host-associated sample from Human rotavirus A
+BioSample: ?
+    strain = RVA/Human-wt/BOL/08-BNMI13sIBMB/2023/G9P[4]
+    isolate = 08-BNMI13sIBMB
+    collected_by = UMSA-IBMB
+    collection_date = 2023-08-16
+    geo_loc_name = Bolivia: Beni, Trinidad
+    host = Homo sapiens
+    host_disease = Acute gastroenteritis
+    isolation_source = stool
+    lat_lon = missing
+    Title: Pathogen: clinical or host-associated sample from Human rotavirus A

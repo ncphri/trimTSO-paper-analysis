@@ -1,0 +1,5 @@
+step	sample	sec	rc
+trim_trimTSO	S20260277-N_S1	7	0
+trim_trimTSO (RLB window)	S20260277-N_S1	8	0
+trim_trimTSO	S20260283-T_S7	6	0
+trim_trimTSO (RLB window)	S20260283-T_S7	5	0

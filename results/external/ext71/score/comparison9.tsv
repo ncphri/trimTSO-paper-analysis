@@ -1,0 +1,57 @@
+sample	basis	arm	RLBwin_R1	RLBwin_R2	ourwin_R1	ourwin_R2	src
+EXT_HCM31	full	none	9.46	9.20	0.00	0.00	70
+EXT_HCM31	full	trimTSO	9.61	9.36	0.00	0.00	70
+EXT_HCM31	full	trimTSO (RLB window)	0.01	0.01	0.00	0.00	70
+EXT_HCM31	full	trimTSO (NEB control)	9.61	9.36	0.00	0.00	70
+EXT_HCM31	full	x10	9.46	9.20	0.00	0.00	70
+EXT_HCM31	full	x11	9.46	9.20	0.00	0.00	70
+EXT_HCM31	full	x10_RLB	1.76	1.55	0.00	0.00	71
+EXT_HCM31	full	x11_RLB	0.22	0.20	0.00	0.00	71
+EXT_HCM107	sub1m	none	8.69	8.94	0.00	0.00	70
+EXT_HCM107	sub1m	trimTSO	9.41	9.57	0.00	0.00	70
+EXT_HCM107	sub1m	trimTSO (RLB window)	0.03	0.03	0.00	0.00	70
+EXT_HCM107	sub1m	trimTSO (NEB control)	not run	not run	not run	not run	-
+EXT_HCM107	sub1m	x10	8.69	8.94	0.00	0.00	70
+EXT_HCM107	sub1m	x11	8.69	8.94	0.00	0.00	71
+EXT_HCM107	sub1m	x10_RLB	1.88	1.98	0.00	0.00	71
+EXT_HCM107	sub1m	x11_RLB	0.29	0.28	0.00	0.00	71
+EXT_HCM11	sub1m	none	5.34	5.31	0.00	0.00	70
+EXT_HCM11	sub1m	trimTSO	6.06	5.97	0.00	0.00	70
+EXT_HCM11	sub1m	trimTSO (RLB window)	0.01	0.01	0.00	0.00	70
+EXT_HCM11	sub1m	trimTSO (NEB control)	not run	not run	not run	not run	-
+EXT_HCM11	sub1m	x10	5.34	5.31	0.00	0.00	70
+EXT_HCM11	sub1m	x11	5.34	5.31	0.00	0.00	71
+EXT_HCM11	sub1m	x10_RLB	1.32	1.32	0.00	0.00	71
+EXT_HCM11	sub1m	x11_RLB	0.17	0.16	0.00	0.00	71
+EXT_RVA100s	full	none	48.86	48.86	0.03	0.03	70
+EXT_RVA100s	full	trimTSO	48.86	48.86	0.01	0.01	70
+EXT_RVA100s	full	trimTSO (RLB window)	0.13	0.13	0.03	0.03	70
+EXT_RVA100s	full	trimTSO (NEB control)	48.85	48.85	0.01	0.01	70
+EXT_RVA100s	full	x10	48.86	48.86	0.03	0.03	70
+EXT_RVA100s	full	x11	48.86	48.86	0.02	0.02	70
+EXT_RVA100s	full	x10_RLB	0.27	0.27	0.03	0.03	71
+EXT_RVA100s	full	x11_RLB	0.49	0.49	0.03	0.03	71
+EXT_RVA13s	full	none	46.03	46.03	0.02	0.02	70
+EXT_RVA13s	full	trimTSO	46.03	46.03	0.00	0.00	70
+EXT_RVA13s	full	trimTSO (RLB window)	0.15	0.15	0.02	0.02	70
+EXT_RVA13s	full	trimTSO (NEB control)	not run	not run	not run	not run	-
+EXT_RVA13s	full	x10	46.03	46.03	0.02	0.02	70
+EXT_RVA13s	full	x11	46.03	46.03	0.02	0.02	70
+EXT_RVA13s	full	x10_RLB	0.28	0.28	0.02	0.02	71
+EXT_RVA13s	full	x11_RLB	0.47	0.47	0.02	0.02	71
+CTRL_100sI	sub1m	none	0.00	0.00	0.00	0.00	70
+CTRL_100sI	sub1m	trimTSO	0.00	0.00	0.00	0.00	70
+CTRL_100sI	sub1m	trimTSO (RLB window)	0.00	0.00	0.00	0.00	70
+CTRL_100sI	sub1m	trimTSO (NEB control)	not run	not run	not run	not run	-
+CTRL_100sI	sub1m	x10	0.00	0.00	0.00	0.00	70
+CTRL_100sI	sub1m	x11	0.00	0.00	0.00	0.00	71
+CTRL_100sI	sub1m	x10_RLB	0.00	0.00	0.00	0.00	71
+CTRL_100sI	sub1m	x11_RLB	0.00	0.00	0.00	0.00	71
+CTRL_13sI	sub1m	none	0.00	0.00	0.00	0.00	70
+CTRL_13sI	sub1m	trimTSO	0.00	0.00	0.00	0.00	70
+CTRL_13sI	sub1m	trimTSO (RLB window)	0.00	0.00	0.00	0.00	70
+CTRL_13sI	sub1m	trimTSO (NEB control)	not run	not run	not run	not run	-
+CTRL_13sI	sub1m	x10	0.00	0.00	0.00	0.00	70
+CTRL_13sI	sub1m	x11	0.00	0.00	0.00	0.00	71
+CTRL_13sI	sub1m	x10_RLB	0.00	0.00	0.00	0.00	71
+CTRL_13sI	sub1m	x11_RLB	0.00	0.00	0.00	0.00	71

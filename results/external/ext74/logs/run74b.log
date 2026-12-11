@@ -1,0 +1,133 @@
+[2026-12-10 09:13:05] trim_x10_RLB cand482 rc=0
+[2026-12-10 09:13:05] trim_x10_RLB cand493 rc=0
+[2026-12-10 09:13:08] trim_x10_RLB EXT_RVA100s rc=0
+[2026-12-10 09:13:09] trim_x10_RLB EXT_RVA13s rc=0
+Configuration:
+Input file 1: rawin74/SRR41463482.fastq.gz
+Output file 1: work74b/cand482/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: rawin74/SRR40853910.fastq.gz
+Output file 1: work74b/EXT_RVA100s/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: rawin74/SRR41463493.fastq.gz
+Output file 1: work74b/cand493/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: rawin74/SRR40863182.fastq.gz
+Output file 1: work74b/EXT_RVA13s/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Processed 30749 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	2619
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	7
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	204
+----------------------------------------
+Total trimmed reads: 2830
+Trimming statistics written to: work74b/cand482/t1_trimming_stats.txt
+
+Processed 47581 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	8959
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	4
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	847
+----------------------------------------
+Total trimmed reads: 9810
+Trimming statistics written to: work74b/cand493/t1_trimming_stats.txt
+
+Processed 210565 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	152329
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	12
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	5937
+----------------------------------------
+Total trimmed reads: 158278
+Trimming statistics written to: work74b/EXT_RVA100s/t1_trimming_stats.txt
+
+Processed 233829 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	155108
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	21
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	5263
+----------------------------------------
+Total trimmed reads: 160392
+Trimming statistics written to: work74b/EXT_RVA13s/t1_trimming_stats.txt
+[2026-12-10 09:13:18] trim_trimTSO_RLB cand493 rc=0
+[2026-12-10 09:13:19] trim_trimTSO_RLB cand482 rc=0
+[2026-12-10 09:13:34] trim_trimTSO_RLB EXT_RVA100s rc=0
+[2026-12-10 09:13:39] trim_trimTSO_RLB EXT_RVA13s rc=0
+[2026-12-10 09:14:18] score74b cand493 rc=0
+[2026-12-10 09:14:54] score74b cand482 rc=0
+[2026-12-10 09:17:33] score74b EXT_RVA100s rc=0
+[2026-12-10 09:20:57] score74b EXT_RVA13s rc=0
+[2026-12-10 09:20:57] DRV74B_ALL_DONE

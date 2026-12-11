@@ -1,0 +1,31 @@
+ext65 — 人配列の除去（hisat2）＋ kraken2 真核除去（internal evaluation record (2026-12-09)）
+実行日 2026-12-09（JST）. 書き込み = work/ext65/ のみ. md5 ベースライン（raw 32 ファイル）pre/post 一致（BASELINE_RC=0）.
+
+== 方法 ==
+入力 = 論文用 16 ライブラリーの生リード（トリミング前 raw・/home/ngsuser/Documents/{230327,261014,261029}Fastq・読み取りのみ）
+[1] hisat2 2.2.1（conda env metagenome_virus-assembly）
+    index = 既存 /home/ngsuser/DB/HISAT2/human/human_hisat2 = GRCh38（Ensembl primary chr1-22+X+Y+MT・25 配列）
+    注意: index は HISAT2 2.2.2 でビルド済み・実行 2.2.1（互換警告あり・動作正常・全ログに警告記録）
+    cmd: hisat2 -p 16 -x human_hisat2 -1 R1 -2 R2 --no-unal -S - | awk mapped QNAME -> sort -u
+    ペア単位除去（片方 mate マップならペアごと除去・指示）= scripts/fastq_filter_excl.py（R1/R2 名前対応全行検証）
+[2] kraken2 2.1.3・DB k2_pluspf_20260226（k=35 l=31）
+    cmd: kraken2 --db k2_pluspf_20260226 --paired --confidence 0.05 --threads 4 --memory-mapping（本番レシピ verbatim＝ext25/31/40/47）
+    真核判定 = 出力 1 行/ペア（paired モード＝mate 統合判定）・flag=C かつ taxid ∈ Eukaryota(2759) 子孫集合（nodes.dmp 展開）でペア除去
+    mate 別分類数（情報値）= 連結行 |:| 分割・各 mate の分類済み塩基過半が真核系 taxid（scripts/k2_euk_pairs.py）
+    report の R2/2759 分類数 = ペア除去数 全 16 一致（out/report_euk_crosscheck.tsv）
+
+== 結果（合計・ペア）==
+raw 10,252,760 -> 人除去 3,779,991（36.87%）-> 6,472,769 -> 真核除去 952,349（9.29%）-> 最終残存 5,520,420（53.84%）
+ライブラリー別表 = out/stage_table.tsv（raw/人除去/人除去率/mate別真核/真核除去/最終残存/整合チェック全 OK）
+
+== 所在 ==
+scripts/ run_stage1.sh run_stage2.sh fastq_filter_excl.py k2_euk_pairs.py make_table.py
+ht2/    <S>.mapped_names（ヒト除去ペア名）・<S>_R{1,2}.clean.fastq.gz（中間・非ヒトペア）・<S>.filter_stats.tsv
+k2/     <S>.kraken_out.txt <S>.report.txt <S>.euk_names.txt <S>.euk_stats.tsv ×16
+final/  <S>_R{1,2}.pub.fastq.gz ×32（公開データ＝ヒト+真核除去済み・gzip・ペア）
+out/    stage_table.tsv baseline_raw_pre.md5 baseline_post_check.txt md5_ht2clean.txt md5_final_pub.txt
+        report_euk_crosscheck.tsv versions.txt stage1_rc.tsv stage2_rc.tsv（全 rc=0・stage1 2152s/stage2 2048s）
+logs/   ht2_<S>.log（hisat2 サマリ）・k2_<S>.log・filter/euk/finalfilter ログ・stage1.out・stage2.out
+
+注意 = /tmp 配下は揮発性（再起動で消失）. 除去後データでの主要結果再計算 = ext66（別タスク）.
+永続 raw の md5 不変確認済み. 生リードの raw 名単独ファイルは out/baseline_raw_pre.md5 に絶対パス+md5 で記録.

@@ -1,0 +1,8 @@
+out/EXT_RVA100s_trimTSO_RLB_R1.fastq.gz: OK
+out/EXT_RVA13s_trimTSO_RLB_R1.fastq.gz: OK
+out/EXT_HCM31_trimTSO_RLB_R1.fastq.gz: OK
+out/EXT_HCM31_trimTSO_RLB_R2.fastq.gz: OK
+out/EXT_HCM107_trimTSO_RLB_R1.fastq.gz: OK
+out/EXT_HCM107_trimTSO_RLB_R2.fastq.gz: OK
+out/EXT_HCM11_trimTSO_RLB_R1.fastq.gz: OK
+out/EXT_HCM11_trimTSO_RLB_R2.fastq.gz: OK

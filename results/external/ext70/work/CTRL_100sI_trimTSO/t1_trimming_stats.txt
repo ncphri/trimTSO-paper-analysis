@@ -1,0 +1,7 @@
+Adapter_Name	Sequence	Trimmed_Reads
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	39
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	26
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+Total	All_Adapters	65
+mate_passthrough	0
+pair_dropped_both_short	0

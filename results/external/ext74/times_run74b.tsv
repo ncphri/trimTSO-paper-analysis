@@ -1,0 +1,13 @@
+step	sample	sec	rc
+trim_x10_RLB	cand482	1	0
+trim_x10_RLB	cand493	1	0
+trim_x10_RLB	EXT_RVA100s	4	0
+trim_x10_RLB	EXT_RVA13s	5	0
+trim_trimTSO (RLB window)	cand493	9	0
+trim_trimTSO (RLB window)	cand482	10	0
+trim_trimTSO (RLB window)	EXT_RVA100s	25	0
+trim_trimTSO (RLB window)	EXT_RVA13s	30	0
+score74b	cand493	39	0
+score74b	cand482	35	0
+score74b	EXT_RVA100s	159	0
+score74b	EXT_RVA13s	204	0

@@ -1,0 +1,290 @@
+Configuration:
+Input file 1: /home/ngsuser/Documents/230327Fastq/20220010_S2_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/230327Fastq/20220010_S2_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/20220010_S2/t2.fastq
+Single output: work/ext70/intern/work/20220010_S2/ts.fastq
+Output file 1: work/ext70/intern/work/20220010_S2/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 400000 reads
+Processed 800000 reads
+Processed 1012619 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	123
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	403
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	2
+----------------------------------------
+Total trimmed reads: 528
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/20220010_S2/t1_trimming_stats.txt
+[2026-12-09 22:34:08] trim_trimTSO_RLB 20220010_S2 rc=0 sec=14
+[2026-12-09 22:35:09] MOVED 20220010_S2
+Configuration:
+Input file 1: /home/ngsuser/Documents/230327Fastq/20220011_S3_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/230327Fastq/20220011_S3_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/20220011_S3/t2.fastq
+Single output: work/ext70/intern/work/20220011_S3/ts.fastq
+Output file 1: work/ext70/intern/work/20220011_S3/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 400000 reads
+Processed 800000 reads
+Processed 1200000 reads
+Processed 1228811 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	129
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	432
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	3
+----------------------------------------
+Total trimmed reads: 564
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/20220011_S3/t1_trimming_stats.txt
+[2026-12-09 22:35:26] trim_trimTSO_RLB 20220011_S3 rc=0 sec=17
+[2026-12-09 22:36:35] MOVED 20220011_S3
+Configuration:
+Input file 1: /home/ngsuser/Documents/230327Fastq/20220012_S4_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/230327Fastq/20220012_S4_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/20220012_S4/t2.fastq
+Single output: work/ext70/intern/work/20220012_S4/ts.fastq
+Output file 1: work/ext70/intern/work/20220012_S4/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 400000 reads
+Processed 800000 reads
+Processed 1034268 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	126
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	452
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	6
+----------------------------------------
+Total trimmed reads: 584
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/20220012_S4/t1_trimming_stats.txt
+[2026-12-09 22:36:50] trim_trimTSO_RLB 20220012_S4 rc=0 sec=15
+[2026-12-09 22:37:53] MOVED 20220012_S4
+RUN_EB1129_DONE
+[2026-12-09 22:43:01] EBRLB 20220010_S2 rc=0
+RUN_EB1129_DONE
+[2026-12-09 22:48:01] EBOUR 20220010_S2 rc=0
+Configuration:
+Input file 1: /home/ngsuser/Documents/261029Fastq/S20260277-N_S1_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/261029Fastq/S20260277-N_S1_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/S20260277-N_S1_trimTSO/t2.fastq
+Single output: work/ext70/intern/work/S20260277-N_S1_trimTSO/ts.fastq
+Output file 1: work/ext70/intern/work/S20260277-N_S1_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 311215 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	351549
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	142
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	27183
+----------------------------------------
+Total trimmed reads: 378874
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/S20260277-N_S1_trimTSO/t1_trimming_stats.txt
+[2026-12-09 22:50:51] trim_trimTSO S20260277-N_S1 rc=0 sec=7
+RUN_EB1129_DONE
+Configuration:
+Input file 1: /home/ngsuser/Documents/261029Fastq/S20260277-N_S1_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/261029Fastq/S20260277-N_S1_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/S20260277-N_S1_trimTSO_RLB/t2.fastq
+Single output: work/ext70/intern/work/S20260277-N_S1_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/intern/work/S20260277-N_S1_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 311215 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	268
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	197
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	21
+----------------------------------------
+Total trimmed reads: 486
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/S20260277-N_S1_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 22:51:41] trim_trimTSO_RLB S20260277-N_S1 rc=0 sec=8
+RUN_EB1129_DONE
+[2026-12-09 22:54:52] EBOUR S20260277-N_S1 rc=0
+RUN_EB1129_DONE
+[2026-12-09 22:57:49] EBRLB S20260277-N_S1 rc=0
+Configuration:
+Input file 1: /home/ngsuser/Documents/261029Fastq/S20260283-T_S7_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/261029Fastq/S20260283-T_S7_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/S20260283-T_S7_trimTSO/t2.fastq
+Single output: work/ext70/intern/work/S20260283-T_S7_trimTSO/ts.fastq
+Output file 1: work/ext70/intern/work/S20260283-T_S7_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 221956 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	250878
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	240
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	18361
+----------------------------------------
+Total trimmed reads: 269479
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/S20260283-T_S7_trimTSO/t1_trimming_stats.txt
+[2026-12-09 22:57:55] trim_trimTSO S20260283-T_S7 rc=0 sec=6
+Configuration:
+Input file 1: /home/ngsuser/Documents/261029Fastq/S20260283-T_S7_L001_R1_001.fastq.gz
+Input file 2: /home/ngsuser/Documents/261029Fastq/S20260283-T_S7_L001_R2_001.fastq.gz
+Output file 2: work/ext70/intern/work/S20260283-T_S7_trimTSO_RLB/t2.fastq
+Single output: work/ext70/intern/work/S20260283-T_S7_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/intern/work/S20260283-T_S7_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Warning: read names do not correspond between -i and -I; falling back to positional pairing.
+
+Processed 221956 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	209
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	219
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	3
+----------------------------------------
+Total trimmed reads: 431
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/intern/work/S20260283-T_S7_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 22:58:30] trim_trimTSO_RLB S20260283-T_S7 rc=0 sec=5
+RUN_EB1129_DONE
+[2026-12-09 23:00:48] EBOUR S20260283-T_S7 rc=0
+RUN_EB1129_DONE
+[2026-12-09 23:02:54] EBRLB S20260283-T_S7 rc=0
+INTERN29_DONE

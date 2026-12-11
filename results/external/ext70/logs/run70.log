@@ -1,0 +1,1650 @@
+[2026-12-09 21:03:43] PHASE_B_START
+Detecting adapter sequence for read1...
+Detecting adapter sequence for read1...
+Read1 before filtering:
+total reads: 1550576
+total bases: 190684283
+Q20 bases: 185983959(97.535%)
+Q30 bases: 174656029(91.5943%)
+
+Read2 before filtering:
+total reads: 1550576
+total bases: 191424462
+Q20 bases: 185572649(96.943%)
+Q30 bases: 173609320(90.6934%)
+
+Read1 after filtering:
+total reads: 1278904
+total bases: 156544091
+Q20 bases: 156098055(99.7151%)
+Q30 bases: 152602601(97.4822%)
+
+Read2 after filtering:
+total reads: 1278904
+total bases: 156543292
+Q20 bases: 156149059(99.7482%)
+Q30 bases: 153433196(98.0133%)
+
+Filtering result:
+reads passed filter: 2557808
+reads failed due to low quality: 281834
+reads failed due to too many N: 0
+reads failed due to too short: 220380
+reads failed due to low complexity: 41130
+reads with adapter trimmed: 164404
+bases trimmed due to adapters: 6254739
+
+Duplication rate: 26.3969%
+
+Insert size peak (evaluated by paired-end reads): 73
+
+JSON report: fp_in/EXT_HCM31_fastp.json
+HTML report: fp_in/EXT_HCM31_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR41469199_1.fastq -I raw/SRR41469199_2.fastq -o fp_in/EXT_HCM31_fp_R1.fastq.gz -O fp_in/EXT_HCM31_fp_R2.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/EXT_HCM31_fastp.html -j fp_in/EXT_HCM31_fastp.json 
+fastp v0.23.2, time used: 64 seconds
+[2026-12-09 21:04:47] fastp EXT_HCM31 rc=0 sec=64
+Read1 before filtering:
+total reads: 1646283
+total bases: 204979739
+Q20 bases: 192248662(93.7891%)
+Q30 bases: 189121481(92.2635%)
+
+Read2 before filtering:
+total reads: 1646283
+total bases: 206041129
+Q20 bases: 183739985(89.1764%)
+Q30 bases: 179200728(86.9733%)
+
+Read1 after filtering:
+total reads: 1345350
+total bases: 166034406
+Q20 bases: 162040981(97.5948%)
+Q30 bases: 160931078(96.9263%)
+
+Read2 after filtering:
+total reads: 1345350
+total bases: 163927720
+Q20 bases: 156851694(95.6834%)
+Q30 bases: 155176283(94.6614%)
+
+Filtering result:
+reads passed filter: 2690700
+reads failed due to low quality: 487874
+reads failed due to too many N: 18
+reads failed due to too short: 112620
+reads failed due to low complexity: 1354
+reads with adapter trimmed: 309054
+bases trimmed due to adapters: 595272
+
+Duplication rate: 28.9355%
+
+Insert size peak (evaluated by paired-end reads): 127
+
+JSON report: fp_in/EXT_HCM11_fastp.json
+HTML report: fp_in/EXT_HCM11_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR41469201_1.fastq -I raw/SRR41469201_2.fastq -o fp_in/EXT_HCM11_fp_R1.fastq.gz -O fp_in/EXT_HCM11_fp_R2.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/EXT_HCM11_fastp.html -j fp_in/EXT_HCM11_fastp.json 
+fastp v0.23.2, time used: 69 seconds
+[2026-12-09 21:04:53] fastp EXT_HCM11 rc=0 sec=70
+Read1 before filtering:
+total reads: 2046067
+total bases: 254664928
+Q20 bases: 238506933(93.6552%)
+Q30 bases: 233390674(91.6462%)
+
+Read2 before filtering:
+total reads: 2046067
+total bases: 256202189
+Q20 bases: 234506940(91.532%)
+Q30 bases: 227669873(88.8634%)
+
+Read1 after filtering:
+total reads: 1741742
+total bases: 213911929
+Q20 bases: 208381904(97.4148%)
+Q30 bases: 206528255(96.5483%)
+
+Read2 after filtering:
+total reads: 1741742
+total bases: 211098929
+Q20 bases: 204357194(96.8064%)
+Q30 bases: 202038232(95.7078%)
+
+Filtering result:
+reads passed filter: 3483484
+reads failed due to low quality: 480082
+reads failed due to too many N: 24
+reads failed due to too short: 127248
+reads failed due to low complexity: 1296
+reads with adapter trimmed: 347782
+bases trimmed due to adapters: 906091
+
+Duplication rate: 24.948%
+
+Insert size peak (evaluated by paired-end reads): 104
+
+JSON report: fp_in/EXT_HCM107_fastp.json
+HTML report: fp_in/EXT_HCM107_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR41469200_1.fastq -I raw/SRR41469200_2.fastq -o fp_in/EXT_HCM107_fp_R1.fastq.gz -O fp_in/EXT_HCM107_fp_R2.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/EXT_HCM107_fastp.html -j fp_in/EXT_HCM107_fastp.json 
+fastp v0.23.2, time used: 79 seconds
+[2026-12-09 21:05:02] fastp EXT_HCM107 rc=0 sec=79
+No adapter detected for read1
+
+No adapter detected for read1
+
+Read1 before filtering:
+total reads: 233829
+total bases: 164544369
+Q20 bases: 137892566(83.8027%)
+Q30 bases: 114652592(69.6788%)
+
+Read1 after filtering:
+total reads: 126013
+total bases: 88287294
+Q20 bases: 81420068(92.2217%)
+Q30 bases: 73158607(82.8643%)
+
+Filtering result:
+reads passed filter: 126013
+reads failed due to low quality: 105430
+reads failed due to too many N: 0
+reads failed due to too short: 2385
+reads failed due to low complexity: 1
+reads with adapter trimmed: 0
+bases trimmed due to adapters: 0
+
+Duplication rate (may be overestimated since this is SE data): 0.0132576%
+
+JSON report: fp_in/EXT_RVA13s_fastp.json
+HTML report: fp_in/EXT_RVA13s_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR40863182.fastq -o fp_in/EXT_RVA13s_fp_R1.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/EXT_RVA13s_fastp.html -j fp_in/EXT_RVA13s_fastp.json 
+fastp v0.23.2, time used: 100 seconds
+[2026-12-09 21:05:23] fastp EXT_RVA13s rc=0 sec=100
+Read1 before filtering:
+total reads: 210565
+total bases: 120057577
+Q20 bases: 101469725(84.5176%)
+Q30 bases: 84700578(70.55%)
+
+Read1 after filtering:
+total reads: 122846
+total bases: 68680121
+Q20 bases: 63723451(92.783%)
+Q30 bases: 57477430(83.6886%)
+
+Filtering result:
+reads passed filter: 122846
+reads failed due to low quality: 84478
+reads failed due to too many N: 0
+reads failed due to too short: 3241
+reads failed due to low complexity: 0
+reads with adapter trimmed: 0
+bases trimmed due to adapters: 0
+
+Duplication rate (may be overestimated since this is SE data): 0.00807352%
+
+JSON report: fp_in/EXT_RVA100s_fastp.json
+HTML report: fp_in/EXT_RVA100s_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR40853910.fastq -o fp_in/EXT_RVA100s_fp_R1.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/EXT_RVA100s_fastp.html -j fp_in/EXT_RVA100s_fastp.json 
+fastp v0.23.2, time used: 103 seconds
+[2026-12-09 21:05:26] fastp EXT_RVA100s rc=0 sec=103
+Read1 before filtering:
+total reads: 4607823
+total bases: 691173450
+Q20 bases: 678817305(98.2123%)
+Q30 bases: 657902571(95.1863%)
+
+Read2 before filtering:
+total reads: 4607823
+total bases: 691173450
+Q20 bases: 681057828(98.5365%)
+Q30 bases: 655457957(94.8326%)
+
+Read1 after filtering:
+total reads: 4399252
+total bases: 575038725
+Q20 bases: 574001880(99.8197%)
+Q30 bases: 568013723(98.7783%)
+
+Read2 after filtering:
+total reads: 4399252
+total bases: 575086886
+Q20 bases: 573924760(99.7979%)
+Q30 bases: 568052726(98.7769%)
+
+Filtering result:
+reads passed filter: 8798504
+reads failed due to low quality: 256542
+reads failed due to too many N: 1534
+reads failed due to too short: 159066
+reads failed due to low complexity: 0
+reads with adapter trimmed: 4189554
+bases trimmed due to adapters: 158878617
+
+Duplication rate: 60.2898%
+
+Insert size peak (evaluated by paired-end reads): 210
+
+JSON report: fp_in/CTRL_13sI_fastp.json
+HTML report: fp_in/CTRL_13sI_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR40863185_1.fastq -I raw/SRR40863185_2.fastq -o fp_in/CTRL_13sI_fp_R1.fastq.gz -O fp_in/CTRL_13sI_fp_R2.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/CTRL_13sI_fastp.html -j fp_in/CTRL_13sI_fastp.json 
+fastp v0.23.2, time used: 129 seconds
+[2026-12-09 21:05:52] fastp CTRL_13sI rc=0 sec=129
+Read1 before filtering:
+total reads: 4767102
+total bases: 715065300
+Q20 bases: 700374336(97.9455%)
+Q30 bases: 677773214(94.7848%)
+
+Read2 before filtering:
+total reads: 4767102
+total bases: 715065300
+Q20 bases: 704568832(98.5321%)
+Q30 bases: 679530893(95.0306%)
+
+Read1 after filtering:
+total reads: 4544252
+total bases: 591428498
+Q20 bases: 590322400(99.813%)
+Q30 bases: 584184520(98.7752%)
+
+Read2 after filtering:
+total reads: 4544252
+total bases: 591447984
+Q20 bases: 590246320(99.7968%)
+Q30 bases: 584062156(98.7512%)
+
+Filtering result:
+reads passed filter: 9088504
+reads failed due to low quality: 262588
+reads failed due to too many N: 1612
+reads failed due to too short: 181500
+reads failed due to low complexity: 0
+reads with adapter trimmed: 4438114
+bases trimmed due to adapters: 169473579
+
+Duplication rate: 59.2819%
+
+Insert size peak (evaluated by paired-end reads): 101
+
+JSON report: fp_in/CTRL_100sI_fastp.json
+HTML report: fp_in/CTRL_100sI_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR40853911_1.fastq -I raw/SRR40853911_2.fastq -o fp_in/CTRL_100sI_fp_R1.fastq.gz -O fp_in/CTRL_100sI_fp_R2.fastq.gz --thread 6 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in/CTRL_100sI_fastp.html -j fp_in/CTRL_100sI_fastp.json 
+fastp v0.23.2, time used: 132 seconds
+[2026-12-09 21:05:55] fastp CTRL_100sI rc=0 sec=132
+[2026-12-09 21:05:55] PHASE_B_DONE
+FASTP_ALL_DONE
+[2026-12-09 21:07:28] PHASE_C1_START
+[2026-12-09 21:07:28] PHASE_C1_DONE
+BASE_ARMS_DONE
+[2026-12-09 21:10:12] PHASE_C1_START
+[2026-12-09 21:10:26] PHASE_C1_START
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM31_trimTSO/t2.fastq
+Single output: work/ext70/work/EXT_HCM31_trimTSO/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM31_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_100sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_100sI_trimTSO/t2.fastq
+Single output: work/ext70/work/CTRL_100sI_trimTSO/ts.fastq
+Output file 1: work/ext70/work/CTRL_100sI_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2H2.faCould not open adapter file: work/ext70/fa/TSO2H2.faConfiguration:
+Input file 1: work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM107_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM107_trimTSO/t2.fastq
+Single output: work/ext70/work/EXT_HCM107_trimTSO/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM107_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+
+
+Could not open adapter file: work/ext70/fa/TSO2H2.fa
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM11_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM11_trimTSO/t2.fastq
+Single output: work/ext70/work/EXT_HCM11_trimTSO/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM11_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2H2.fa
+[2026-12-09 21:10:26] trim_trimTSO CTRL_100sI rc=1 sec=0
+[2026-12-09 21:10:26] trim_trimTSO EXT_HCM31 rc=1 sec=0
+[2026-12-09 21:10:26] trim_trimTSO EXT_HCM107 rc=1 sec=0
+[2026-12-09 21:10:26] trim_trimTSO EXT_HCM11 rc=1 sec=0
+[2026-12-09 21:10:39] trim_x10 EXT_HCM31 rc=0 sec=13
+[2026-12-09 21:10:43] trim_x10 EXT_HCM11 rc=0 sec=17
+[2026-12-09 21:10:45] trim_x10 EXT_HCM107 rc=0 sec=19
+[2026-12-09 21:10:52] trim_x11 EXT_HCM31 rc=0 sec=13
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM31_E/t2.fastq
+Single output: work/ext70/work/EXT_HCM31_E/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM31_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:10:52] trim_E EXT_HCM31 rc=1 sec=0
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA100s_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2H2.fa
+[2026-12-09 21:10:52] trim_trimTSO EXT_RVA100s rc=1 sec=0
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA100s_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:10:52] trim_E EXT_RVA100s rc=1 sec=0
+[2026-12-09 21:10:56] trim_x10 EXT_RVA100s rc=0 sec=4
+[2026-12-09 21:10:58] trim_x11 EXT_HCM11 rc=0 sec=15
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM11_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM11_E/t2.fastq
+Single output: work/ext70/work/EXT_HCM11_E/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM11_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:10:58] trim_E EXT_HCM11 rc=1 sec=0
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_13sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_13sI_trimTSO/t2.fastq
+Single output: work/ext70/work/CTRL_13sI_trimTSO/ts.fastq
+Output file 1: work/ext70/work/CTRL_13sI_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2H2.fa
+[2026-12-09 21:10:58] trim_trimTSO CTRL_13sI rc=1 sec=0
+[2026-12-09 21:10:59] trim_x11 EXT_RVA100s rc=0 sec=3
+[2026-12-09 21:11:04] trim_x11 EXT_HCM107 rc=0 sec=19
+[2026-12-09 21:11:04] trim_x10 CTRL_100sI rc=0 sec=38
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM107_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM107_E/t2.fastq
+Single output: work/ext70/work/EXT_HCM107_E/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM107_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:11:04] trim_E EXT_HCM107 rc=1 sec=0
+[2026-12-09 21:11:20] trim_x10 CTRL_13sI rc=0 sec=22
+[2026-12-09 21:11:24] trim_x11 CTRL_100sI rc=0 sec=20
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_100sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_100sI_E/t2.fastq
+Single output: work/ext70/work/CTRL_100sI_E/ts.fastq
+Output file 1: work/ext70/work/CTRL_100sI_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:11:24] trim_E CTRL_100sI rc=1 sec=0
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA13s_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2H2.fa
+[2026-12-09 21:11:24] trim_trimTSO EXT_RVA13s rc=1 sec=0
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA13s_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:11:24] trim_E EXT_RVA13s rc=1 sec=0
+[2026-12-09 21:11:27] trim_x10 EXT_RVA13s rc=0 sec=3
+[2026-12-09 21:11:29] trim_x11 EXT_RVA13s rc=0 sec=2
+[2026-12-09 21:11:39] trim_x11 CTRL_13sI rc=0 sec=19
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_13sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_13sI_E/t2.fastq
+Single output: work/ext70/work/CTRL_13sI_E/ts.fastq
+Output file 1: work/ext70/work/CTRL_13sI_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Could not open adapter file: work/ext70/fa/TSO2.fa
+[2026-12-09 21:11:39] trim_E CTRL_13sI rc=1 sec=0
+[2026-12-09 21:11:39] PHASE_C1_DONE
+BASE_ARMS_DONE
+[2026-12-09 21:12:03] PHASE_C2_START
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA100s_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM107_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM107_trimTSO_RLB/t2.fastq
+Single output: work/ext70/work/EXT_HCM107_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM107_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM31_trimTSO_RLB/t2.fastq
+Single output: work/ext70/work/EXT_HCM31_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM31_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+Processing (records per chunk: 400000)...
+Processing (records per chunk: 400000)...
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA13s_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Processed 122846 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	80540
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	4
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	2022
+----------------------------------------
+Total trimmed reads: 82566
+Trimming statistics written to: work/ext70/work/EXT_RVA100s_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 21:12:05] trim_trimTSO_RLB EXT_RVA100s rc=0 sec=2
+
+Processed 126013 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	76531
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	10
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	1714
+----------------------------------------
+Total trimmed reads: 78255
+Trimming statistics written to: work/ext70/work/EXT_RVA13s_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 21:12:05] trim_trimTSO_RLB EXT_RVA13s rc=0 sec=2
+
+Processed 34 reads
+Processed 3 reads
+Processed 3 reads
+Processed 34 reads
+Processed 3 reads
+Processed 34 reads
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=227" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=67" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=231" was lost; writing it to single output.
+[2026-12-09 21:12:16] TRIM_MOVED EXT_RVA100s trimTSO_RLB
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA100s_trimTSO_NEB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperNEB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCAAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTTGCAATGATTAGC
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+[2026-12-09 21:12:18] TRIM_MOVED EXT_RVA13s trimTSO_RLB
+
+Processed 3 readsConfiguration:
+Input file 1: work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_100sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_100sI_trimTSO_RLB/t2.fastq
+Single output: work/ext70/work/CTRL_100sI_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/work/CTRL_100sI_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Processed 122846 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCAAGCAGTGGTATCAACGCAGAGTACATGGG	48
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTTGCAATGATTAGC	219
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 267
+Trimming statistics written to: work/ext70/work/EXT_RVA100s_trimTSO_NEB/t1_trimming_stats.txt
+[2026-12-09 21:12:18] trim_trimTSO_NEB EXT_RVA100s rc=0 sec=2
+
+Warning: mate of "@SRR41469200.4 M07332:118:000000000-K5WD8:1:1101:15948:1351 length=148" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.4 M07332:118:000000000-K5WD8:1:1101:15948:1351 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.7 M07332:118:000000000-K5WD8:1:1101:16495:1361 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.7 M07332:118:000000000-K5WD8:1:1101:16495:1361 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.8 M07332:118:000000000-K5WD8:1:1101:16339:1365 length=98" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.8 M07332:118:000000000-K5WD8:1:1101:16339:1365 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.12 M07332:118:000000000-K5WD8:1:1101:14842:1385 length=102" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.12 M07332:118:000000000-K5WD8:1:1101:14842:1385 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.14 M07332:118:000000000-K5WD8:1:1101:16006:1394 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.14 M07332:118:000000000-K5WD8:1:1101:16006:1394 length=150" was lost; writing it to single output.
+
+Processed 400000 reads
+Processed 800000 reads[2026-12-09 21:12:30] TRIM_MOVED EXT_RVA100s trimTSO_NEB
+
+Processed 1200000 reads
+Processed 1600000 reads
+Processed 2000000 reads
+Processed 2400000 reads
+Processed 2800000 reads
+Processed 3200000 reads[2026-12-09 21:13:00] PHASE_C1_START
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_100sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_100sI_trimTSO/t2.fastq
+Single output: work/ext70/work/CTRL_100sI_trimTSO/ts.fastq
+Output file 1: work/ext70/work/CTRL_100sI_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM31_trimTSO/t2.fastq
+Single output: work/ext70/work/EXT_HCM31_trimTSO/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM31_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM11_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM11_trimTSO/t2.fastq
+Single output: work/ext70/work/EXT_HCM11_trimTSO/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM11_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+Processing (records per chunk: 400000)...
+Processing (records per chunk: 400000)...
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM107_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM107_trimTSO/t2.fastq
+Single output: work/ext70/work/EXT_HCM107_trimTSO/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM107_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+
+Processed 3600000 reads
+Processed 34 reads
+Processed 1 reads
+Processed 3 reads
+Processed 400000 reads
+Processed 4000000 reads
+Processed 34 reads
+Processed 1 reads
+Processed 3 reads
+Processed 800000 reads
+Processed 34 reads
+Processed 4400000 reads
+Processed 1 reads
+Processed 3 reads
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=227" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=67" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.2 M07332:118:000000000-K5WD8:1:1101:16473:1352 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.2 M07332:118:000000000-K5WD8:1:1101:16473:1352 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.5 M07332:118:000000000-K5WD8:1:1101:14955:1372 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.5 M07332:118:000000000-K5WD8:1:1101:14955:1372 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.7 M07332:118:000000000-K5WD8:1:1101:15627:1380 length=141" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.7 M07332:118:000000000-K5WD8:1:1101:15627:1380 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.16 M07332:118:000000000-K5WD8:1:1101:14698:1405 length=149" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.16 M07332:118:000000000-K5WD8:1:1101:14698:1405 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.19 M07332:118:000000000-K5WD8:1:1101:16488:1411 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.19 M07332:118:000000000-K5WD8:1:1101:16488:1411 length=151" was lost; writing it to single output.
+
+Processed 4544252 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	139
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	106
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	7
+----------------------------------------
+Total trimmed reads: 252
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/CTRL_100sI_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 21:13:14] trim_trimTSO_RLB CTRL_100sI rc=0 sec=56
+
+Processed 1200000 reads
+Processed 3 reads
+Warning: mate of "@SRR41469200.4 M07332:118:000000000-K5WD8:1:1101:15948:1351 length=148" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.4 M07332:118:000000000-K5WD8:1:1101:15948:1351 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.7 M07332:118:000000000-K5WD8:1:1101:16495:1361 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.7 M07332:118:000000000-K5WD8:1:1101:16495:1361 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.8 M07332:118:000000000-K5WD8:1:1101:16339:1365 length=98" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.8 M07332:118:000000000-K5WD8:1:1101:16339:1365 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.12 M07332:118:000000000-K5WD8:1:1101:14842:1385 length=102" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.12 M07332:118:000000000-K5WD8:1:1101:14842:1385 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.14 M07332:118:000000000-K5WD8:1:1101:16006:1394 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.14 M07332:118:000000000-K5WD8:1:1101:16006:1394 length=150" was lost; writing it to single output.
+
+Processed 1600000 reads
+Processed 2000000 reads
+Processed 2400000 reads
+Processed 2800000 reads
+Processed 3200000 reads
+Processed 3600000 reads
+Processed 4000000 reads
+Processed 4400000 reads
+Processed 4544252 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	39
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	26
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 65
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/CTRL_100sI_trimTSO/t1_trimming_stats.txt
+[2026-12-09 21:14:01] trim_trimTSO CTRL_100sI rc=0 sec=61
+[2026-12-09 21:15:25] TRIM_MOVED CTRL_100sI trimTSO_RLB
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_13sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_13sI_trimTSO_RLB/t2.fastq
+Single output: work/ext70/work/CTRL_13sI_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/work/CTRL_13sI_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Processed 400000 reads
+Processed 800000 reads
+Processed 1200000 reads
+Processed 1600000 reads
+Processed 2000000 reads
+Processed 2400000 reads
+Processed 2800000 reads
+Processed 3200000 reads[2026-12-09 21:16:11] TRIM_MOVED CTRL_100sI trimTSO
+[2026-12-09 21:16:11] X_SKIP CTRL_100sI x10
+[2026-12-09 21:16:11] X_SKIP CTRL_100sI x11
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_100sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_100sI_E/t2.fastq
+Single output: work/ext70/work/CTRL_100sI_E/ts.fastq
+Output file 1: work/ext70/work/CTRL_100sI_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 3600000 reads
+Processed 4000000 reads
+Processed 4399252 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	96
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	72
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	9
+----------------------------------------
+Total trimmed reads: 177
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/CTRL_13sI_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 21:16:24] trim_trimTSO_RLB CTRL_13sI rc=0 sec=59
+
+Processed 400000 reads
+Processed 800000 reads
+Processed 1200000 reads[2026-12-09 21:18:13] TRIM_MOVED CTRL_13sI trimTSO_RLB
+
+Processed 1600000 reads
+Processed 2000000 reads
+Processed 2400000 reads
+Processed 2800000 reads
+Processed 3200000 reads
+Processed 3600000 reads
+Processed 4000000 reads
+Processed 4400000 reads
+Processed 4544252 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	39
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	26
+----------------------------------------
+Total trimmed reads: 65
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/CTRL_100sI_E/t1_trimming_stats.txt
+[2026-12-09 21:22:09] trim_E CTRL_100sI rc=0 sec=358
+[2026-12-09 21:24:16] TRIM_MOVED CTRL_100sI redacted
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA13s_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+
+Processed 126013 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	4
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	31
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 35
+Trimming statistics written to: work/ext70/work/EXT_RVA13s_trimTSO/t1_trimming_stats.txt
+[2026-12-09 21:24:19] trim_trimTSO EXT_RVA13s rc=0 sec=3
+[2026-12-09 21:24:32] TRIM_MOVED EXT_RVA13s trimTSO
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA13s_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 126013 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	4
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	31
+----------------------------------------
+Total trimmed reads: 35
+Trimming statistics written to: work/ext70/work/EXT_RVA13s_E/t1_trimming_stats.txt
+[2026-12-09 21:24:39] trim_E EXT_RVA13s rc=0 sec=7
+[2026-12-09 21:24:51] TRIM_MOVED EXT_RVA13s redacted
+[2026-12-09 21:24:51] X_SKIP EXT_RVA13s x10
+[2026-12-09 21:24:51] X_SKIP EXT_RVA13s x11
+
+Processed 1329087 reads
+Completed
+Orphaned mates (partner lost) written to single output: 100366
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	261428
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	488
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	64126
+----------------------------------------
+Total trimmed reads: 326042
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM31_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-09 21:32:31] trim_trimTSO_RLB EXT_HCM31 rc=0 sec=1228
+[2026-12-09 21:33:26] TRIM_MOVED EXT_HCM31 trimTSO_RLB
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM31_trimTSO_NEB/t2.fastq
+Single output: work/ext70/work/EXT_HCM31_trimTSO_NEB/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM31_trimTSO_NEB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperNEB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCAAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTTGCAATGATTAGC
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+
+Processed 34 reads
+Processed 34 reads
+Processed 34 reads
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=227" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=67" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=231" was lost; writing it to single output.
+
+Processed 1329087 reads
+Completed
+Orphaned mates (partner lost) written to single output: 100366
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	804
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	489
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 1293
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM31_trimTSO/t1_trimming_stats.txt
+[2026-12-09 21:34:54] trim_trimTSO EXT_HCM31 rc=0 sec=1314
+[2026-12-09 21:35:49] TRIM_MOVED EXT_HCM31 trimTSO
+[2026-12-09 21:35:49] X_SKIP EXT_HCM31 x10
+[2026-12-09 21:35:49] X_SKIP EXT_HCM31 x11
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM31_E/t2.fastq
+Single output: work/ext70/work/EXT_HCM31_E/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM31_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 34 reads
+Processed 34 reads
+Processed 34 reads
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.39 SH00243:29:BWR98004-0829:1:1101:6765:1025 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.91 SH00243:29:BWR98004-0829:1:1101:6675:1045 length=227" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.96 SH00243:29:BWR98004-0829:1:1101:7545:1045 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=230" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.160 SH00243:29:BWR98004-0829:1:1101:7975:1065 length=231" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=67" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469199.208 SH00243:29:BWR98004-0829:1:1101:6025:1085 length=231" was lost; writing it to single output.
+
+Processed 1329087 reads
+Completed
+Orphaned mates (partner lost) written to single output: 100366
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCAAGCAGTGGTATCAACGCAGAGTACATGGG	1096
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTTGCAATGATTAGC	793
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	2
+----------------------------------------
+Total trimmed reads: 1891
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM31_trimTSO_NEB/t1_trimming_stats.txt
+[2026-12-09 21:52:14] trim_trimTSO_NEB EXT_HCM31 rc=0 sec=1128
+[2026-12-09 21:53:10] TRIM_MOVED EXT_HCM31 trimTSO_NEB
+
+Processed 1329087 reads
+Completed
+Orphaned mates (partner lost) written to single output: 100366
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	804
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	489
+----------------------------------------
+Total trimmed reads: 1293
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM31_E/t1_trimming_stats.txt
+[2026-12-09 21:55:55] trim_E EXT_HCM31 rc=0 sec=1206
+[2026-12-09 21:56:49] TRIM_MOVED EXT_HCM31 redacted
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA100s_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+
+Processed 122846 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	8
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	25
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 33
+Trimming statistics written to: work/ext70/work/EXT_RVA100s_trimTSO/t1_trimming_stats.txt
+[2026-12-09 21:56:51] trim_trimTSO EXT_RVA100s rc=0 sec=2
+[2026-12-09 21:57:02] TRIM_MOVED EXT_RVA100s trimTSO
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+Output file 1: work/ext70/work/EXT_RVA100s_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 122846 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	8
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	25
+----------------------------------------
+Total trimmed reads: 33
+Trimming statistics written to: work/ext70/work/EXT_RVA100s_E/t1_trimming_stats.txt
+[2026-12-09 21:57:09] trim_E EXT_RVA100s rc=0 sec=7
+[2026-12-09 21:57:20] TRIM_MOVED EXT_RVA100s redacted
+[2026-12-09 21:57:20] X_SKIP EXT_RVA100s x10
+[2026-12-09 21:57:20] X_SKIP EXT_RVA100s x11
+
+Processed 1614715 reads
+Completed
+Orphaned mates (partner lost) written to single output: 538730
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	52
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	27
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 79
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM11_trimTSO/t1_trimming_stats.txt
+[2026-12-09 23:05:50] TAKE_MOVED EXT_HCM11 trimTSO (from pid 4832)
+[2026-12-09 23:36:44] TAKE_MISSING EXT_HCM11 trimTSO pid=4832
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_13sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_13sI_trimTSO/t2.fastq
+Single output: work/ext70/work/CTRL_13sI_trimTSO/ts.fastq
+Output file 1: work/ext70/work/CTRL_13sI_trimTSO/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+PRIMER_FWD25: AAGCAGTGGTATCAACGCAGAGTAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM11_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM11_trimTSO_RLB/t2.fastq
+Single output: work/ext70/work/EXT_HCM11_trimTSO_RLB/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM11_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Processed 1 reads
+Processed 400000 reads
+Processed 1 reads
+Processed 800000 reads
+Processed 1 reads
+Warning: mate of "@SRR41469201.2 M07332:118:000000000-K5WD8:1:1101:16473:1352 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.2 M07332:118:000000000-K5WD8:1:1101:16473:1352 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.5 M07332:118:000000000-K5WD8:1:1101:14955:1372 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.5 M07332:118:000000000-K5WD8:1:1101:14955:1372 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.7 M07332:118:000000000-K5WD8:1:1101:15627:1380 length=141" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.7 M07332:118:000000000-K5WD8:1:1101:15627:1380 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.16 M07332:118:000000000-K5WD8:1:1101:14698:1405 length=149" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.16 M07332:118:000000000-K5WD8:1:1101:14698:1405 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.19 M07332:118:000000000-K5WD8:1:1101:16488:1411 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.19 M07332:118:000000000-K5WD8:1:1101:16488:1411 length=151" was lost; writing it to single output.
+
+Processed 1200000 reads
+Processed 1600000 reads
+Processed 2000000 reads
+Processed 2400000 reads
+Processed 2800000 reads
+Processed 3200000 reads
+Processed 3600000 reads
+Processed 4000000 reads
+Processed 4399252 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	13
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	14
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 27
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/CTRL_13sI_trimTSO/t1_trimming_stats.txt
+[2026-12-09 23:37:42] trim_trimTSO CTRL_13sI rc=0 sec=58 (take)
+[2026-12-09 23:39:28] TRIM_MOVED CTRL_13sI trimTSO
+[2026-12-09 23:39:28] X_SKIP CTRL_13sI x10
+[2026-12-09 23:39:28] X_SKIP CTRL_13sI x11
+Configuration:
+Input file 1: work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/CTRL_13sI_fp_R2.fastq.gz
+Output file 2: work/ext70/work/CTRL_13sI_E/t2.fastq
+Single output: work/ext70/work/CTRL_13sI_E/ts.fastq
+Output file 1: work/ext70/work/CTRL_13sI_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 400000 reads
+Processed 800000 reads
+Processed 1200000 reads
+Processed 1600000 reads
+Processed 2000000 reads
+Processed 2400000 reads
+Processed 2800000 reads
+Processed 3200000 reads
+Processed 3600000 reads
+Processed 4000000 reads
+Processed 4399252 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	13
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	14
+----------------------------------------
+Total trimmed reads: 27
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/CTRL_13sI_E/t1_trimming_stats.txt
+[2026-12-09 23:45:22] trim_E CTRL_13sI rc=0 sec=354 (take)
+[2026-12-09 23:47:10] TRIM_MOVED CTRL_13sI redacted
+
+Processed 2150537 reads
+Completed
+Orphaned mates (partner lost) written to single output: 817590
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	42
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	34
+PRIMER_FWD25	AAGCAGTGGTATCAACGCAGAGTAC	0
+----------------------------------------
+Total trimmed reads: 76
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM107_trimTSO/t1_trimming_stats.txt
+
+Processed 2150537 reads
+Completed
+Orphaned mates (partner lost) written to single output: 817590
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	337900
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	1843
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	44918
+----------------------------------------
+Total trimmed reads: 384661
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM107_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-10 00:27:22] TAKE_MOVED EXT_HCM107 trimTSO_RLB (from pid 4489)
+[2026-12-10 00:28:57] TAKE_MOVED EXT_HCM107 trimTSO (from pid 4833)
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM107_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM107_E/t2.fastq
+Single output: work/ext70/work/EXT_HCM107_E/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM107_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 3 reads
+Processed 3 reads
+Processed 3 reads
+Processed 3 reads
+Warning: mate of "@SRR41469200.4 M07332:118:000000000-K5WD8:1:1101:15948:1351 length=148" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.4 M07332:118:000000000-K5WD8:1:1101:15948:1351 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.7 M07332:118:000000000-K5WD8:1:1101:16495:1361 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.7 M07332:118:000000000-K5WD8:1:1101:16495:1361 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.8 M07332:118:000000000-K5WD8:1:1101:16339:1365 length=98" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.8 M07332:118:000000000-K5WD8:1:1101:16339:1365 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.12 M07332:118:000000000-K5WD8:1:1101:14842:1385 length=102" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.12 M07332:118:000000000-K5WD8:1:1101:14842:1385 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.14 M07332:118:000000000-K5WD8:1:1101:16006:1394 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469200.14 M07332:118:000000000-K5WD8:1:1101:16006:1394 length=150" was lost; writing it to single output.
+
+Processed 1614715 reads
+Completed
+Orphaned mates (partner lost) written to single output: 538730
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	154230
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	284
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	35171
+----------------------------------------
+Total trimmed reads: 189685
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM11_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-10 01:33:35] trim_trimTSO_RLB EXT_HCM11 rc=0 sec=7011 (take)
+[2026-12-10 01:34:51] TRIM_MOVED EXT_HCM11 trimTSO_RLB
+Configuration:
+Input file 1: work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz
+Input file 2: work/ext70/fp_in/EXT_HCM11_fp_R2.fastq.gz
+Output file 2: work/ext70/work/EXT_HCM11_E/t2.fastq
+Single output: work/ext70/work/EXT_HCM11_E/ts.fastq
+Output file 1: work/ext70/work/EXT_HCM11_E/t1.fastq
+Adapter file: work/ext70/fa/TSO2.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 2 adapter sequences:
+TSO_fwd: AAGCAGTGGTATCAACGCAGAGTACATGGG
+TSO_RC: CCCATGTACTCTGCGTTGATACCACTGCTT
+Processing (records per chunk: 400000)...
+
+Processed 1 reads
+Processed 1 reads
+Processed 1 reads
+Warning: mate of "@SRR41469201.2 M07332:118:000000000-K5WD8:1:1101:16473:1352 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.2 M07332:118:000000000-K5WD8:1:1101:16473:1352 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.5 M07332:118:000000000-K5WD8:1:1101:14955:1372 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.5 M07332:118:000000000-K5WD8:1:1101:14955:1372 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.7 M07332:118:000000000-K5WD8:1:1101:15627:1380 length=141" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.7 M07332:118:000000000-K5WD8:1:1101:15627:1380 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.16 M07332:118:000000000-K5WD8:1:1101:14698:1405 length=149" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.16 M07332:118:000000000-K5WD8:1:1101:14698:1405 length=151" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.19 M07332:118:000000000-K5WD8:1:1101:16488:1411 length=150" was lost; writing it to single output.
+
+Warning: mate of "@SRR41469201.19 M07332:118:000000000-K5WD8:1:1101:16488:1411 length=151" was lost; writing it to single output.
+
+Processed 2150537 reads
+Completed
+Orphaned mates (partner lost) written to single output: 817590
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	42
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	34
+----------------------------------------
+Total trimmed reads: 76
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM107_E/t1_trimming_stats.txt
+[2026-12-10 03:14:08] trim_E EXT_HCM107 rc=0 sec=9911 (take)
+[2026-12-10 03:15:43] TRIM_MOVED EXT_HCM107 redacted
+
+Processed 1614715 reads
+Completed
+Orphaned mates (partner lost) written to single output: 538730
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	AAGCAGTGGTATCAACGCAGAGTACATGGG	52
+TSO_RC	CCCATGTACTCTGCGTTGATACCACTGCTT	27
+----------------------------------------
+Total trimmed reads: 79
+mate_passthrough: 0
+pair_dropped_both_short: 0
+Trimming statistics written to: work/ext70/work/EXT_HCM11_E/t1_trimming_stats.txt
+[2026-12-10 03:26:47] trim_E EXT_HCM11 rc=0 sec=6716 (take)
+[2026-12-10 03:28:02] TRIM_MOVED EXT_HCM11 redacted
+[2026-12-10 03:28:02] TAKE_ALL_DONE
+PAPER_ARMS_DONE
+TAKE_DONE

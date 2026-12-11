@@ -1,0 +1,32 @@
+# end70b label=EXT_RVA100s file=raw/SRR40853910.fastq n=210565
+# bins(5' distance of first occ of cand[:13]) = 0:13:30:60:100:150:250:400:1000:inf
+ourTSOF	AAGCAGTGGTATCAACGCAGAGTACATGGG	n_suf5_13=0	n_pre3_13=0
+  suf5_hist(13..30)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pre3_hist(13..30)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pos5_bins=0:0:0:0:0:0:0:0:0:0
+  pos3_bins=0:0:0:0:0:0:0:0:0:0
+ourTSOR	CCCATGTACTCTGCGTTGATACCACTGCTT	n_suf5_13=0	n_pre3_13=0
+  suf5_hist(13..30)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pre3_hist(13..30)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pos5_bins=0:0:0:0:0:0:0:0:0:0
+  pos3_bins=0:0:0:0:0:0:0:0:0:0
+paperSSP	GCTAATCATTGCAAGCAGTGGTATCAACGCAGAGTACATGGG	n_suf5_13=0	n_pre3_13=0
+  suf5_hist(13..42)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pre3_hist(13..42)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pos5_bins=0:0:0:0:0:0:0:0:0:0
+  pos3_bins=0:0:0:0:0:0:0:0:0:0
+paperSSPrc	CCCATGTACTCTGCGTTGATACCACTGCTTGCAATGATTAGC	n_suf5_13=0	n_pre3_13=0
+  suf5_hist(13..42)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pre3_hist(13..42)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pos5_bins=0:0:0:0:0:0:0:0:0:0
+  pos3_bins=1:0:0:0:0:0:0:1:0:0
+paperRLBtso	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	n_suf5_13=1	n_pre3_13=0
+  suf5_hist(13..38)=1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pre3_hist(13..38)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pos5_bins=122:0:0:3:5:1:0:0:0:0
+  pos3_bins=9:14:118:401:63:2:0:2:0:0
+paperRLBtsorc	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	n_suf5_13=0	n_pre3_13=443
+  suf5_hist(13..38)=0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pre3_hist(13..38)=443:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+  pos5_bins=0:1:6:1675:8148:22598:41253:64091:11842:0
+  pos3_bins=0:0:2:8:42:85:145:202:49:0

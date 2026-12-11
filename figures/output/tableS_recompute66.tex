@@ -1,0 +1,20 @@
+% 補足 ＝ 除去後再現値 1 表（reproduction_table66.md・ext66・公開データ 16 ライブラリー
+%   ＋ 検定規則 §9 凍結 verbatim・primary ＝ Set B 10）
+\begin{table}[htbp]
+\centering
+\caption{Recomputation on the public (post-human-removal) data set (ext66; identical frozen test rules, Set B $n=10$). All three primary conclusions are maintained.}
+\label{tab:recompute}
+\small
+\begin{tabular}{llllll}
+\hline
+Endpoint & Median (trimTSO) & Median (cutadapt x10) & Median diff. & raw $p$ & Holm $p$ \\
+\hline
+Window-residual\% & 0.1775 & 1.4000 & $-1.2425$\,pp & 0.001953 & 0.005859 \\
+kraken2 classified\% (TOST) & 77.2180 & 77.2111 & $+0.0138$\,pp & 0.0039 & 0.0420 \\
+Lost-pair\% & 0.0812 & 0.00531 & $+0.0658$\,\% & 0.001953 & 0.005859 \\
+\hline
+\end{tabular}
+\par
+\textbf{Sensitivity analysis (post hoc):} geometric mean ratio 0.1102 $\approx 1/9.1$, $t=-5.744$, df 9, $p=0.000278$, 95\% CI $[-3.074, -1.337]$
+\footnotesize classified\% itself drops from 85.3 to 77.2 because the human reads that classify easily leave the denominator after removal; the direction of the difference and the TOST conclusion are unchanged. lost\% rises because the pair denominator halves, not because more pairs are lost. For classified\% the frozen test is the TOST equivalence test: the Holm column is the Holm-adjusted $p_{\mathrm{TOST}}$; the raw column is the two-sided Wilcoxon $p$ (superiority not claimed).
+\end{table}

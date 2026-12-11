@@ -1,0 +1,28 @@
+
+2026-12-09T11:42:37 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:42:37 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:42:37 prefetch.3.0.3: 1) 'SRR41469199' is found locally
+
+2026-12-09T11:44:09 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:44:10 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:44:10 prefetch.3.0.3: 1) 'SRR41469200' is found locally
+
+2026-12-09T11:46:52 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:46:53 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:46:53 prefetch.3.0.3: 1) 'SRR41469201' is found locally
+
+2026-12-09T11:49:05 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:49:06 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:49:06 prefetch.3.0.3: 1) 'SRR40853910' is found locally
+
+2026-12-09T11:49:45 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:49:46 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:49:46 prefetch.3.0.3: 1) 'SRR40863182' is found locally
+
+2026-12-09T11:50:43 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:50:44 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:50:44 prefetch.3.0.3: 1) 'SRR40853911' is found locally
+
+2026-12-09T11:54:53 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-09T11:54:54 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-09T11:54:54 prefetch.3.0.3: 1) 'SRR40863185' is found locally

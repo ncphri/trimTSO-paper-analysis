@@ -1,0 +1,10 @@
+# end74b label=fpinB_EXT_HCM31_R1 file=work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+n_reads	1278904
+any13_reads	99780
+term_reads	99265
+int_reads	611
+both_reads	96
+term_reads_k14plus	39712
+int_reads_k14plus	496
+khist_term_13to36	59553:2521:22226:384:3665:2238:456:1817:237:164:1961:155:679:133:171:1361:12:1410:10:47:55:2:4:4
+khist_int_13to36	115:52:67:77:30:29:25:19:48:15:19:6:12:5:7:46:3:4:2:1:12:1:1:15

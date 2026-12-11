@@ -1,0 +1,14 @@
+# end74 label=trim_EXT_HCM31_x10_RLB_R1 file=work/ext71/out/EXT_HCM31_x10_RLB_R1.fastq.gz
+n_reads	1278904
+len_lt13	15
+len_lt50	15588
+len_lt100	532917
+any13_reads	139
+end_reads	3
+int_reads	136
+end_reads_k14plus	3
+int_reads_k14plus	80
+khist_end_13to36	0:0:0:0:0:0:0:0:2:0:0:0:0:0:0:0:0:0:0:0:1:0:0:0
+khist_int_13to36	56:2:22:10:0:4:0:1:18:6:4:0:5:0:1:0:0:0:1:0:3:0:0:3
+occ_end_total	3
+occ_int_total	136

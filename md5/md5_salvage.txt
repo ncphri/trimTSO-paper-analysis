@@ -1,0 +1,2 @@
+094e7f535a17bd88a585747620dc9408  work/ext64/in/20220026_S13_R1_salvaged.fastq
+36eeb484d868faad0a970dd5afb675de  work/ext64/in/20220026_S13_R2_full.fastq

@@ -1,0 +1,10 @@
+# end74b label=resB_cand493_x10_RLB file=out74b/cand493_x10_RLB_R1.fastq.gz
+n_reads	47581
+any13_reads	7010
+term_reads	83
+int_reads	6939
+both_reads	12
+term_reads_k14plus	73
+int_reads_k14plus	6029
+khist_term_13to36	10:7:26:5:8:5:2:2:4:4:4:1:1:4:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	910:438:328:800:234:597:275:775:870:449:300:98:266:555:4:6:7:5:0:0:1:1:1:19

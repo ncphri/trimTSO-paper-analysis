@@ -1,0 +1,8 @@
+/home/ngsuser/Documents/230327Fastq/20220010_S2_L001_R1_001.fastq.gz: OK
+/home/ngsuser/Documents/230327Fastq/20220011_S3_L001_R1_001.fastq.gz: OK
+/home/ngsuser/Documents/230327Fastq/20220012_S4_L001_R1_001.fastq.gz: OK
+/home/ngsuser/Documents/261014Fastq/NC_S96_L001_R1_001.fastq.gz: OK
+/home/ngsuser/Documents/261014Fastq/S20260175-T_S1_L001_R1_001.fastq.gz: OK
+/home/ngsuser/Documents/261014Fastq/S20260176-F_S2_L001_R1_001.fastq.gz: OK
+/home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa: OK
+/home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_all.fa: OK

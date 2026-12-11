@@ -1,0 +1,14 @@
+# end74 label=raw_EXT_HCM31_R2 file=work/ext70/raw/SRR41469199_2.fastq
+n_reads	1550576
+len_lt13	0
+len_lt50	110059
+len_lt100	653530
+any13_reads	56478
+end_reads	32492
+int_reads	23989
+end_reads_k14plus	32
+int_reads_k14plus	23307
+khist_end_13to36	32460:0:0:0:0:0:0:0:1:0:5:1:0:0:0:15:0:7:0:2:0:0:0:1
+khist_int_13to36	682:927:13097:73:2584:1390:340:1436:143:22:1000:7:53:57:104:951:4:974:7:48:87:2:3:20
+occ_end_total	32492
+occ_int_total	24011

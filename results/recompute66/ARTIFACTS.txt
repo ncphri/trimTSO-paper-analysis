@@ -1,0 +1,43 @@
+ext66 — 除去後データ（ext65 final/・公開データ 16 ライブラリー）での主要結果再計算
+（internal evaluation record (2026-12-09) 指示・BRIEF ext66_brief.md 準拠）
+実行日 2026-12-09（JST）。書き込み = work/ext66/ のみ＋ローカルノート。
+
+== 方法 ==
+入力 = ext65 final/*.pub.fastq.gz ×32（ヒト hisat2/GRCh38 ＋ kraken2 真核除去済み 5,520,420 ペア）
+  → work/ext66/in/ へコピー（コピー前後 md5 = 65 記録値と 32/32 一致）
+前処理 = fastp 0.23.2 本番 recipe verbatim（ext20/51/68 と同一）
+trim 再走 = trimTSO（md5 34bcde74… × TSO2H2.fa md5 6a62d40c…）・
+  x10（cutadapt 4.4・x10.sh 02349d83…・-O 13 本番）・none ＝ fp 出力
+採点 = run_eb1129.py verbatim（res13%・zero・lost%＝消失ペア率）・posclass62.py verbatim（型別・terminal 残存）・
+  kraken2 2.1.3 本番 recipe（--db k2_pluspf_20260226 --paired --confidence 0.05 --threads 4 --memory-mapping）
+  classified% ＝ C行/全行（k2parse40 verbatim）
+16,378 手順 = 元リスト消失のため同一手順を除去後データで再実行：x10 段1 → 5' のみ -O 8 段2（cutadapt 4.4）
+  → first-hit ts≤3 残存全件 → trimTSO 出力で断片残存判定（audit ロジック verbatim・GK 消失分は正直記録）
+検定 = eval_design §9 凍結 verbatim（両側精密 Wilcoxon 2^n・Holm m=3・TOST δ=±0.1pp・classified 優位主張禁止）
+環境 = fastp 0.23.2・cutadapt 4.4・kraken2 2.1.3（conda metagenome_virus-assembly）・Python 3.12.3（out/versions66.txt）
+
+== 検証 ==
+- md5 ベースライン 74 ファイル（65 final 32 ＋ 消費物・65 ht2/k2 names 32＋6＋2）実行前後 74/74 OK（baseline_post.md5）
+- 65 除去名（mapped_names＋euk_names）× 除去後入力 pub の重複 ＝ 0 ペア（16/16・out/names_consistency66.tsv）
+- 全ステップ rc=0（times_run.tsv 74・times_score.tsv・times_k2fix.tsv 32・logs/post.log）
+- 実施記録 2 件（正直）: (a) kraken2 初回 --output 先ディレクトリ未作成 → 再走で成果物再生成（k2fix66.sh・全 rc=0）
+  (b) drv66_score.sh のリダイレクト不具合で score/*.tsv が空 → logs/score.log から rebuild_score66.py で復元（16/16）
+
+== 結果（判定）==
+主要検定 3 つとも結論維持（Set B 10・除去後データ）:
+① res13% trimTSO 0.1775 vs x10 1.4000・10/10 trimTSO<x10・W=0・Holm p 0.005859（維持）幾何平均比 0.1102 ≒ 1/9.1（維持）
+② classified% trimTSO 77.218 vs x10 77.211・差 +0.0138pp・TOST δ=±0.1pp p 0.0420 → 同等成立（維持。
+   絶対値は 85.3→77.2 に低下＝ヒト除去の影響・差と結論は不変）
+③ lost% P 0.0812 vs x10 0.00531・10/10 trimTSO>x10・W=0・Holm p 0.005859（維持・絶対率は分母縮小で上昇）
+型別比率維持（A 33.12→34.19%・C_suf 11.01→12.80%・res13 比）／16,378 手順 ＝ 15,324 本・A 72.45%・
+trimTSO 除去 100.00%（比率と 100% 除去が維持）／terminal 断片 x10 44,551 → trimTSO 0・res13 総残存 −89.8%（維持）
+詳細 ＝ reproduction_table66.md（除去前 vs 除去後 並列 1 表）
+
+== 所在 ==
+scripts/ setup66.sh drv66_run.sh drv66_score.sh k2fix66.sh post66.sh audit66.py agg_stats66.py rebuild_score66.py
+in/      除去後 pub 32（コピー・md5 一致）  fp_in/ fp 出力  out/ trim 出力（trimTSO/x10 ×16）  ts8/ 2段 -O8（元10）
+score/   eb1129_*.tsv ×16（復元済み）       k2_66/ kraken_out＋report ×32
+out/     wide66.tsv narrowed_primary66.tsv types66_none.tsv arms_terminal66.tsv k2_classified66.tsv
+         resid66_detail.tsv（15,324 全件） resid66_summary.tsv names_consistency66.tsv
+         reproduction_table66.md versions66.txt md5check_65final_pre.txt md5check_in_copy.txt
+baseline_pre.md5 baseline_post.md5（74/74 OK） times_*.tsv logs/（全 rc）

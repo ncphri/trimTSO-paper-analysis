@@ -1,0 +1,9 @@
+out/EXT_RVA100s_x10_RLB_R1.fastq.gz: OK
+out/EXT_RVA13s_x10_RLB_R1.fastq.gz: OK
+out/EXT_HCM31_x10_RLB_R1.fastq.gz: OK
+out/EXT_HCM31_x10_RLB_R2.fastq.gz: OK
+out/EXT_HCM107_x10_RLB_R1.fastq.gz: OK
+out/EXT_HCM107_x10_RLB_R2.fastq.gz: OK
+out/EXT_HCM11_x10_RLB_R1.fastq.gz: OK
+out/EXT_HCM11_x10_RLB_R2.fastq.gz: OK
+score/comparison9.tsv: OK

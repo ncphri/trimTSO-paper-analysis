@@ -1,0 +1,10 @@
+# end74b label=resB_cand493_trimTSO (RLB window) file=out74b/cand493_trimTSO (RLB window)_R1.fastq.gz
+n_reads	47581
+any13_reads	4703
+term_reads	0
+int_reads	4703
+both_reads	0
+term_reads_k14plus	0
+int_reads_k14plus	4120
+khist_term_13to36	0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	583:277:239:643:149:482:187:303:501:202:231:86:252:528:4:6:7:5:0:0:1:1:1:15

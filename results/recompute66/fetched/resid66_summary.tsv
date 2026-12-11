@@ -1,0 +1,15 @@
+section	key	n	pct_of_resid	rm_trimTSO	rm_trimTSO_pct	rm_redacted	keep_redacted
+type	A_p5_prediv	11102	72.45	11102	100.00	11102	0
+type	B_p5_suf	4205	27.44	4205	100.00	4205	0
+type	D5_full	17	0.11	17	100.00	17	0
+type	TOTAL	15324	100.00	15324	100.00	15324	0
+type_cont	A_p5_prediv|adapter_only	105	0.69				
+type_cont	A_p5_prediv|diverged_mid	10917	71.24				
+type_cont	A_p5_prediv|next_TSO	80	0.52				
+type_cont	B_p5_suf|adapter_only	128	0.84				
+type_cont	B_p5_suf|diverged_mid	3913	25.54				
+type_cont	B_p5_suf|next_TSO	119	0.78				
+type_cont	B_p5_suf|other_insert	45	0.29				
+type_cont	D5_full|adapter_only	1	0.01				
+type_cont	D5_full|next_TSO	9	0.06				
+type_cont	D5_full|other_insert	7	0.05				

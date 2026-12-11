@@ -1,0 +1,32 @@
+window	sample	metric	trimTSO	x10_RLB	x10_RLB/trimTSO	x11_RLB	x11_RLB/trimTSO
+RLBwin	EXT_HCM31	window_res	0.0100	1.6500	165.0	0.2050	20.5
+RLBwin	EXT_HCM31	exact13	0.0100	0.1000	10.0	0.1950	19.5
+RLBwin	EXT_HCM31	short1012	0.0000	1.5600	inf	0.0200	inf
+RLBwin	EXT_HCM31	shortonly	0.0000	1.5500	inf	0.0100	inf
+RLBwin	EXT_HCM107_sub1m	window_res	0.0300	1.9300	64.3	0.2850	9.5
+RLBwin	EXT_HCM107_sub1m	exact13	0.0300	0.1350	4.5	0.2850	9.5
+RLBwin	EXT_HCM107_sub1m	short1012	0.0000	1.8050	inf	0.0150	inf
+RLBwin	EXT_HCM107_sub1m	shortonly	0.0000	1.7950	inf	0.0000	inf
+RLBwin	EXT_HCM11_sub1m	window_res	0.0100	1.3250	132.5	0.1650	16.5
+RLBwin	EXT_HCM11_sub1m	exact13	0.0100	0.0750	7.5	0.1650	16.5
+RLBwin	EXT_HCM11_sub1m	short1012	0.0000	1.2550	inf	0.0100	inf
+RLBwin	EXT_HCM11_sub1m	shortonly	0.0000	1.2500	inf	0.0000	inf
+RLBwin	EXT_RVA100s	window_res	0.1400	0.2700	1.9	0.4900	3.5
+RLBwin	EXT_RVA100s	exact13	0.1300	0.2600	2.0	0.4800	3.7
+RLBwin	EXT_RVA100s	short1012	0.1000	0.1700	1.7	0.1700	1.7
+RLBwin	EXT_RVA100s	shortonly	0.0100	0.0100	1.0	0.0100	1.0
+RLBwin	EXT_RVA13s	window_res	0.1500	0.2800	1.9	0.4700	3.1
+RLBwin	EXT_RVA13s	exact13	0.1400	0.2600	1.9	0.4500	3.2
+RLBwin	EXT_RVA13s	short1012	0.1000	0.1800	1.8	0.1700	1.7
+RLBwin	EXT_RVA13s	shortonly	0.0100	0.0200	2.0	0.0200	2.0
+
+# internal ourwin: none vs trimTSO
+sample	metric	none	trimTSO	none/trimTSO
+ourwin	INT_S20260277-N_S1	window_res	61.8650	2.1250	29.1
+ourwin	INT_S20260277-N_S1	exact13	61.5900	1.9450	31.7
+ourwin	INT_S20260277-N_S1	short1012	32.3500	1.1950	27.1
+ourwin	INT_S20260277-N_S1	shortonly	0.2750	0.1800	1.5
+ourwin	INT_S20260283-T_S7	window_res	61.5450	1.8250	33.7
+ourwin	INT_S20260283-T_S7	exact13	61.2800	1.6700	36.7
+ourwin	INT_S20260283-T_S7	short1012	32.3400	1.0650	30.4
+ourwin	INT_S20260283-T_S7	shortonly	0.2650	0.1550	1.7

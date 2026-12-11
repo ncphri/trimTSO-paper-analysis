@@ -1,0 +1,262 @@
+srr	spots	bases	title	plat	lib	strat	study	biosample	alias
+SRR41464389	1	47	SMART-9n-ONT metagenome of Callithrix penicillata: serum	GridION	primates - veredas168_serum_wivi_11	OTHER	SRP750949	SAMN64538906	NP_168_serum.fastq.bz2
+SRR41464414	14	7330	SMART-9n-ONT metagenome of Callithrix penicillata: serum	GridION	primates - veredas166_serum_wivi_11	OTHER	SRP750949	SAMN64538900	NP_166_serum.fastq.bz2
+SRR41464409	15	31328	SMART-9n-ONT metagenome of Callithrix penicillata: serum	GridION	primates - veredas95_serum_wivi_11	OTHER	SRP750949	SAMN64538913	NP_95_serum.fastq.bz2
+SRR41463486	138	47301	SMART-9n-ONT sequencing of rectal swab from Cavia aperea	GridION	sample-SM_107_swabrectal	RNA-Seq	SRP750949	SAMN64520675	sample-SM_107_swabrectal.fastq.bz2
+SRR41463510	713	268193	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_58_swaboral	RNA-Seq	SRP750949	SAMN64520653	sample-SM_58_swaboral.fastq.bz2
+SRR33752239	486	334218	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73941	WGS	SRP588672	SAMN48792175	New_NHP_73941_Brazil_SP_SaoPaulo_Alouatta_2017-12-08_mapped.fastq
+SRR33752232	1307	370884	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74747	WGS	SRP588672	SAMN48792181	New_NHP_74747_Brazil_SP_SaoPaulo_Alouatta_2018-01-04_mapped.fastq
+SRR41464412	203	387984	SMART-9n-ONT metagenome of Callithrix penicillata: serum	GridION	primates - veredas93_serum_wivi_11	OTHER	SRP750949	SAMN64538910	NP_93_serum.fastq.bz2
+SRR41517377	1247	397256	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1604_liver	AMPLICON	SRP750949	SAMN64612221	CH_1604_liver.dehosted.fastq.gz
+SRR33752202	775	487041	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74427	WGS	SRP588672	SAMN48792209	NHP_74427_Brazil_SP_SaoPaulo_2017-12-25_mapped.fastq
+SRR33752206	988	496655	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74348	WGS	SRP588672	SAMN48792205	NHP_74348_Brazil_SP_SaoPaulo_2017-12-21_mapped.fastq
+SRR33752196	1394	718955	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74632	WGS	SRP588672	SAMN48792214	NHP_74632_Brazil_SP_SaoPaulo_2017-10-29_mapped.fastq
+SRR41517373	2249	797364	SMART-9n-ONT sequencing of Artibeus planirostris: liver metagenome	GridION	CH_1608_liver	AMPLICON	SRP750949	SAMN64612224	CH_1608_liver.dehosted.fastq.gz
+SRR33752203	1174	819991	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74418	WGS	SRP588672	SAMN48792208	NHP_74418_Brazil_SP_SaoPaulo_2017-12-24_mapped.fastq
+SRR33752278	1042	1005117	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool120	WGS	SRP588672	SAMN48792131	New_mosquitoes_pool120_Brazil_SP_SaoPaulo_PEAL_2018-01-05_mapped.fastq
+SRR25008982	2742	1070434	Metagenomic of Alouatta guariba clamitans: adult male plasma sample	MinION	3234_plasma_barcode18	EST	SRP445553	SAMN35839789	barcode18.fastq
+SRR41517371	4861	1195027	SMART-9n-ONT sequencing of Artibeus lituratus: liver metagenome	GridION	CH_1856_liver	AMPLICON	SRP750949	SAMN64612226	CH_1856_liver.dehosted.fastq.gz
+SRR33752235	2176	1244022	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74342	WGS	SRP588672	SAMN48792179	New_NHP_74342_Brazil_SP_SaoPaulo_Alouatta_2017-12-27_mapped.fastq
+SRR33752223	3212	1281933	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool66	WGS	SRP588672	SAMN48792136	New_mosquitoes_pool66_Brazil_SP_SaoPaulo_PEAL_2018-01-03_mapped.fastq
+SRR33752193	2059	1339615	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74786	WGS	SRP588672	SAMN48792217	NHP_74786_Brazil_SP_SaoPaulo_2018-01-03_mapped.fastq
+SRR41464399	5027	1370851	SMART-9n-ONT metagenome of Alouatta caraya: liver	GridION	primates - LACOI136_liver_wivi_10	OTHER	SRP750949	SAMN64538922	NP_136_liver.fastq.bz2
+SRR33752209	2614	1387951	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74327	WGS	SRP588672	SAMN48792202	NHP_74327_Brazil_SP_SaoPaulo_2017-12-20_mapped.fastq
+SRR41464394	6225	1499250	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI159_liver_wivi_10	OTHER	SRP750949	SAMN64538927	NP_159_liver.fastq.bz2
+SRR33752200	2515	1534326	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74454	WGS	SRP588672	SAMN48792210	NHP_74454_Brazil_SP_SaoPaulo_2017-12-23_mapped.fastq
+SRR33752256	1929	1598112	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool182	WGS	SRP588672	SAMN48792133	New_mosquitoes_pool182_Brazil_SP_SaoPaulo_PEAL_2018-01-11_mapped.fastq
+SRR33752238	4872	1940130	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73943	WGS	SRP588672	SAMN48792176	New_NHP_73943_Brazil_SP_SaoPaulo_Alouatta_2017-12-08_mapped.fastq
+SRR33752236	3680	1950355	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74142	WGS	SRP588672	SAMN48792178	New_NHP_74142_Brazil_SP_SaoPaulo_Alouatta_2017-12-19_mapped.fastq
+SRR33752211	4314	2046601	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74300	WGS	SRP588672	SAMN48792200	NHP_74300_Brazil_SP_SaoPaulo_2017-12-18_mapped.fastq
+SRR41463465	10336	2299804	SMART-9n-ONT sequencing of rectal swab from Didelphis albiventris	GridION	sample-SM_295_swabrectal	RNA-Seq	SRP750949	SAMN64520695	sample-SM_295_swabrectal.fastq.bz2
+SRR33752267	2285	2301125	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool177	WGS	SRP588672	SAMN48792132	New_mosquitoes_pool177_Brazil_SP_SaoPaulo_PEAL_2018-01-11_mapped.fastq
+SRR33752195	4483	2332725	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74647	WGS	SRP588672	SAMN48792215	NHP_74647_Brazil_SP_SaoPaulo_2017-12-31_mapped.fastq
+SRR33752234	4433	2364392	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool24	WGS	SRP588672	SAMN48792135	New_mosquitoes_pool24_Brazil_SP_SaoPaulo_PEAL_2017-12-26_mapped.fastq
+SRR33752233	3051	2388029	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74718	WGS	SRP588672	SAMN48792180	New_NHP_74718_Brazil_SP_SaoPaulo_Alouatta_2018-01-03_mapped.fastq
+SRR33752243	5030	2520733	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73635	WGS	SRP588672	SAMN48792171	New_NHP_73635_Brazil_SP_Mairipora_Alouatta_2017-11-28_mapped.fastq
+SRR33752207	3899	2579802	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74347	WGS	SRP588672	SAMN48792204	NHP_74347_Brazil_SP_SaoPaulo_2017-12-21_mapped.fastq
+SRR33752205	4334	2788714	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74405	WGS	SRP588672	SAMN48792206	NHP_74405_Brazil_SP_SaoPaulo_2017-12-22_mapped.fastq
+SRR33752197	6871	3146899	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74631	WGS	SRP588672	SAMN48792213	NHP_74631_Brazil_SP_SaoPaulo_2017-12-28_mapped.fastq
+SRR41464392	1062	3352884	SMART-9n-ONT metagenome of Callithrix penicillata: serum	GridION	primates - veredas167_serum_wivi_11	OTHER	SRP750949	SAMN64538903	NP_167_serum.fastq.bz2
+SRR41463481	6966	3737727	SMART-9n-ONT sequencing of oropharyngeal and rectal swabs pool from Cavia aperea	GridION	sample-SM_53_swab	RNA-Seq	SRP750949	SAMN64520644	sample-SM_53_swab.fastq.bz2
+SRR41463505	8906	3922028	SMART-9n-ONT sequencing of oropharyngeal swab from Oligoryzomys stramineus	GridION	sample-SM_101_swaboral	RNA-Seq	SRP750949	SAMN64520658	sample-SM_101_swaboral.fastq.bz2
+SRR33752214	6218	4106299	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2877	WGS	SRP588672	SAMN48792198	NHP_2877_Brazil_SP_SaoPaulo_2017-12-27_mapped.fastq
+SRR33752231	10168	4302954	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74748	WGS	SRP588672	SAMN48792182	New_NHP_74748_Brazil_SP_SaoPaulo_Alouatta_2018-01-04_mapped.fastq
+SRR41517370	17269	4337184	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1857_liver	AMPLICON	SRP750949	SAMN64612227	CH_1857_liver.dehosted.fastq.gz
+SRR33752192	10688	4448046	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74787	WGS	SRP588672	SAMN48792218	NHP_74787_Brazil_SP_SaoPaulo_2018-01-03_mapped.fastq
+SRR33752240	7724	4694617	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73821	WGS	SRP588672	SAMN48792174	New_NHP_73821_Brazil_SP_SaoPaulo_Alouatta_2017-12-05_mapped.fastq
+SRR33752212	5385	4817784	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool81	WGS	SRP588672	SAMN48792137	New_mosquitoes_pool81_Brazil_SP_SaoPaulo_PEAL_2018-01-04_mapped.fastq
+SRR41517378	17881	5091979	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1603_liver	AMPLICON	SRP750949	SAMN64612220	CH_1603_liver.dehosted.fastq.gz
+SRR41517352	14953	5302009	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1899_liver	AMPLICON	SRP750949	SAMN64612243	CH_1899_liver.dehosted.fastq.gz
+SRR41517337	17797	5613452	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1934_liver	AMPLICON	SRP750949	SAMN64612257	CH_1934_liver.dehosted.fastq.gz
+SRR41517345	22027	5702839	SMART-9n-ONT sequencing of Artibeus lituratus: liver metagenome	GridION	CH_1910_liver	AMPLICON	SRP750949	SAMN64612250	CH_1910_liver.dehosted.fastq.gz
+SRR41464397	28452	6036991	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI153_liver_wivi_10	OTHER	SRP750949	SAMN64538924	NP_153_liver.fastq.bz2
+SRR41517369	18050	6105593	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1862_liver	AMPLICON	SRP750949	SAMN64612228	CH_1862_liver.dehosted.fastq.gz
+SRR41463460	18941	6163580	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_297_swabrectal	RNA-Seq	SRP750949	SAMN64520700	sample-SM_297_swabrectal.fastq.bz2
+SRR33752198	9963	6488323	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74513	WGS	SRP588672	SAMN48792212	NHP_74513_Brazil_SP_SaoPaulo_2017-12-27_mapped.fastq
+SRR33752201	5572	6839343	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool95	WGS	SRP588672	SAMN48792138	New_mosquitoes_pool95_Brazil_SP_SaoPaulo_PEAL_2018-01-04_mapped.fastq
+SRR41463507	16249	7049274	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_59_swaboral	RNA-Seq	SRP750949	SAMN64520656	sample-SM_59_swaboral.fastq.bz2
+SRR33752244	13131	7127744	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73553	WGS	SRP588672	SAMN48792170	New_NHP_73553_Brazil_SP_SaoPaulo_73553_Alouatta_2017-11-25_mapped.fastq
+SRR41517372	34243	7545198	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1854_liver	AMPLICON	SRP750949	SAMN64612225	CH_1854_liver.dehosted.fastq.gz
+SRR41517375	23452	7574502	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1607_liver	AMPLICON	SRP750949	SAMN64612222	CH_1607_liver.dehosted.fastq.gz
+SRR41517358	22837	8063216	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1884_liver	AMPLICON	SRP750949	SAMN64612238	CH_1884_liver.dehosted.fastq.gz
+SRR41517356	21232	8084700	SMART-9n-ONT sequencing of Gardnerycteris crenulatum: liver metagenome	GridION	CH_1892_liver	AMPLICON	SRP750949	SAMN64612240	CH_1892_liver.dehosted.fastq.gz
+SRR33752241	17483	8451451	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73820	WGS	SRP588672	SAMN48792173	New_NHP_73820_Brazil_SP_SaoPaulo_Alouatta_2017-12-05_mapped.fastq
+SRR41517349	28846	8633940	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1903_liver	AMPLICON	SRP750949	SAMN64612246	CH_1903_liver.dehosted.fastq.gz
+SRR41517333	39927	8716685	SMART-9n-ONT sequencing of Lasiurus blossevillii: liver metagenome	GridION	CH_1580_liver	AMPLICON	SRP750949	SAMN64612211	CH_1580_liver.dehosted.fastq.gz
+SRR33752242	15611	8955976	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73816	WGS	SRP588672	SAMN48792172	New_NHP_73816_Brazil_SP_SaoPaulo_Alouatta_2017-12-05_mapped.fastq
+SRR41517338	31648	9354624	SMART-9n-ONT sequencing of Artibeus fimbriatus: liver metagenome	GridION	CH_1932_liver	AMPLICON	SRP750949	SAMN64612256	CH_1932_liver.dehosted.fastq.gz
+SRR41517365	38106	9426990	SMART-9n-ONT sequencing of Artibeus cinereus: liver metagenome	GridION	CH_1551_liver	AMPLICON	SRP750949	SAMN64612205	CH_1551_liver.dehosted.fastq.gz
+SRR41517346	33808	9476902	SMART-9n-ONT sequencing of Carollia perspicillata: liver metagenome	GridION	CH_1908_liver	AMPLICON	SRP750949	SAMN64612249	CH_1908_liver.dehosted.fastq.gz
+SRR41517361	31756	9557179	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1876_liver	AMPLICON	SRP750949	SAMN64612235	CH_1876_liver.dehosted.fastq.gz
+SRR33752215	20294	9774377	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2786	WGS	SRP588672	SAMN48792197	NHP_2786_Brazil_SP_SaoPaulo_2017-12-23_mapped.fastq
+SRR33752199	14906	9917744	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74456	WGS	SRP588672	SAMN48792211	NHP_74456_Brazil_SP_SaoPaulo_2017-12-26_mapped.fastq
+SRR33752210	15294	10395731	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74301	WGS	SRP588672	SAMN48792201	NHP_74301_Brazil_SP_SaoPaulo_2017-12-19_mapped.fastq
+SRR33752279	9650	10447596	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool119	WGS	SRP588672	SAMN48792130	New_mosquitoes_pool119_Brazil_SP_SaoPaulo_PEAL_2018-01-05_mapped.fastq
+SRR41517335	36773	10761404	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1567_liver	AMPLICON	SRP750949	SAMN64612209	CH_1567_liver.dehosted.fastq.gz
+SRR41517348	43521	10932932	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1904_liver	AMPLICON	SRP750949	SAMN64612247	CH_1904_liver.dehosted.fastq.gz
+SRR41464395	52747	10957110	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI157_liver_wivi_10	OTHER	SRP750949	SAMN64538926	NP_157_liver.fastq.bz2
+SRR33752245	12140	10993883	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	pool192	WGS	SRP588672	SAMN48792134	New_mosquitoes_pool192_Brazil_SP_SaoPaulo_PEAL_2018-01-11_mapped.fastq
+SRR41517388	45110	11836244	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1546_liver	AMPLICON	SRP750949	SAMN64612202	CH_1546_liver.dehosted.fastq.gz
+SRR41517350	55710	12024257	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1902_liver	AMPLICON	SRP750949	SAMN64612245	CH_1902_liver.dehosted.fastq.gz
+SRR41463475	27601	12451238	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_292_swabrectal	RNA-Seq	SRP750949	SAMN64520685	sample-SM_292_swabrectal.fastq.bz2
+SRR33752230	29712	13775697	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74749	WGS	SRP588672	SAMN48792183	New_NHP_74749_Brazil_SP_SaoPaulo_Alouatta_2018-01-04_mapped.fastq
+SRR33752228	22343	14301296	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2067	WGS	SRP588672	SAMN48792185	NHP_2067_Brazil_SP_SaoPaulo_2017-10-09_mapped.fastq
+SRR33752194	28547	14681272	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74649	WGS	SRP588672	SAMN48792216	NHP_74649_Brazil_SP_SaoPaulo_2017-12-31_mapped.fastq
+SRR33752213	33317	15275188	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74213	WGS	SRP588672	SAMN48792199	NHP_74213_Brazil_SP_SaoPaulo_2017-12-15_mapped.fastq
+SRR41464404	44902	16154421	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI125_liver_wivi_9	OTHER	SRP750949	SAMN64538918	NP_125_liver.fastq.bz2
+SRR33752273	33774	17198688	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2669	WGS	SRP588672	SAMN48792144	New_NHP_2669_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-16_mapped.fastq
+SRR33752204	26491	17470982	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74417	WGS	SRP588672	SAMN48792207	NHP_74417_Brazil_SP_SaoPaulo_2017-12-24_mapped.fastq
+SRR33752208	50159	18112471	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_74329	WGS	SRP588672	SAMN48792203	NHP_74329_Brazil_SP_SaoPaulo_2017-12-20_mapped.fastq
+SRR41517353	59025	18223137	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1896_liver	AMPLICON	SRP750949	SAMN64612242	CH_1896_liver.dehosted.fastq.gz
+SRR41517364	60942	18475828	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1867_liver	AMPLICON	SRP750949	SAMN64612232	CH_1867_liver.dehosted.fastq.gz
+SRR41517351	64458	18751248	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1901_liver	AMPLICON	SRP750949	SAMN64612244	CH_1901_liver.dehosted.fastq.gz
+SRR41517344	67639	19229898	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1911_liver	AMPLICON	SRP750949	SAMN64612251	CH_1911_liver.dehosted.fastq.gz
+SRR41517376	77530	20268793	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1550_liver	AMPLICON	SRP750949	SAMN64612204	CH_1550_liver.dehosted.fastq.gz
+SRR25008985	59075	20443520	Metagenomic of Alouatta ululata: adult female plasma sample	MinION	3810_plasma_barcode15	EST	SRP445553	SAMN35839786	barcode15.fastq
+SRR33752259	48873	21775165	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2683	WGS	SRP588672	SAMN48792157	New_NHP_2683_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-15_mapped.fastq
+SRR41517342	73427	21972348	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1913_liver	AMPLICON	SRP750949	SAMN64612252	CH_1913_liver.dehosted.fastq.gz
+SRR41517383	87559	22705121	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1589_liver	AMPLICON	SRP750949	SAMN64612215	CH_1589_liver.dehosted.fastq.gz
+SRR41517355	61198	23622192	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1895_liver	AMPLICON	SRP750949	SAMN64612241	CH_1895_liver.dehosted.fastq.gz
+SRR33752237	32474	24405684	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_73946	WGS	SRP588672	SAMN48792177	New_NHP_73946_Brazil_SP_Mairipora_Alouatta_2017-12-08_mapped.fastq
+SRR41517347	86173	26431809	SMART-9n-ONT sequencing of Myotis lavali: liver metagenome	GridION	CH_1905_liver	AMPLICON	SRP750949	SAMN64612248	CH_1905_liver.dehosted.fastq.gz
+SRR41517386	101928	26808769	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1583_liver	AMPLICON	SRP750949	SAMN64612212	CH_1583_liver.dehosted.fastq.gz
+SRR33752221	51104	27100095	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2725	WGS	SRP588672	SAMN48792191	NHP_2725_Brazil_SP_SaoPaulo_2017-12-21_mapped.fastq
+SRR41517382	65668	28645469	SMART-9n-ONT sequencing of Lophostoma brasiliense: liver metagenome	GridION	CH_1593_liver	AMPLICON	SRP750949	SAMN64612216	CH_1593_liver.dehosted.fastq.gz
+SRR41517354	94026	28676600	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1553_liver	AMPLICON	SRP750949	SAMN64612206	CH_1553_liver.dehosted.fastq.gz
+SRR33752218	56402	29773890	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2743	WGS	SRP588672	SAMN48792194	NHP_2743_Brazil_SP_SaoPaulo_2017-12-22_mapped.fastq
+SRR41517385	106040	30492557	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1584_liver	AMPLICON	SRP750949	SAMN64612213	CH_1584_liver.dehosted.fastq.gz
+SRR41517362	81592	30493811	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1874_liver	AMPLICON	SRP750949	SAMN64612234	CH_1874_liver.dehosted.fastq.gz
+SRR41463493	47581	30862639	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_105_swaboral	RNA-Seq	SRP750949	SAMN64520669	sample-SM_105_swaboral.fastq.bz2
+SRR41517340	83667	31049311	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1920_liver	AMPLICON	SRP750949	SAMN64612254	CH_1920_liver.dehosted.fastq.gz
+SRR33752229	69430	31544475	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_75358	WGS	SRP588672	SAMN48792184	New_NHP_75358_Brazil_SP_Mairipora_Callithrix_aurita_2018-01-24_mapped.fastq
+SRR41463482	30749	31694247	SMART-9n-ONT sequencing of oropharyngeal swab from Cavia aperea	GridION	sample-SM_108_swaboral	RNA-Seq	SRP750949	SAMN64520679	sample-SM_108_swaboral.fastq.bz2
+SRR41517359	94336	33089632	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1881_liver	AMPLICON	SRP750949	SAMN64612237	CH_1881_liver.dehosted.fastq.gz
+SRR33752274	69433	34287462	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2668	WGS	SRP588672	SAMN48792143	New_NHP_2668_Brazil_SP_SaoPaulo_North_NP_2017-12-16_mapped.fastq
+SRR33752252	64560	34382948	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2728	WGS	SRP588672	SAMN48792163	New_NHP_2728_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-21_mapped.fastq
+SRR41517366	100456	34850730	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1571_liver	AMPLICON	SRP750949	SAMN64612231	CH_1571_liver.dehosted.fastq.gz
+SRR41517363	102538	36620090	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1869_liver	AMPLICON	SRP750949	SAMN64612233	CH_1869_liver.dehosted.fastq.gz
+SRR41463513	107332	36710824	SMART-9n-ONT sequencing of liver from Cavia aperea	GridION	sample-SM_57_liver	RNA-Seq	SRP750949	SAMN64520650	sample-SM_57_liver.fastq.bz2
+SRR33752264	75263	39072454	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2677	WGS	SRP588672	SAMN48792152	New_NHP_2677_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-14_mapped.fastq
+SRR41517334	112785	39264111	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1569_liver	AMPLICON	SRP750949	SAMN64612210	CH_1569_liver.dehosted.fastq.gz
+SRR41463478	97437	40025302	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_291_swabrectal	RNA-Seq	SRP750949	SAMN64520682	sample-SM_291_swabrectal.fastq.bz2
+SRR33752220	82830	41310923	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2731	WGS	SRP588672	SAMN48792192	NHP_2731_Brazil_SP_SaoPaulo_2017-12-20_mapped.fastq
+SRR41517360	104595	42347049	SMART-9n-ONT sequencing of Neoeptesicus furinalis: liver metagenome	GridION	CH_1877_liver	AMPLICON	SRP750949	SAMN64612236	CH_1877_liver.dehosted.fastq.gz
+SRR41464398	159806	42658965	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI137_liver_wivi_10	OTHER	SRP750949	SAMN64538923	NP_137_liver.fastq.bz2
+SRR33752271	93556	43587518	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2671	WGS	SRP588672	SAMN48792146	New_NHP_2671_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-17_mapped.fastq
+SRR41517336	141251	43987549	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1560_liver	AMPLICON	SRP750949	SAMN64612208	CH_1560_liver.dehosted.fastq.gz
+SRR33752272	90213	44389187	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2670	WGS	SRP588672	SAMN48792145	New_NHP_2670_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-16_mapped.fastq
+SRR41517367	153721	44694923	SMART-9n-ONT sequencing of Artibeus lituratus: liver metagenome	GridION	CH_1563_liver	AMPLICON	SRP750949	SAMN64612230	CH_1563_liver.dehosted.fastq.gz
+SRR25008988	105827	44965411	Metagenomic of Plecturocebus caligatus: adult female liver sample	MinION	3218_liver_barcode12	EST	SRP445553	SAMN35839783	barcode12.fastq
+SRR41463449	64106	46547587	SMART-9n-ONT sequencing of liver from Cavia aperea	GridION	sample-SM_56_liver	RNA-Seq	SRP750949	SAMN64520649	sample-SM_56_liver.fastq.bz2
+SRR41517339	141202	47890475	SMART-9n-ONT sequencing of Molossops temminckii: liver metagenome	GridION	CH_1927_liver	AMPLICON	SRP750949	SAMN64612255	CH_1927_liver.dehosted.fastq.gz
+SRR33752248	107070	47907158	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2782	WGS	SRP588672	SAMN48792167	New_NHP_2782_Brazil_SP_SaoPaulo_borderPEAL_PM_Alouatta_2017-12-27_mapped.fastq
+SRR33752222	95800	48854590	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2707	WGS	SRP588672	SAMN48792190	NHP_2707_Brazil_SP_SaoPaulo_2017-12-12_mapped.fastq
+SRR33752263	94539	49125695	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2678	WGS	SRP588672	SAMN48792153	New_NHP_2678_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-14_mapped.fastq
+SRR41517343	185655	50006707	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1554_liver	AMPLICON	SRP750949	SAMN64612207	CH_1554_liver.dehosted.fastq.gz
+SRR41464400	123483	50615370	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI130_liver_wivi_9	OTHER	SRP750949	SAMN64538921	NP_130_liver.fastq.bz2
+SRR41517341	145714	51203465	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1919_liver	AMPLICON	SRP750949	SAMN64612253	CH_1919_liver.dehosted.fastq.gz
+SRR33752217	106837	53870397	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2754_HAV	WGS	SRP588672	SAMN48792195	NHP_2754_Brazil_SP_SaoPaulo_2017-12-26_HAV_mapped.fastq
+SRR33752216	106855	53884753	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2754	WGS	SRP588672	SAMN48792196	NHP_2754_Brazil_SP_SaoPaulo_2017-12-26_mapped.fastq
+SRR33752255	101153	55653074	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2702	WGS	SRP588672	SAMN48792160	New_NHP_2702_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-12_mapped.fastq
+SRR33752247	113202	56341365	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2784	WGS	SRP588672	SAMN48792168	New_NHP_2784_Brazil_SP_SaoPaulo_borderPEAL_PM_Alouatta_2018-01-02_mapped.fastq
+SRR41464406	150446	58165892	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI117_liver_wivi_9	OTHER	SRP750949	SAMN64538916	NP_117_liver.fastq.bz2
+SRR41517384	211001	60067825	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1587_liver	AMPLICON	SRP750949	SAMN64612214	CH_1587_liver.dehosted.fastq.gz
+SRR41464407	151899	61219234	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI116_liver_wivi_9	OTHER	SRP750949	SAMN64538915	NP_116_liver.fastq.bz2
+SRR41517381	192446	63039741	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1595_liver	AMPLICON	SRP750949	SAMN64612217	CH_1595_liver.dehosted.fastq.gz
+SRR25008981	240748	65834385	Metagenomic of Alouatta caraya: adult male plasma sample	MinION	2576_plasma_barcode19	EST	SRP445553	SAMN35839790	barcode19.fastq
+SRR33752277	136409	65938473	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2505	WGS	SRP588672	SAMN48792140	New_NHP_2505_Brazil_SP_Mairipora_NP_Alouatta_2017-11-16_mapped.fastq
+SRR41464396	290773	67369852	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI156_liver_wivi_10	OTHER	SRP750949	SAMN64538925	NP_156_liver.fastq.bz2
+SRR25008983	181473	67503999	Metagenomic of Alouatta guariba clamitans: adult male plasma sample	MinION	2443_plasma_barcode17	EST	SRP445553	SAMN35839788	barcode17.fastq
+SRR41517387	207396	68244163	SMART-9n-ONT sequencing of Carollia brevicauda: liver metagenome	GridION	CH_1549_liver	AMPLICON	SRP750949	SAMN64612203	CH_1549_liver.dehosted.fastq.gz
+SRR41464390	149969	72393449	SMART-9n-ONT metagenome of Callithrix penicillata: oropharyngeal swab	GridION	primates - veredas167_oropharyngeal swab_wivi_18	OTHER	SRP750949	SAMN64538905	NP_167_swaboral.fastq.bz2
+SRR41463452	205020	73409850	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_299_liver	RNA-Seq	SRP750949	SAMN64520707	sample-SM_299_liver.fastq.bz2
+SRR33752246	170149	74094801	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_3202	WGS	SRP588672	SAMN48792169	New_NHP_3202_Brazil_SP_SaoPaulo_North_Alouatta_2018-01-15_mapped.fastq
+SRR33752250	156755	74394881	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2777	WGS	SRP588672	SAMN48792165	New_NHP_2777_Brazil_SP_SaoPaulo_borderPEAL_PM_Alouatta_2017-12-29_mapped.fastq
+SRR41464401	202852	75407269	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI129_liver_wivi_9	OTHER	SRP750949	SAMN64538920	NP_129_liver.fastq.bz2
+SRR41464403	192129	76850171	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI128_liver_wivi_9	OTHER	SRP750949	SAMN64538919	NP_128_liver.fastq.bz2
+SRR25008987	248540	77632241	Metagenomic of Plecturocebus caligatus: adult female intestine sample	MinION	3218_intestine_barcode13	EST	SRP445553	SAMN35839784	barcode13.fastq
+SRR33752251	165251	78905955	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2776	WGS	SRP588672	SAMN48792164	New_NHP_2776_Brazil_SP_SaoPaulo_borderPEAL_PM_Alouatta_2017-12-31_mapped.fastq
+SRR41464405	182192	80308970	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI119_liver_wivi_9	OTHER	SRP750949	SAMN64538917	NP_119_liver.fastq.bz2
+SRR41517357	327564	83769744	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1885_liver	AMPLICON	SRP750949	SAMN64612239	CH_1885_liver.dehosted.fastq.gz
+SRR25008986	195855	91211050	Metagenomic of Plecturocebus caligatus: adult female lung sample	MinION	3218_lung_barcode14	EST	SRP445553	SAMN35839785	barcode14.fastq
+SRR41463512	84441	93872380	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_58_liver	RNA-Seq	SRP750949	SAMN64520651	sample-SM_58_liver.fastq.bz2
+SRR33752227	251799	118038818	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2508	WGS	SRP588672	SAMN48792186	NHP_2508_Brazil_SP_SaoPaulo_2017-12-05_mapped.fastq
+SRR33752224	230812	119018202	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2694	WGS	SRP588672	SAMN48792189	NHP_2694_Brazil_SP_SaoPaulo_2017-12-19_mapped.fastq
+SRR25008974	256028	119150412	Metagenomic of Alouatta ululata: adult female lung sample	MinION	3809_lung_barcode6	EST	SRP445553	SAMN35839779	barcode08.fastq
+SRR25008984	321124	123001554	Metagenomic of Alouatta ululata: adult female liver sample	MinION	3810_liver_barcode16	EST	SRP445553	SAMN35839787	barcode16.fastq
+SRR33752275	239597	123160672	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2513	WGS	SRP588672	SAMN48792142	New_NHP_2513_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-05_mapped.fastq
+SRR33752266	253456	127465703	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2675	WGS	SRP588672	SAMN48792150	New_NHP_2675_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-18_mapped.fastq
+SRR33752269	268706	128502798	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2673	WGS	SRP588672	SAMN48792148	New_NHP_2673_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-17_mapped.fastq
+SRR33752265	257570	130854395	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2676	WGS	SRP588672	SAMN48792151	New_NHP_2676_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-15_mapped.fastq
+SRR41463485	216271	131041962	SMART-9n-ONT sequencing of lungs from Cavia aperea	GridION	sample-SM_107_lungs	RNA-Seq	SRP750949	SAMN64520676	sample-SM_107_lungs.fastq.bz2
+SRR41463456	305866	140406538	SMART-9n-ONT sequencing of rectal swab from Cavia aperea	GridION	sample-SM_298_swabrectal	RNA-Seq	SRP750949	SAMN64520703	sample-SM_298_swabrectal.fastq.bz2
+SRR25008972	319952	141074427	Metagenomic of Cacajao melanocephalus: adult male intestine sample	MinION	3851_intestine_barcode10	EST	SRP445553	SAMN35839781	barcode10.fastq
+SRR41517380	406623	143719134	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1598_liver	AMPLICON	SRP750949	SAMN64612218	CH_1598_liver.dehosted.fastq.gz
+SRR41463459	254571	147457471	SMART-9n-ONT sequencing of oropharyngeal and rectal swabs pool from Marmosops incanus	GridION	sample-SM_55_swab	RNA-Seq	SRP750949	SAMN64520646	sample-SM_55_swab.fastq.bz2
+SRR33752219	281965	148978845	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2742	WGS	SRP588672	SAMN48792193	NHP_2742_Brazil_SP_SaoPaulo_2017-12-22_mapped.fastq
+SRR25008975	396563	150090283	Metagenomic of Alouatta ululata: adult female liver sample	MinION	3809_intestine_barcode8	EST	SRP445553	SAMN35839778	barcode07.fastq
+SRR25008977	302233	153129467	Metagenomic of Alouatta ululata: adult female plasma sample	MinION	3809_plasma_barcode5	EST	SRP445553	SAMN35839776	barcode05.fastq
+SRR33752268	302435	153440930	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2674	WGS	SRP588672	SAMN48792149	New_NHP_2674_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-17_mapped.fastq
+SRR25008980	432443	161977467	Metagenomic of Brachyteles arachnoides: adult female plasma sample	MinION	2049_plasma_barcode20	EST	SRP445553	SAMN35839791	barcode20.fastq
+SRR41463453	317793	162609518	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_299_swabrectal	RNA-Seq	SRP750949	SAMN64520706	sample-SM_299_swabrectal.fastq.bz2
+SRR41463474	562142	165461562	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_292_swaboral	RNA-Seq	SRP750949	SAMN64520686	sample-SM_292_swaboral.fastq.bz2
+SRR41463487	368994	168202810	SMART-9n-ONT sequencing of oropharyngeal swab from Cavia aperea	GridION	sample-SM_107_swaboral	RNA-Seq	SRP750949	SAMN64520674	sample-SM_107_swaboral.fastq.bz2
+SRR41464393	602471	171906565	SMART-9n-ONT metagenome of Callithrix penicillata: liver	GridION	primates - LACOI160_liver_wivi_10	OTHER	SRP750949	SAMN64538928	NP_160_liver.fastq.bz2
+SRR33752253	309212	172350656	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2710	WGS	SRP588672	SAMN48792162	New_NHP_2710_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-14_mapped.fastq
+SRR33752191	347015	172785340	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2457	WGS	SRP588672	SAMN48792139	New_NHP_2457_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-03_mapped.fastq
+SRR33752254	330242	175212298	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2708	WGS	SRP588672	SAMN48792161	New_NHP_2708_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-11_mapped.fastq
+SRR41463470	390281	183618176	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_54_liver	RNA-Seq	SRP750949	SAMN64520645	sample-SM_54_liver.fastq.bz2
+SRR25008979	553445	189740575	Metagenomic of Brachyteles arachnoides: adult male intestine sample	MinION	3078_intestine_barcode3	EST	SRP445553	SAMN35839774	barcode03.fastq
+SRR33752262	373188	199224801	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2680	WGS	SRP588672	SAMN48792154	New_NHP_2680_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-14_mapped.fastq
+SRR33752226	407008	199435627	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2684	WGS	SRP588672	SAMN48792187	NHP_2684_Brazil_SP_SaoPaulo_2017-12-16_mapped.fastq
+SRR41517379	561512	201042215	SMART-9n-ONT sequencing of Glossophaga soricina: liver metagenome	GridION	CH_1599_liver	AMPLICON	SRP750949	SAMN64612219	CH_1599_liver.dehosted.fastq.gz
+SRR33752270	393533	204655439	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2672	WGS	SRP588672	SAMN48792147	New_NHP_2672_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-17_mapped.fastq
+SRR41463477	560705	206022394	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_291_swaboral	RNA-Seq	SRP750949	SAMN64520683	sample-SM_291_swaboral.fastq.bz2
+SRR41463480	266846	209761672	SMART-9n-ONT sequencing of rectal swab from Cavia aperea	GridION	sample-SM_108_swabrectal	RNA-Seq	SRP750949	SAMN64520680	sample-SM_108_swabrectal.fastq.bz2
+SRR41464408	528588	211092371	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas95_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538914	NP_95_swabrectal.fastq.bz2
+SRR33752225	440140	219132885	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2688	WGS	SRP588672	SAMN48792188	NHP_2688_Brazil_SP_SaoPaulo_2017-12-17_mapped.fastq
+SRR41463498	228694	222225512	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_103_swaboral	RNA-Seq	SRP750949	SAMN64520664	sample-SM_103_swaboral.fastq.bz2
+SRR33752276	454728	225292991	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2510	WGS	SRP588672	SAMN48792141	New_NHP_2510_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-05_mapped.fastq
+SRR41463491	236930	228659819	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_105_swabrectal	RNA-Seq	SRP750949	SAMN64520670	sample-SM_105_swabrectal.fastq.bz2
+SRR41463462	437121	229376286	SMART-9n-ONT sequencing of rectal swab from Oligoryzomys stramineus	GridION	sample-SM_296_swabrectal	RNA-Seq	SRP750949	SAMN64520698	sample-SM_296_swabrectal.fastq.bz2
+SRR33752257	484365	243363398	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2701	WGS	SRP588672	SAMN48792159	New_NHP_2701_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-07_mapped.fastq
+SRR33752261	511264	243828033	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2681	WGS	SRP588672	SAMN48792155	New_NHP_2681_Brazil_SP_SaoPaulo_PEAL_Alouatta_2017-12-11_mapped.fastq
+SRR33752258	484434	245680066	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2691	WGS	SRP588672	SAMN48792158	New_NHP_2691_Brazil_SP_SaoPaulo_North_Alouatta_2017-12-08_mapped.fastq
+SRR25008989	586745	246501640	Metagenomic of Cacajao melanocephalus: adult male lung sample	MinION	3851_lung_barcode11	EST	SRP445553	SAMN35839782	barcode11.fastq
+SRR41463471	652535	249525138	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_293_swaboral	RNA-Seq	SRP750949	SAMN64520689	sample-SM_293_swaboral.fastq.bz2
+SRR41517374	657191	250023436	SMART-9n-ONT sequencing of Phyllostomus discolor: liver metagenome	GridION	CH_1573_liver	AMPLICON	SRP750949	SAMN64612223	CH_1573_liver.dehosted.fastq.gz
+SRR25008991	711609	254257706	Metagenomic of Brachyteles arachnoides: adult male plasma sample	MinION	3078_plasma_barcode1	EST	SRP445553	SAMN35839772	barcode01.fastq
+SRR41463467	770105	261019332	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_294_swaboral	RNA-Seq	SRP750949	SAMN64520692	sample-SM_294_swaboral.fastq.bz2
+SRR41463489	349831	261340129	SMART-9n-ONT sequencing of oropharyngeal and rectal swabs pool from Nectomys squamipes	GridION	sample-SM_106_swab	RNA-Seq	SRP750949	SAMN64520672	sample-SM_106_swab.fastq.bz2
+SRR41463499	374947	265921157	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_103_swabrectal	RNA-Seq	SRP750949	SAMN64520663	sample-SM_103_swabrectal.fastq.bz2
+SRR33752249	601563	273364933	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2778	WGS	SRP588672	SAMN48792166	New_NHP_2778_Brazil_SP_SaoPaulo_borderPEAL_Alouatta_2017-12-29_mapped.fastq
+SRR41463501	382169	278389440	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_102_swabrectal	RNA-Seq	SRP750949	SAMN64520661	sample-SM_102_swabrectal.fastq.bz2
+SRR41463454	667844	283344120	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_299_swaboral	RNA-Seq	SRP750949	SAMN64520705	sample-SM_299_swaboral.fastq.bz2
+SRR33752260	522481	283638824	SMART-9N metagenomic sequencing of Yellow Fever virus from PNH liver tissue and mosquito pools	GridION	NHP_2682	WGS	SRP588672	SAMN48792156	New_NHP_2682_Brazil_SP_SaoPaulo_PEAL_border_Alouatta_2017-12-11_mapped.fastq
+SRR41463515	341898	299200290	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_51_liver	RNA-Seq	SRP750949	SAMN64520640	sample-SM_51_liver.fastq.bz2
+SRR41463496	783400	305181641	SMART-9n-ONT sequencing of oropharyngeal swab from Gracilinanus agilis	GridION	sample-SM_104_swaboral	RNA-Seq	SRP750949	SAMN64520666	sample-SM_104_swaboral.fastq.bz2
+SRR41463502	668277	316570512	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_102_swaboral	RNA-Seq	SRP750949	SAMN64520660	sample-SM_102_swaboral.fastq.bz2
+SRR25008978	764313	324366550	Metagenomic of Brachyteles arachnoides: adult male lung sample	MinION	3078_lung_barcode4	EST	SRP445553	SAMN35839775	barcode04.fastq
+SRR41463468	556017	325601635	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_294_swabrectal	RNA-Seq	SRP750949	SAMN64520691	sample-SM_294_swabrectal.fastq.bz2
+SRR41463457	689710	328356662	SMART-9n-ONT sequencing of oropharyngeal swab from Cavia aperea	GridION	sample-SM_298_swaboral	RNA-Seq	SRP750949	SAMN64520702	sample-SM_298_swaboral.fastq.bz2
+SRR41464391	768704	334887172	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas167_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538904	NP_167_swabrectal.fastq.bz2
+SRR41463450	436412	336632277	SMART-9n-ONT sequencing of oropharyngeal and rectal swabs pool from Cavia aperea	GridION	sample-SM_56_swab	RNA-Seq	SRP750949	SAMN64520648	sample-SM_56_swab.fastq.bz2
+SRR41463458	927588	351765199	SMART-9n-ONT sequencing of oropharyngeal swab from Nectomys squamipes	GridION	sample-SM_297_swaboral	RNA-Seq	SRP750949	SAMN64520701	sample-SM_297_swaboral.fastq.bz2
+SRR41463509	632891	355785692	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_59_swabrectal	RNA-Seq	SRP750949	SAMN64520654	sample-SM_59_swabrectal.fastq.bz2
+SRR41463466	267102	356846464	SMART-9n-ONT sequencing of liver from Didelphis albiventris	GridION	sample-SM_295_liver	RNA-Seq	SRP750949	SAMN64520693	sample-SM_295_liver.fastq.bz2
+SRR41464410	1263931	365849142	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas94_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538912	NP_94_swabrectal.fastq.bz2
+SRR25008973	1022505	381494526	Metagenomic of Cacajao melanocephalus: adult male liver sample	MinION	3851_liver_barcode9	EST	SRP445553	SAMN35839780	barcode09.fastq
+SRR41463508	226786	388243382	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_59_liver	RNA-Seq	SRP750949	SAMN64520655	sample-SM_59_liver.fastq.bz2
+SRR41463511	594295	398525601	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_58_swabrectal	RNA-Seq	SRP750949	SAMN64520652	sample-SM_58_swabrectal.fastq.bz2
+SRR41464387	2162919	399858120	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas168_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538908	NP_168_swabrectal.fastq.bz2
+SRR41464388	945893	415694290	SMART-9n-ONT metagenome of Callithrix penicillata: oropharyngeal swab	GridION	primates - veredas168_oropharyngeal swab_wivi_18	OTHER	SRP750949	SAMN64538907	NP_168_swaboral.fastq.bz2
+SRR41463497	487595	431564201	SMART-9n-ONT sequencing of rectal swab from Gracilinanus agilis	GridION	sample-SM_104_swabrectal	RNA-Seq	SRP750949	SAMN64520665	sample-SM_104_swabrectal.fastq.bz2
+SRR41463514	455339	437922287	SMART-9n-ONT sequencing of oropharyngeal and rectal swabs pool from Marmosops incanus	GridION	sample-SM_52_swab	RNA-Seq	SRP750949	SAMN64520641	sample-SM_52_swab.fastq.bz2
+SRR25008976	1369322	498612131	Metagenomic of Alouatta ululata: adult female intestine sample	MinION	3809_liver_barcode7	EST	SRP445553	SAMN35839777	barcode06.fastq
+SRR41463472	814200	501663568	SMART-9n-ONT sequencing of rectal swab from Nectomys squamipes	GridION	sample-SM_293_swabrectal	RNA-Seq	SRP750949	SAMN64520688	sample-SM_293_swabrectal.fastq.bz2
+SRR25008990	1350206	507654682	Metagenomic of Brachyteles arachnoides: adult male liver sample	MinION	3078_liver_barcode2	EST	SRP445553	SAMN35839773	barcode02.fastq
+SRR41464413	1552636	520933509	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas166_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538901	NP_166_swabrectal.fastq.bz2
+SRR41464411	1906010	521241669	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas93_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538911	NP_93_swabrectal.fastq.bz2
+SRR41463451	374017	549116502	SMART-9n-ONT sequencing of liver from Marmosops incanus	GridION	sample-SM_55_liver	RNA-Seq	SRP750949	SAMN64520647	sample-SM_55_liver.fastq.bz2
+SRR41463483	451797	549405963	SMART-9n-ONT sequencing of lungs from Cavia aperea	GridION	sample-SM_108_lungs	RNA-Seq	SRP750949	SAMN64520678	sample-SM_108_lungs.fastq.bz2
+SRR41463463	1504787	615861812	SMART-9n-ONT sequencing of oropharyngeal swab from Oligoryzomys stramineus	GridION	sample-SM_296_swaboral	RNA-Seq	SRP750949	SAMN64520697	sample-SM_296_swaboral.fastq.bz2
+SRR41463490	620809	717575798	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_106_liver	RNA-Seq	SRP750949	SAMN64520671	sample-SM_106_liver.fastq.bz2
+SRR41464402	1605691	739110717	SMART-9n-ONT metagenome of Callithrix penicillata: oropharyngeal swab	GridION	primates - veredas166_oropharyngeal swab_wivi_18	OTHER	SRP750949	SAMN64538902	NP_166_swaboral.fastq.bz2
+SRR41464386	1757863	783285542	SMART-9n-ONT metagenome of Callithrix penicillata: rectal swab	GridION	primates - veredas92_rectal swab_wivi_17	OTHER	SRP750949	SAMN64538909	NP_92_swabrectal.fastq.bz2
+SRR41463500	931898	835552322	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_103_liver	RNA-Seq	SRP750949	SAMN64520662	sample-SM_103_liver.fastq.bz2
+SRR41463495	1033844	952429395	SMART-9n-ONT sequencing of liver from Gracilinanus agilis	GridION	sample-SM_104_liver	RNA-Seq	SRP750949	SAMN64520667	sample-SM_104_liver.fastq.bz2
+SRR41463473	1243599	1330566701	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_293_liver	RNA-Seq	SRP750949	SAMN64520687	sample-SM_293_liver.fastq.bz2
+SRR41463464	3950324	1435242388	SMART-9n-ONT sequencing of liver from Oligoryzomys stramineus	GridION	sample-SM_296_liver	RNA-Seq	SRP750949	SAMN64520696	sample-SM_296_liver.fastq.bz2
+SRR41463455	3624710	1528085001	SMART-9n-ONT sequencing of liver from Cavia aperea	GridION	sample-SM_298_liver	RNA-Seq	SRP750949	SAMN64520704	sample-SM_298_liver.fastq.bz2
+SRR41463476	1320573	1602357373	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_292_liver	RNA-Seq	SRP750949	SAMN64520684	sample-SM_292_liver.fastq.bz2
+SRR41463492	913764	1637604350	SMART-9n-ONT sequencing of liver from Cavia aperea	GridION	sample-SM_53_liver	RNA-Seq	SRP750949	SAMN64520643	sample-SM_53_liver.fastq.bz2
+SRR41463494	1662887	1695733970	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_105_liver	RNA-Seq	SRP750949	SAMN64520668	sample-SM_105_liver.fastq.bz2
+SRR41463506	1519838	1789117146	SMART-9n-ONT sequencing of liver from Oligoryzomys stramineus	GridION	sample-SM_101_liver	RNA-Seq	SRP750949	SAMN64520657	sample-SM_101_liver.fastq.bz2
+SRR41463461	4042558	1848117439	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_297_liver	RNA-Seq	SRP750949	SAMN64520699	sample-SM_297_liver.fastq.bz2
+SRR41517368	4390689	1925442289	SMART-9n-ONT sequencing of Platyrrhinus lineatus: liver metagenome	GridION	CH_1863_liver	AMPLICON	SRP750949	SAMN64612229	CH_1863_liver.dehosted.fastq.gz
+SRR41463479	1648336	1983065848	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_291_liver	RNA-Seq	SRP750949	SAMN64520681	sample-SM_291_liver.fastq.bz2
+SRR41463504	2245309	2130376366	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_102_liver	RNA-Seq	SRP750949	SAMN64520659	sample-SM_102_liver.fastq.bz2
+SRR41463469	2003493	2333041883	SMART-9n-ONT sequencing of liver from Nectomys squamipes	GridION	sample-SM_294_liver	RNA-Seq	SRP750949	SAMN64520690	sample-SM_294_liver.fastq.bz2
+SRR41463503	1914032	2921143172	SMART-9n-ONT sequencing of liver from Marmosops incanus	GridION	sample-SM_52_liver	RNA-Seq	SRP750949	SAMN64520642	sample-SM_52_liver.fastq.bz2
+SRR41463484	2257399	2955487342	SMART-9n-ONT sequencing of liver from Cavia aperea	GridION	sample-SM_108_liver	RNA-Seq	SRP750949	SAMN64520677	sample-SM_108_liver.fastq.bz2
+SRR41463488	3026791	3411918809	SMART-9n-ONT sequencing of liver from Cavia aperea	GridION	sample-SM_107_liver	RNA-Seq	SRP750949	SAMN64520673	sample-SM_107_liver.fastq.bz2

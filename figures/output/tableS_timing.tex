@@ -1,0 +1,44 @@
+% 補足 = 実行時間＋ kraken2 classified（TOST 1 行）＋ アセンブリ要約（1 行/arm）
+% 転記元 = internal evaluation record (2026-12-08) / speedP.txt / internal evaluation record (2026-12-08)
+%        + internal evaluation record (2026-12-10) + notes/eval_design_20261205.md S5-4
+%        + internal evaluation record (2026-12-07) S1/S2(axis2, axis5) + handoff S2
+% src(2026-12-11 4th-review M2): x7 = cutadapt recipe variant（arms/x7.sh ＝ cutadapt -j 4 -O 13 -e 0.1 -n 3・
+%   アーカイブ ncphri/trimTSO-paper-analysis に収蔵済み・値は ext47 記録（mastertable §1/§2/§5）。
+%   A development-build row (85.2917/935.19/1133.87・not a cutadapt recipe; its build source
+%   and adapter file are not in the archive) was removed from the manuscript per author
+%   instruction (2026-12-11) = values remain verbatim in the internal archive (mastertable S1).
+\begin{table}[htbp]
+\centering
+\caption{Runtime: trimTSO vs cutadapt x10 (relative factors and absolute anchors).}
+\label{tab:timing}
+\small
+\begin{tabular}{lll}
+\hline
+Measurement & Recorded value & Source \\
+\hline
+trimTSO / x10 (authoritative) & 1.752 overall; 3-pass mean 1.753, median 1.752; per-pass 1.827 / 1.680 / 1.752 & speed 52 \\
+trimTSO / x10 (separate session) & 1.844 (3-pass mean 1.845, median 1.847, range 1.760--1.928) & speedP \\
+Development-lineage build (output byte-identical to the published build) / x10, same session & 1.815 ($+3.6\%$ vs the authoritative value; same-session timing ratio 1.016$\times$ vs the trimTSO arm) & speedP \\
+pairfix (external, solo) & HCM31 908\,s $\to$ 16\,s ($\approx$57$\times$); HCM107 22\,s; HCM11 18\,s; CTRL 64\,s $\to$ 57\,s (same speed) & pairfix ext75 \\
+\hline
+\end{tabular}
+\par\medskip
+\footnotesize Headline claim: trimTSO is ${\sim}$1.75--1.84$\times$ slower than x10 (handoff: ``約 1.75〜1.84 倍''), i.e.\ a small overhead for $-$89.1\% residual; the pairfix version additionally removes a quadratic fallback path (908\,s $\to$ 16\,s on HCM31).\end{table}
+\begin{table}[htbp]
+\centering
+\caption{Downstream one-liners per arm (Set B, medians / 10-sample means): kraken2 classified\% and megahit$+$QUAST auN. Verbatim from mastertable (axis 2, axis 5).}
+\label{tab:timingdown}
+\small
+\begin{tabular}{lrrr}
+\hline
+Arm & classified\% (median) & QUAST auN ($-$m 200) & QUAST auN ($-$m 500) \\
+\hline
+none & 85.0809 & 920.73 & 1092.68 \\
+x7 & 85.2279 & 929.32 & 1122.66 \\
+x10 & 85.2713 & 936.58 & 1133.42 \\
+x11 & 85.2918 & 934.09 & 1134.22 \\
+trimTSO & 85.2863 & 937.21 & 1135.64 \\
+\hline
+\end{tabular}
+\par\medskip
+\footnotesize The published trimTSO build reproduces the frozen arm outputs byte-identically on representative samples (published-build re-run: 12/12 stream md5 identical; the 63/63 md5 cross-check, types \S2 note, compares development-lineage builds). kraken2: trimTSO 85.2863 vs x10 85.2713, median diff $+$0.0134\,pp, TOST $\delta = \pm 0.1$\,pp $p = 0.0420$ --- equivalence established, superiority not claimed (types \S4 / handoff \S2). Assembly: trimTSO slightly above x10/x11 on Total/auN, clearly above none (contigs $-$5.5\%, Largest $+$22\%). x7: a further cutadapt recipe variant of the comparator battery (arms/x7.sh); recipe in the analysis archive.\end{table}

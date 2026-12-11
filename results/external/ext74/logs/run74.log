@@ -1,0 +1,131 @@
+Detecting adapter sequence for read1...
+Detecting adapter sequence for read1...
+GTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGT
+
+TGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTG
+Read1 before filtering:
+total reads: 30749
+total bases: 31694247
+Q20 bases: 17677337(55.7746%)
+Q30 bases: 3719379(11.7352%)
+
+Read1 after filtering:
+total reads: 0
+total bases: 0
+Q20 bases: 0(-nan%)
+Q30 bases: 0(-nan%)
+
+Filtering result:
+reads passed filter: 0
+reads failed due to low quality: 29690
+reads failed due to too many N: 0
+reads failed due to too short: 1059
+reads failed due to low complexity: 0
+reads with adapter trimmed: 891
+bases trimmed due to adapters: 147124
+
+Duplication rate (may be overestimated since this is SE data): 0%
+
+JSON report: fp_in74/SRR41463482_fastp.json
+HTML report: fp_in74/SRR41463482_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR41463482.fastq -o fp_in74/SRR41463482_fp_R1.fastq.gz --thread 4 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in74/SRR41463482_fastp.html -j fp_in74/SRR41463482_fastp.json 
+fastp v0.23.2, time used: 11 seconds
+[2026-12-10 09:10:51] fastp SRR41463482 rc=0 sec=11
+
+Read1 before filtering:
+total reads: 47581
+total bases: 30862639
+Q20 bases: 16952823(54.9299%)
+Q30 bases: 3517735(11.398%)
+
+Read1 after filtering:
+total reads: 11
+total bases: 1841
+Q20 bases: 1697(92.1782%)
+Q30 bases: 1671(90.7659%)
+
+Filtering result:
+reads passed filter: 11
+reads failed due to low quality: 44681
+reads failed due to too many N: 0
+reads failed due to too short: 2887
+reads failed due to low complexity: 2
+reads with adapter trimmed: 825
+bases trimmed due to adapters: 91014
+
+Duplication rate (may be overestimated since this is SE data): 0.00210168%
+
+JSON report: fp_in74/SRR41463493_fastp.json
+HTML report: fp_in74/SRR41463493_fastp.html
+
+/usr/local/bin/fastp -i raw/SRR41463493.fastq -o fp_in74/SRR41463493_fp_R1.fastq.gz --thread 4 --low_complexity_filter --adapter_fasta /home/ngsuser/Documents/261029Fastq/analysis/adapters/PaFuM2_adapters_noTSO.fa -5 -3 -M 30 -q 30 -u 25 --length_required 50 --trim_poly_g -h fp_in74/SRR41463493_fastp.html -j fp_in74/SRR41463493_fastp.json 
+fastp v0.23.2, time used: 13 seconds
+[2026-12-10 09:10:54] fastp SRR41463493 rc=0 sec=14
+[2026-12-10 09:10:54] trim_x10_RLB SRR41463482 rc=0 sec=0
+[2026-12-10 09:10:54] trim_x10_RLB SRR41463493 rc=0 sec=0
+Configuration:
+Input file 1: fp_in74/SRR41463493_fp_R1.fastq.gz
+Output file 1: work74/SRR41463493_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+Configuration:
+Input file 1: fp_in74/SRR41463482_fp_R1.fastq.gz
+Output file 1: work74/SRR41463482_trimTSO_RLB/t1.fastq
+Adapter file: work/ext70/fa/TSO2H2_paperRLB.fa
+Match length: 10
+Min read length: 0
+Max mismatches: 0.05
+Max indels (end trim): 1
+Recursive: true
+Partial: true
+Gzip output: false
+Threads: 4
+Loaded 3 adapter sequences:
+TSO_fwd: GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG
+TSO_RC: CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC
+PRIMER_FWD25: TTTTTCGTGCGCCGCTTCAAC
+Processing (records per chunk: 400000)...
+
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	0
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	0
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	0
+----------------------------------------
+Total trimmed reads: 0
+Trimming statistics written to: work74/SRR41463482_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-10 09:10:54] trim_trimTSO_RLB SRR41463482 rc=0 sec=0
+
+Processed 11 reads
+Completed
+
+=== Adapter Trimming Statistics ===
+Adapter Name	Sequence	Trimmed Reads
+----------------------------------------
+TSO_fwd	GCTAATCATTGCTTTTTCGTGCGCCGCTTCAACATGGG	0
+TSO_RC	CCCATGTTGAAGCGGCGCACGAAAAAGCAATGATTAGC	0
+PRIMER_FWD25	TTTTTCGTGCGCCGCTTCAAC	0
+----------------------------------------
+Total trimmed reads: 0
+Trimming statistics written to: work74/SRR41463493_trimTSO_RLB/t1_trimming_stats.txt
+[2026-12-10 09:10:54] trim_trimTSO_RLB SRR41463493 rc=0 sec=0
+[2026-12-10 09:10:54] TRIM_MOVED SRR41463493 trimTSO_RLB
+[2026-12-10 09:10:54] score74 SRR41463493 rc=0
+[2026-12-10 09:10:54] score74 SRR41463482 rc=0
+[2026-12-10 09:10:54] DRV74_ALL_DONE

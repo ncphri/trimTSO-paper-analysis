@@ -1,0 +1,14 @@
+# end74d label=d_HCM31_R1_raw file=work/ext70/raw/SRR41469199_1.fastq
+n_reads	1550576
+rlb_tail0	53169
+rlb_tail1_3	576
+rlb_tail4_10	2112
+rlb_tail11_30	7217
+rlb_deep	65062
+rlb_head0	72087
+rlb_head1_3	577
+rlb_head4plus	55472
+ont5p_flush	0
+ont3p_flush	0
+ont5p_anywhere	0
+ont3p_anywhere	0

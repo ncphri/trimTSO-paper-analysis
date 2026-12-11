@@ -1,0 +1,10 @@
+# end74b label=resB_EXT_HCM31_x10_RLB_R1 file=work/ext71/out/EXT_HCM31_x10_RLB_R1.fastq.gz
+n_reads	1278904
+any13_reads	1341
+term_reads	957
+int_reads	388
+both_reads	4
+term_reads_k14plus	755
+int_reads_k14plus	299
+khist_term_13to36	202:40:25:18:26:16:24:15:52:47:26:27:396:13:10:16:0:1:0:0:3:0:0:0
+khist_int_13to36	89:23:53:68:23:17:18:13:44:11:7:3:6:1:1:1:0:0:2:0:5:0:0:3

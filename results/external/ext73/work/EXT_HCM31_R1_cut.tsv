@@ -1,0 +1,5 @@
+sample	mate	arm	read_class	base_n	present	dropped	unchanged	shortened	lengthened	same_len_diff	changed_pct	mean_delta_len	p50_delta_len
+EXT_HCM31	R1	trimTSO (RLB window)	noTSO	1180409	1132349	48060	1068488	63861	0	0	9.4815	-11.4	-12
+EXT_HCM31	R1	trimTSO (RLB window)	TSO	98495	96372	2123	123	96249	0	0	99.8751	-14.82	-13
+EXT_HCM31	R1	x10_RLB	noTSO	1180409	1180409	0	1148538	31871	0	0	2.7	-12.46	-12
+EXT_HCM31	R1	x10_RLB	TSO	98495	98495	0	1010	97485	0	0	98.9746	-14.77	-13

@@ -1,0 +1,8 @@
+sample	mate	n_noTSO	changed	dropped	category	count
+EXT_RVA100s	R1	63754	23614	0	changed:endmatch_10bp_3p	4845
+EXT_RVA100s	R1	63754	23614	0	changed:endmatch_10bp_5p	8
+EXT_RVA100s	R1	63754	23614	0	changed:endmatch_11bp_3p	8309
+EXT_RVA100s	R1	63754	23614	0	changed:endmatch_11bp_5p	11
+EXT_RVA100s	R1	63754	23614	0	changed:endmatch_12bp_3p	9356
+EXT_RVA100s	R1	63754	23614	0	changed:endmatch_12bp_5p	7
+EXT_RVA100s	R1	63754	23614	0	changed:no_endmatch_10_12	1078

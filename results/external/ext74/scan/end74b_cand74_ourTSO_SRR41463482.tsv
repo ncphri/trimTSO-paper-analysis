@@ -1,0 +1,10 @@
+# end74b label=cand74_ourTSO_SRR41463482 file=raw/SRR41463482.fastq
+n_reads	30749
+any13_reads	3
+term_reads	0
+int_reads	3
+both_reads	0
+term_reads_k14plus	0
+int_reads_k14plus	0
+khist_term_13to36	0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	3:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0

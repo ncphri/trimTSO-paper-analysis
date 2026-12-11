@@ -1,0 +1,10 @@
+# end74b label=resB_EXT_RVA13s_trimTSO (RLB window) file=work/ext70/out/EXT_RVA13s_trimTSO (RLB window)_R1.fastq.gz
+n_reads	126013
+any13_reads	176
+term_reads	0
+int_reads	176
+both_reads	0
+term_reads_k14plus	0
+int_reads_k14plus	172
+khist_term_13to36	0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	4:2:0:3:3:1:3:10:14:4:2:9:11:27:0:1:2:3:1:2:3:5:2:64

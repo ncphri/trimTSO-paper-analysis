@@ -1,0 +1,40 @@
+poolJ2 / poolJ3 synthetic-pool generation record (added 2026-12-11)
+====================================================================
+Purpose: record the generation seeds and launch form of the held-out
+synthetic pools poolJ2 / poolJ3 used in the paper's synthetic benchmark
+(seeds 5102 / 5103). They were generated on 2026-12-08 (JST) in the
+volatile workspace work/ext51 on the analysis host, which was later
+deleted and is not archived; this file preserves the launch record.
+
+Seeds:
+  poolJ  (primary pool)  seed = 3301   (gen33.py default)
+  poolJ2                 seed = 5102
+  poolJ3                 seed = 5103
+
+Generator and launch form:
+  gen51.py = verbatim copy of scripts/synth/gen33.py with only the OUT
+  directory changed. Documented usage (gen33.py / gen60.py header):
+      python3 gen51.py <POOL> <N_PER> <seed>
+  Launches used for the two held-out pools (N_PER = 2000; 78 junction-
+  type specs x 2000 = 156,000 read pairs per pool, with truth table):
+      python3 gen51.py poolJ2 2000 5102
+      python3 gen51.py poolJ3 2000 5103
+  Both runs completed on 2026-12-08 ("GENJ_OK" x2 in the run record).
+
+Regeneration with the archived scripts:
+  scripts/synth/gen60.py is the archived rebuilt generator for the same
+  78 specs; it can regenerate poolJ2 / poolJ3 with the same seeds:
+      python3 scripts/synth/gen60.py poolJ2 2000 5102
+      python3 scripts/synth/gen60.py poolJ3 2000 5103
+
+Output names (ext51): SYN_poolJ2_R1.fastq.gz / SYN_poolJ2_R2.fastq.gz
+and SYN_poolJ3_R1.fastq.gz / SYN_poolJ3_R2.fastq.gz (+ truth).
+Gzip md5 prefixes as recorded at collection time:
+  poolJ2 R1 96a56fea... / R2 01599998...
+  poolJ3 R1 464e571a... / R2 5c3f9bf0...
+
+Source records (internal progress notes, 2026-12-08 / 2026-12-09):
+  internal evaluation record (2026-12-08)  section 1 (seeds, gen51.py,
+    78 specs x 2000, GENJ_OK x2, arm runs)
+  internal evaluation record (2026-12-09)  (poolJ2 seed=5102 / poolJ3
+    seed=5103; ext51 deleted, regeneration via gen60.py sufficient)

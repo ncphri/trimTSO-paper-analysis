@@ -1,0 +1,14 @@
+# end74 label=trim_EXT_RVA13s_x10_RLB_R1 file=work/ext71/out/EXT_RVA13s_x10_RLB_R1.fastq.gz
+n_reads	126013
+len_lt13	0
+len_lt50	3
+len_lt100	1040
+any13_reads	201
+end_reads	0
+int_reads	201
+end_reads_k14plus	0
+int_reads_k14plus	197
+khist_end_13to36	0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	5:2:0:5:2:6:1:16:6:1:1:2:12:14:0:0:0:2:2:2:3:3:1:128
+occ_end_total	0
+occ_int_total	214

@@ -1,0 +1,12 @@
+DL SRR41463482 rc=3
+DL SRR41463493 rc=3
+
+
+2026-12-10T00:08:04 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-10T00:08:04 prefetch.3.0.3: Current preference is set to retrieve SRA Normalized Format files with full base quality scores.
+2026-12-10T00:08:05 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-10T00:08:05 prefetch.3.0.3: 1) 'SRR41463493' is found locally
+2026-12-10T00:08:05 prefetch.3.0.3: /dev/null (not a file) is found locally: consider it complete
+2026-12-10T00:08:05 prefetch.3.0.3: 1) 'SRR41463482' is found locally
+DL SRR41463493 prefetch=0 fqdump=0
+DL SRR41463482 prefetch=0 fqdump=0

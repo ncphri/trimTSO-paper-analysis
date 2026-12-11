@@ -1,0 +1,14 @@
+# end74 label=fpin_EXT_HCM31_fp_R2 file=work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+n_reads	1278904
+len_lt13	0
+len_lt50	0
+len_lt100	519700
+any13_reads	46137
+end_reads	28068
+int_reads	18072
+end_reads_k14plus	2
+int_reads_k14plus	18057
+khist_end_13to36	28066:0:0:0:0:0:0:0:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:1
+khist_int_13to36	15:755:10541:36:1914:1008:231:1005:101:27:750:8:36:46:75:747:5:726:5:32:6:2:3:17
+occ_end_total	28068
+occ_int_total	18091

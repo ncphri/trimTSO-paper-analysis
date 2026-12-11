@@ -1,0 +1,283 @@
+% 補足 = 外部検証（生成: figures/tableS_external_gen.py・tsv からの機械整形＝転記のみ）
+% 転記元 = results/external/ext71/score/comparison9.tsv（63 行）
+%        + results/external/ext72/{metrics3,ratio3}.tsv（ext72 3 指標統一）
+%        + results/external/ext73/independence73.tsv（ext73 独立性）
+%        + internal evaluation record (2026-12-10) S3（誤切断上界・長分布）
+%        + internal evaluation record (2026-12-10)（ONT 約 2 倍機構）
+%        + internal evaluation record (2026-12-09) S6（位置づけ・HCM/RVA 分離）
+% 注: HCM107/HCM11 ＝ 先頭 100 万ペア部分解析（basis=sub1m）＝ 全量と区別。RVA ＝ 単端 ONT。
+\begin{table}[htbp]\centering
+\caption{External validation, 8-arm window-residual comparison (RLB $=$ paper RLB adapter set; our $=$ TSO2H2 set; values in \%, R1/R2). Verbatim from ext71 comparison9.tsv; internal development-arm rows removed \textemdash\ 56 of 63 shown.}
+\label{tab:ext8arm}
+\footnotesize
+\begin{tabular}{lllrrrrr}
+\hline
+Sample & basis & arm & RLBwin R1 & RLBwin R2 & ourwin R1 & ourwin R2 & src \\
+\hline
+EXT\_HCM31 & full & none & 9.46 & 9.20 & 0.00 & 0.00 & 70 \\
+EXT\_HCM31 & full & trimTSO & 9.61 & 9.36 & 0.00 & 0.00 & 70 \\
+EXT\_HCM31 & full & trimTSO (RLB window) & 0.01 & 0.01 & 0.00 & 0.00 & 70 \\
+EXT\_HCM31 & full & trimTSO (NEB control) & 9.61 & 9.36 & 0.00 & 0.00 & 70 \\
+EXT\_HCM31 & full & x10 & 9.46 & 9.20 & 0.00 & 0.00 & 70 \\
+EXT\_HCM31 & full & x11 & 9.46 & 9.20 & 0.00 & 0.00 & 70 \\
+EXT\_HCM31 & full & x10\_RLB & 1.76 & 1.55 & 0.00 & 0.00 & 71 \\
+EXT\_HCM31 & full & x11\_RLB & 0.22 & 0.20 & 0.00 & 0.00 & 71 \\
+EXT\_HCM107 & sub1m & none & 8.69 & 8.94 & 0.00 & 0.00 & 70 \\
+EXT\_HCM107 & sub1m & trimTSO & 9.41 & 9.57 & 0.00 & 0.00 & 70 \\
+EXT\_HCM107 & sub1m & trimTSO (RLB window) & 0.03 & 0.03 & 0.00 & 0.00 & 70 \\
+EXT\_HCM107 & sub1m & trimTSO (NEB control) & not run & not run & not run & not run & - \\
+EXT\_HCM107 & sub1m & x10 & 8.69 & 8.94 & 0.00 & 0.00 & 70 \\
+EXT\_HCM107 & sub1m & x11 & 8.69 & 8.94 & 0.00 & 0.00 & 71 \\
+EXT\_HCM107 & sub1m & x10\_RLB & 1.88 & 1.98 & 0.00 & 0.00 & 71 \\
+EXT\_HCM107 & sub1m & x11\_RLB & 0.29 & 0.28 & 0.00 & 0.00 & 71 \\
+EXT\_HCM11 & sub1m & none & 5.34 & 5.31 & 0.00 & 0.00 & 70 \\
+EXT\_HCM11 & sub1m & trimTSO & 6.06 & 5.97 & 0.00 & 0.00 & 70 \\
+EXT\_HCM11 & sub1m & trimTSO (RLB window) & 0.01 & 0.01 & 0.00 & 0.00 & 70 \\
+EXT\_HCM11 & sub1m & trimTSO (NEB control) & not run & not run & not run & not run & - \\
+EXT\_HCM11 & sub1m & x10 & 5.34 & 5.31 & 0.00 & 0.00 & 70 \\
+EXT\_HCM11 & sub1m & x11 & 5.34 & 5.31 & 0.00 & 0.00 & 71 \\
+EXT\_HCM11 & sub1m & x10\_RLB & 1.32 & 1.32 & 0.00 & 0.00 & 71 \\
+EXT\_HCM11 & sub1m & x11\_RLB & 0.17 & 0.16 & 0.00 & 0.00 & 71 \\
+EXT\_RVA100s & full & none & 48.86 & 48.86 & 0.03 & 0.03 & 70 \\
+EXT\_RVA100s & full & trimTSO & 48.86 & 48.86 & 0.01 & 0.01 & 70 \\
+EXT\_RVA100s & full & trimTSO (RLB window) & 0.13 & 0.13 & 0.03 & 0.03 & 70 \\
+EXT\_RVA100s & full & trimTSO (NEB control) & 48.85 & 48.85 & 0.01 & 0.01 & 70 \\
+EXT\_RVA100s & full & x10 & 48.86 & 48.86 & 0.03 & 0.03 & 70 \\
+EXT\_RVA100s & full & x11 & 48.86 & 48.86 & 0.02 & 0.02 & 70 \\
+EXT\_RVA100s & full & x10\_RLB & 0.27 & 0.27 & 0.03 & 0.03 & 71 \\
+EXT\_RVA100s & full & x11\_RLB & 0.49 & 0.49 & 0.03 & 0.03 & 71 \\
+EXT\_RVA13s & full & none & 46.03 & 46.03 & 0.02 & 0.02 & 70 \\
+EXT\_RVA13s & full & trimTSO & 46.03 & 46.03 & 0.00 & 0.00 & 70 \\
+EXT\_RVA13s & full & trimTSO (RLB window) & 0.15 & 0.15 & 0.02 & 0.02 & 70 \\
+EXT\_RVA13s & full & trimTSO (NEB control) & not run & not run & not run & not run & - \\
+EXT\_RVA13s & full & x10 & 46.03 & 46.03 & 0.02 & 0.02 & 70 \\
+EXT\_RVA13s & full & x11 & 46.03 & 46.03 & 0.02 & 0.02 & 70 \\
+EXT\_RVA13s & full & x10\_RLB & 0.28 & 0.28 & 0.02 & 0.02 & 71 \\
+EXT\_RVA13s & full & x11\_RLB & 0.47 & 0.47 & 0.02 & 0.02 & 71 \\
+CTRL\_100sI & sub1m & none & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_100sI & sub1m & trimTSO & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_100sI & sub1m & trimTSO (RLB window) & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_100sI & sub1m & trimTSO (NEB control) & not run & not run & not run & not run & - \\
+CTRL\_100sI & sub1m & x10 & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_100sI & sub1m & x11 & 0.00 & 0.00 & 0.00 & 0.00 & 71 \\
+CTRL\_100sI & sub1m & x10\_RLB & 0.00 & 0.00 & 0.00 & 0.00 & 71 \\
+CTRL\_100sI & sub1m & x11\_RLB & 0.00 & 0.00 & 0.00 & 0.00 & 71 \\
+CTRL\_13sI & sub1m & none & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_13sI & sub1m & trimTSO & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_13sI & sub1m & trimTSO (RLB window) & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_13sI & sub1m & trimTSO (NEB control) & not run & not run & not run & not run & - \\
+CTRL\_13sI & sub1m & x10 & 0.00 & 0.00 & 0.00 & 0.00 & 70 \\
+CTRL\_13sI & sub1m & x11 & 0.00 & 0.00 & 0.00 & 0.00 & 71 \\
+CTRL\_13sI & sub1m & x10\_RLB & 0.00 & 0.00 & 0.00 & 0.00 & 71 \\
+CTRL\_13sI & sub1m & x11\_RLB & 0.00 & 0.00 & 0.00 & 0.00 & 71 \\
+\hline
+\end{tabular}
+\end{table}
+\begin{table}[htbp]\centering
+\caption{External validation, unified 3-metric residuals (window-residual / exact13 / shortonly, \%). Verbatim from ext72 metrics3.tsv.}
+\label{tab:ext3metrics}
+\footnotesize
+\begin{tabular}{llllrrrrr}
+\hline
+Window & group & sample & basis & arm & reads & window-res\% & exact13\% & shortonly\% \\
+\hline
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & none & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & trimTSO & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & x10 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & x11 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & x10\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_100sI\_sub1m & sub1m & x11\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & none & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & trimTSO & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & x10 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & x11 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & x10\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & CTRL\_13sI\_sub1m & sub1m & x11\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & none & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & trimTSO & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & x10 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & x11 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & x10\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM107\_sub1m & sub1m & x11\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & none & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & trimTSO & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & x10 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & x11 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & x10\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM11\_sub1m & sub1m & x11\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & none & 2557808 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & trimTSO & 2457442 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & trimTSO (RLB window) & 2457442 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & trimTSO (NEB control) & 2457442 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & x10 & 2557808 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & x11 & 2557808 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & x10\_RLB & 2557808 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_HCM31 & full & x11\_RLB & 2557808 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_RVA100s & full & none & 245692 & 0.0300 & 0.0000 & 0.0300 \\
+ourwin & external & EXT\_RVA100s & full & trimTSO & 245692 & 0.0100 & 0.0000 & 0.0100 \\
+ourwin & external & EXT\_RVA100s & full & trimTSO (RLB window) & 245692 & 0.0300 & 0.0000 & 0.0300 \\
+ourwin & external & EXT\_RVA100s & full & trimTSO (NEB control) & 245692 & 0.0100 & 0.0000 & 0.0100 \\
+ourwin & external & EXT\_RVA100s & full & x10 & 245692 & 0.0300 & 0.0000 & 0.0300 \\
+ourwin & external & EXT\_RVA100s & full & x11 & 245692 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & external & EXT\_RVA100s & full & x10\_RLB & 245692 & 0.0300 & 0.0000 & 0.0300 \\
+ourwin & external & EXT\_RVA100s & full & x11\_RLB & 245692 & 0.0300 & 0.0000 & 0.0300 \\
+ourwin & external & EXT\_RVA13s & full & none & 252026 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & external & EXT\_RVA13s & full & trimTSO & 252026 & 0.0000 & 0.0000 & 0.0000 \\
+ourwin & external & EXT\_RVA13s & full & trimTSO (RLB window) & 252026 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & external & EXT\_RVA13s & full & x10 & 252026 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & external & EXT\_RVA13s & full & x11 & 252026 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & external & EXT\_RVA13s & full & x10\_RLB & 252026 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & external & EXT\_RVA13s & full & x11\_RLB & 252026 & 0.0200 & 0.0000 & 0.0200 \\
+ourwin & internal & INT\_S20260277-N\_S1 & full & none & 622430 & 61.8650 & 61.5900 & 0.2750 \\
+ourwin & internal & INT\_S20260277-N\_S1 & full & trimTSO & 622430 & 2.1250 & 1.9450 & 0.1800 \\
+ourwin & internal & INT\_S20260277-N\_S1 & full & trimTSO (RLB window) & 622430 & 61.8650 & 61.5900 & 0.2750 \\
+ourwin & internal & INT\_S20260283-T\_S7 & full & none & 443912 & 61.5450 & 61.2800 & 0.2650 \\
+ourwin & internal & INT\_S20260283-T\_S7 & full & trimTSO & 443912 & 1.8250 & 1.6700 & 0.1550 \\
+ourwin & internal & INT\_S20260283-T\_S7 & full & trimTSO (RLB window) & 443912 & 61.5450 & 61.2800 & 0.2650 \\
+ourwin & neg\_ctrl\_230327 & NEG23\_20220010\_S2 & full & none & 2025238 & 0.0050 & 0.0000 & 0.0050 \\
+ourwin & neg\_ctrl\_230327 & NEG23\_20220011\_S3 & full & none & 2457622 & 0.0050 & 0.0000 & 0.0050 \\
+ourwin & neg\_ctrl\_230327 & NEG23\_20220012\_S4 & full & none & 2068536 & 0.0050 & 0.0000 & 0.0050 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & none & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & trimTSO & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & x10 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & x11 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & x10\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_100sI\_sub1m & sub1m & x11\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & none & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & trimTSO & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & x10 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & x11 & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & x10\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & CTRL\_13sI\_sub1m & sub1m & x11\_RLB & 2000000 & 0.0000 & 0.0000 & 0.0000 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & none & 2000000 & 8.8150 & 7.0200 & 1.7950 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & trimTSO & 2000000 & 9.4900 & 7.6700 & 1.8200 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0300 & 0.0300 & 0.0000 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & x10 & 2000000 & 8.8150 & 7.0200 & 1.7950 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & x11 & 2000000 & 8.8150 & 7.0200 & 1.7950 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & x10\_RLB & 2000000 & 1.9300 & 0.1350 & 1.7950 \\
+RLBwin & external & EXT\_HCM107\_sub1m & sub1m & x11\_RLB & 2000000 & 0.2850 & 0.2850 & 0.0000 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & none & 2000000 & 5.3200 & 4.0700 & 1.2500 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & trimTSO & 2000000 & 6.0100 & 4.6200 & 1.3900 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & trimTSO (RLB window) & 2000000 & 0.0100 & 0.0100 & 0.0000 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & x10 & 2000000 & 5.3200 & 4.0700 & 1.2500 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & x11 & 2000000 & 5.3200 & 4.0700 & 1.2500 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & x10\_RLB & 2000000 & 1.3250 & 0.0750 & 1.2500 \\
+RLBwin & external & EXT\_HCM11\_sub1m & sub1m & x11\_RLB & 2000000 & 0.1650 & 0.1650 & 0.0000 \\
+RLBwin & external & EXT\_HCM31 & full & none & 2557808 & 9.3300 & 7.7700 & 1.5600 \\
+RLBwin & external & EXT\_HCM31 & full & trimTSO & 2457442 & 9.4850 & 7.9300 & 1.5550 \\
+RLBwin & external & EXT\_HCM31 & full & trimTSO (RLB window) & 2457442 & 0.0100 & 0.0100 & 0.0000 \\
+RLBwin & external & EXT\_HCM31 & full & trimTSO (NEB control) & 2457442 & 9.4850 & 7.9300 & 1.5550 \\
+RLBwin & external & EXT\_HCM31 & full & x10 & 2557808 & 9.3300 & 7.7700 & 1.5600 \\
+RLBwin & external & EXT\_HCM31 & full & x11 & 2557808 & 9.3300 & 7.7700 & 1.5600 \\
+RLBwin & external & EXT\_HCM31 & full & x10\_RLB & 2557808 & 1.6500 & 0.1000 & 1.5500 \\
+RLBwin & external & EXT\_HCM31 & full & x11\_RLB & 2557808 & 0.2050 & 0.1950 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & none & 245692 & 48.8600 & 48.8500 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & trimTSO & 245692 & 48.8600 & 48.8500 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & trimTSO (RLB window) & 245692 & 0.1400 & 0.1300 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & trimTSO (NEB control) & 245692 & 48.8500 & 48.8400 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & x10 & 245692 & 48.8600 & 48.8500 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & x11 & 245692 & 48.8600 & 48.8500 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & x10\_RLB & 245692 & 0.2700 & 0.2600 & 0.0100 \\
+RLBwin & external & EXT\_RVA100s & full & x11\_RLB & 245692 & 0.4900 & 0.4800 & 0.0100 \\
+RLBwin & external & EXT\_RVA13s & full & none & 252026 & 46.0400 & 46.0200 & 0.0200 \\
+RLBwin & external & EXT\_RVA13s & full & trimTSO & 252026 & 46.0400 & 46.0200 & 0.0200 \\
+RLBwin & external & EXT\_RVA13s & full & trimTSO (RLB window) & 252026 & 0.1500 & 0.1400 & 0.0100 \\
+RLBwin & external & EXT\_RVA13s & full & x10 & 252026 & 46.0400 & 46.0200 & 0.0200 \\
+RLBwin & external & EXT\_RVA13s & full & x11 & 252026 & 46.0400 & 46.0200 & 0.0200 \\
+RLBwin & external & EXT\_RVA13s & full & x10\_RLB & 252026 & 0.2800 & 0.2600 & 0.0200 \\
+RLBwin & external & EXT\_RVA13s & full & x11\_RLB & 252026 & 0.4700 & 0.4500 & 0.0200 \\
+RLBwin & internal & INT\_S20260277-N\_S1 & full & none & 622430 & 0.1100 & 0.0400 & 0.0700 \\
+RLBwin & internal & INT\_S20260277-N\_S1 & full & trimTSO & 622430 & 0.1100 & 0.0400 & 0.0700 \\
+RLBwin & internal & INT\_S20260277-N\_S1 & full & trimTSO (RLB window) & 622430 & 0.1100 & 0.0400 & 0.0700 \\
+RLBwin & internal & INT\_S20260283-T\_S7 & full & none & 443912 & 0.1900 & 0.0250 & 0.1650 \\
+RLBwin & internal & INT\_S20260283-T\_S7 & full & trimTSO & 443912 & 0.1900 & 0.0250 & 0.1650 \\
+RLBwin & internal & INT\_S20260283-T\_S7 & full & trimTSO (RLB window) & 443912 & 0.1800 & 0.0250 & 0.1550 \\
+RLBwin & neg\_ctrl\_230327 & NEG23\_20220010\_S2 & full & none & 2025238 & 0.0100 & 0.0050 & 0.0050 \\
+RLBwin & neg\_ctrl\_230327 & NEG23\_20220011\_S3 & full & none & 2457622 & 0.0050 & 0.0000 & 0.0050 \\
+RLBwin & neg\_ctrl\_230327 & NEG23\_20220012\_S4 & full & none & 2068536 & 0.0150 & 0.0100 & 0.0050 \\
+\hline
+\end{tabular}
+\end{table}
+\begin{table}[htbp]\centering
+\caption{External 3-metric ratios x10\_RLB/trimTSO and x11\_RLB/trimTSO (RLB window) and internal none/trimTSO ratios (our window). Verbatim from ext72 ratio3.tsv. Exact13 ratio summary: HCM 10.0$\times$/4.5$\times$/7.5$\times$, RVA 2.0$\times$/1.9$\times$ (direction preserved on all three metrics, 5/5 samples).}
+\label{tab:extratio}
+\small
+\begin{tabular}{lllrrrrr}
+\hline
+Window & sample & metric & trimTSO & x10\_RLB & x10\_RLB/trimTSO & x11\_RLB & x11\_RLB/trimTSO \\
+\hline
+RLBwin & EXT\_HCM31 & window\_res & 0.0100 & 1.6500 & 165.0 & 0.2050 & 20.5 \\
+RLBwin & EXT\_HCM31 & exact13 & 0.0100 & 0.1000 & 10.0 & 0.1950 & 19.5 \\
+RLBwin & EXT\_HCM31 & short1012 & 0.0000 & 1.5600 & inf & 0.0200 & inf \\
+RLBwin & EXT\_HCM31 & shortonly & 0.0000 & 1.5500 & inf & 0.0100 & inf \\
+RLBwin & EXT\_HCM107\_sub1m & window\_res & 0.0300 & 1.9300 & 64.3 & 0.2850 & 9.5 \\
+RLBwin & EXT\_HCM107\_sub1m & exact13 & 0.0300 & 0.1350 & 4.5 & 0.2850 & 9.5 \\
+RLBwin & EXT\_HCM107\_sub1m & short1012 & 0.0000 & 1.8050 & inf & 0.0150 & inf \\
+RLBwin & EXT\_HCM107\_sub1m & shortonly & 0.0000 & 1.7950 & inf & 0.0000 & inf \\
+RLBwin & EXT\_HCM11\_sub1m & window\_res & 0.0100 & 1.3250 & 132.5 & 0.1650 & 16.5 \\
+RLBwin & EXT\_HCM11\_sub1m & exact13 & 0.0100 & 0.0750 & 7.5 & 0.1650 & 16.5 \\
+RLBwin & EXT\_HCM11\_sub1m & short1012 & 0.0000 & 1.2550 & inf & 0.0100 & inf \\
+RLBwin & EXT\_HCM11\_sub1m & shortonly & 0.0000 & 1.2500 & inf & 0.0000 & inf \\
+RLBwin & EXT\_RVA100s & window\_res & 0.1400 & 0.2700 & 1.9 & 0.4900 & 3.5 \\
+RLBwin & EXT\_RVA100s & exact13 & 0.1300 & 0.2600 & 2.0 & 0.4800 & 3.7 \\
+RLBwin & EXT\_RVA100s & short1012 & 0.1000 & 0.1700 & 1.7 & 0.1700 & 1.7 \\
+RLBwin & EXT\_RVA100s & shortonly & 0.0100 & 0.0100 & 1.0 & 0.0100 & 1.0 \\
+RLBwin & EXT\_RVA13s & window\_res & 0.1500 & 0.2800 & 1.9 & 0.4700 & 3.1 \\
+RLBwin & EXT\_RVA13s & exact13 & 0.1400 & 0.2600 & 1.9 & 0.4500 & 3.2 \\
+RLBwin & EXT\_RVA13s & short1012 & 0.1000 & 0.1800 & 1.8 & 0.1700 & 1.7 \\
+RLBwin & EXT\_RVA13s & shortonly & 0.0100 & 0.0200 & 2.0 & 0.0200 & 2.0 \\
+\hline
+\multicolumn{8}{l}{\emph{internal ourwin (ext72 recompute, 2 runs) --- columns below: none / trimTSO / none-per-trimTSO}} \\
+\hline
+ourwin & INT\_S20260277-N\_S1 & window\_res & 61.8650 & 2.1250 & 29.1 &  &  \\
+ourwin & INT\_S20260277-N\_S1 & exact13 & 61.5900 & 1.9450 & 31.7 &  &  \\
+ourwin & INT\_S20260277-N\_S1 & short1012 & 32.3500 & 1.1950 & 27.1 &  &  \\
+ourwin & INT\_S20260277-N\_S1 & shortonly & 0.2750 & 0.1800 & 1.5 &  &  \\
+ourwin & INT\_S20260283-T\_S7 & window\_res & 61.5450 & 1.8250 & 33.7 &  &  \\
+ourwin & INT\_S20260283-T\_S7 & exact13 & 61.2800 & 1.6700 & 36.7 &  &  \\
+ourwin & INT\_S20260283-T\_S7 & short1012 & 32.3400 & 1.0650 & 30.4 &  &  \\
+ourwin & INT\_S20260283-T\_S7 & shortonly & 0.2650 & 0.1550 & 1.7 &  &  \\
+\hline
+\end{tabular}
+\end{table}
+\begin{table}[htbp]\centering
+\caption{Independence metadata of the external libraries (5 independent libraries, 2 nested batches 3$+$2; zero same-library replicate runs). Verbatim from ext73 independence73.tsv. CTRL libraries share a run batch with RVA but are a different kit (NEBNext, TSO-free) and are not counted as independent samples.}
+\label{tab:extindep}
+\footnotesize
+\begin{tabular}{llllllll}
+\hline
+Sample & SRR & BioProject & BioSample & platform & kit & collected & isolate/strain \\
+\hline
+EXT\_HCM31 & SRR41469199 & PRJNA1553525 & SAMN64545673 & MiSeq i100 & SMART-9N+IMAP kit & 2025-03-28 & C6 (Rhinovirus C) \\
+EXT\_HCM107 & SRR41469200 & PRJNA1553525 & SAMN64545672 & MiSeq i100 & SMART-9N+IMAP kit & 2025-07-20 & A43 (Rhinovirus A) \\
+EXT\_HCM11 & SRR41469201 & PRJNA1553525 & SAMN64545671 & MiSeq i100 & SMART-9N+IMAP kit & 2025-03-12 & A15 (Rhinovirus A) \\
+EXT\_RVA100s & SRR40853910 & PRJNA1535033 & SAMN63532388 & MinION & ONT RLB-PCR-Barcoding RT-9N & 2023-11-01 & RVA G12P[6] El Alto Bolivia stool \\
+EXT\_RVA13s & SRR40863182 & PRJNA1535033 & SAMN63532389 & MinION & ONT RLB-PCR-Barcoding RT-9N & 2023-08-16 & RVA G9P[4] Trinidad(Beni) Bolivia stool \\
+CTRL\_100sI & SRR40853911 & PRJNA1535033 & SAMN63532388 & NovaSeq X & NEBNext Ultra II(非TSO) & 2023-11-01 & 同上 \\
+CTRL\_13sI & SRR40863185 & PRJNA1535033 & SAMN63532389 & NovaSeq X & NEBNext Ultra II(非TSO) & 2023-08-16 & EXT\_RVA13s と同一便・別キットライブラリ \\
+\hline
+\end{tabular}
+\end{table}
+\begin{table}[htbp]\centering
+\caption{External over-trim bounds, read-length shift and the ONT $\approx$2$\times$ mechanism (narrative table; verbatim from ext73/74).}
+\label{tab:exttrim}
+\small
+\begin{tabular}{p{0.24\textwidth}p{0.70\textwidth}}
+\hline
+Item & Recorded value (source) \\
+\hline
+Read-length distribution & all 5 external libraries shift parallel by $-$1.4 to $-$9.8 bp (ONT $-$10 bp), consistent with adapter-stub removal; no distribution collapse; the 2 CTRL libraries are identical across none / trimTSO (RLB window) / x10\_RLB \hfill[overtrim S3/§0]\\
+Mis-cut rate, TSO-free reads & CTRL: trimTSO (RLB window) 0.0019--0.0028\% (84--127 reads per 4.4--4.5M); x10\_RLB 0.00004--0.00007\% $\Rightarrow$ essentially zero \hfill[overtrim S3.1]\\
+True mis-cut upper bound & HCM31 0.044\% (trimTSO, RLB window); RVA100s 0.19\% (residual examples all adapter-derived, $\leq$1mm/offset error fragments); 92.8--95.4\% of changed trace-free reads are legitimate 10--12 bp RLB terminal fragments \hfill[overtrim S3.2]\\
+ONT exact rate & no known true boundaries $\Rightarrow$ exact over-trim rate not directly computable (stated as a limitation); indirect checks: parallel length shift, terminal-junction retention, CTRL-level mis-firing \hfill[overtrim S3/onttrim]\\
+ONT $\approx$2$\times$ mechanism & deposited ONT reads (SRR40853910/82) are already basecaller adapter-trimmed (ligation adapters 0 at ends/internals); 5' end $=$ TSO tail 8 bp (AACATGGG) + insert; 3' end $=$ 27 bp stub (TSOR[0:27], flush 15.9\%, $\approx$74\% with noise tails). The class that separates trimTSO from x10 (short 10--12 bp / partial terminal fragments) is absent from the deposited data (shortonly: HCM 1.25--1.80\% vs RVA 0.01--0.02\%); the 27 bp stub is cut similarly by both arms (48.9\% $\to$ 0.14/0.27\%), so the ratio shrinks from 10--165$\times$ to 1.9--2.0$\times$ \hfill[onttrim conclusion 1]\\
+Untrimmed ONT fastq & does not exist in SRA (submitted files are \emph{filtered}; pair runs are Illumina NEBNext non-TSO; 2 additional SMART-9N$\times$ONT runs also pre-trimmed) \hfill[onttrim conclusion 2]\\
+\hline
+\end{tabular}
+\end{table}

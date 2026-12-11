@@ -1,0 +1,56 @@
+step	sample	sec	rc
+fastp	EXT_HCM31	64	0
+fastp	EXT_HCM11	70	0
+fastp	EXT_HCM107	79	0
+fastp	EXT_RVA13s	100	0
+fastp	EXT_RVA100s	103	0
+fastp	CTRL_13sI	129	0
+fastp	CTRL_100sI	132	0
+trim_trimTSO	CTRL_100sI	0	1
+trim_trimTSO	EXT_HCM31	0	1
+trim_trimTSO	EXT_HCM11	0	1
+trim_trimTSO	EXT_HCM107	0	1
+trim_x10	EXT_HCM31	13	0
+trim_x10	EXT_HCM11	17	0
+trim_x10	EXT_HCM107	19	0
+trim_x11	EXT_HCM31	13	0
+trim_E	EXT_HCM31	0	1
+trim_trimTSO	EXT_RVA100s	0	1
+trim_E	EXT_RVA100s	0	1
+trim_x10	EXT_RVA100s	4	0
+trim_x11	EXT_HCM11	15	0
+trim_E	EXT_HCM11	0	1
+trim_trimTSO	CTRL_13sI	0	1
+trim_x11	EXT_RVA100s	3	0
+trim_x11	EXT_HCM107	19	0
+trim_x10	CTRL_100sI	38	0
+trim_E	EXT_HCM107	0	1
+trim_x10	CTRL_13sI	22	0
+trim_x11	CTRL_100sI	20	0
+trim_E	CTRL_100sI	0	1
+trim_trimTSO	EXT_RVA13s	0	1
+trim_E	EXT_RVA13s	0	1
+trim_x10	EXT_RVA13s	3	0
+trim_x11	EXT_RVA13s	2	0
+trim_x11	CTRL_13sI	19	0
+trim_E	CTRL_13sI	0	1
+trim_trimTSO (RLB window)	EXT_RVA100s	2	0
+trim_trimTSO (RLB window)	EXT_RVA13s	2	0
+trim_trimTSO (NEB control)	EXT_RVA100s	2	0
+trim_trimTSO (RLB window)	CTRL_100sI	56	0
+trim_trimTSO	CTRL_100sI	61	0
+trim_trimTSO (RLB window)	CTRL_13sI	59	0
+trim_E	CTRL_100sI	358	0
+trim_trimTSO	EXT_RVA13s	3	0
+trim_E	EXT_RVA13s	7	0
+trim_trimTSO (RLB window)	EXT_HCM31	1228	0
+trim_trimTSO	EXT_HCM31	1314	0
+trim_trimTSO (NEB control)	EXT_HCM31	1128	0
+trim_E	EXT_HCM31	1206	0
+trim_trimTSO	EXT_RVA100s	2	0
+trim_E	EXT_RVA100s	7	0
+trim_trimTSO	CTRL_13sI	58	0
+trim_E	CTRL_13sI	354	0
+trim_trimTSO (RLB window)	EXT_HCM11	7011	0
+trim_E	EXT_HCM107	9911	0
+trim_E	EXT_HCM11	6716	0

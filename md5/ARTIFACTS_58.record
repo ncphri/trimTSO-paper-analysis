@@ -1,0 +1,36 @@
+ext58 — trimTSO 消失ペア中身検証＋単位訂正（internal evaluation record (2026-12-08) 指摘1）
+
+## 背景・再構築
+- .32 の /tmp が再起動（2026-12-08 18:03）で全消去。ext46/55 系 trim 出力・ext36/14
+  スクリプト消失。raw fastq（261014/261029Fastq）・adapters fa・ローカル存档（cpp ソース md5・
+  x10.sh・run_eb1129.py・persample_setB_wide47.tsv・setup43.sh の TSO2H2.fa verbatim）から再構築。
+- ビルド再現の記録は内部ビルド名を含むため削除（内部アーカイブに保持）。
+- fastp 再走（ext20 同一 recipe・0.23.2）: 10 サンプル fp ペア数＝ext20 記録値と全一致。
+- trimTSO×TSO2H2・x10（x10.sh md5 02349d83… 検証済）を 10 サンプル実走。全 rc=0（times58.tsv）。
+- 検証: lost(trimTSO)=963＝wide47 期待値と 10/10 一致（redacted=995・x10=135 も ext36 記録と一致）、
+  name_mismatch=0/10（1:1 順次対応）。
+- 超過ペア（trimTSO で lost かつ x10 で非 lost）= 849（lost_both=114・x10 のみ lost=21）。
+
+## 分類（classify58.py＝ext36 記録基準の再実装・lost14.py 本体消失のため）
+- 849 ペア: 入力両 mate アダプタのみ(15mer fuzzy≤3mm 被覆≥0.9) 745（87.8%）／
+  他方 mate に非アダプタ≥20bp（実挿入）97（11.4%）／その他 7。
+- trimTSO がゼロ化した mate 自体はアダプタ被覆≥0.9 が 846/849（99.6%）。非アダプタ 3 件＝目視で
+  全て変異アダプタダイマー/カイマー（自相補ステム≤18bp 混在）。
+- 実挿入 97 件は全て trimTSO 出力で mate 自体は保持（97/97）。失われるのはペアリングのみ。
+- x10 側（trimTSO がゼロ化した mate の x10 出力）: <20bp junk 258（30.4%）・変異アダプタ 585（68.9%）・
+  グレー 20-40bp 5（0.6%）・≥40bp 候補 1（42bp＝TSOF 断片タンデム連結＝concatemer・blast ゲノムヒット無し）。
+- 辺境 9 ペア 16 配列をプール AutoRef(281 配列) blastn: ヒット 1 件のみ＝N_S31 pair 355336 の
+  18-20bp 自相補ステムがインフルエンザ A(NC_007378.1) 100%/20bp（保存末端パンハンドル相当）。
+  18-20bp のみ・相棒 mate はアダプタ・x10 側もグレー 20bp。実用データ喪失とは認められない。
+- 判定: 「代償ではない」は trimTSO でも成立（実ゲノム挿入の除去 0・実挿入 mate 保持 97/97）。
+- 単位訂正: lost% は run_eb1129 定義 100×lostペア/総ペア ＝ %。中央値 trimTSO 0.031987 vs x10 0.001476、
+  中央値差 +0.025701 ＝ 「0.032pp vs 0.0015pp／+0.0257pp」は「0.032% vs 0.0015%／+0.0257%」が正しい。
+
+## 一覧
+- scripts/: lost58_extract.py・classify58.py・mkq58.py・x10.sh・run_eb1129.py
+- bin/: 開発ビルド系のため削除（内部アーカイブに保持）
+- fa/TSO2H2.fa（setup43 verbatim）・fp_in/（fp 10×2）・out_real/（trimTSO_R1/R2×10・x10_R1/R2×10・ts）
+- out/: lost58_counts.tsv・lost58_excess_detail.tsv（849）・lost58_class_summary.tsv・
+  lost58_classified_detail.tsv・x10fate58_summary.tsv・realinsert58_candidates.fa・
+  edge58_queries.fa・edge58_blast.tsv
+- baseline_pre/post.md5（永続参照 21 ファイル・diff 0 行・err 0 バイト）・logs/（全 rc）・times58.tsv（全 rc=0）

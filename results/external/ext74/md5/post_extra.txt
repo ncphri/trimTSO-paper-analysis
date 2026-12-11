@@ -1,0 +1,11 @@
+work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz: OK
+work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz: OK
+work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz: OK
+work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz: OK
+work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz: OK
+work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz: OK
+work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz: OK
+work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz: OK
+work/ext70/bin/trimTSO: OK
+work/ext70/fa/TSO2H2_paperRLB.fa: OK
+work/ext72/scripts/run_eb1129_paper_dec.py: OK

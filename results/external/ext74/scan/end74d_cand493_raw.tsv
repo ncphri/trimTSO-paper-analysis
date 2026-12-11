@@ -1,0 +1,14 @@
+# end74d label=d_cand493_raw file=raw/SRR41463493.fastq
+n_reads	47581
+rlb_tail0	1424
+rlb_tail1_3	2787
+rlb_tail4_10	4922
+rlb_tail11_30	2407
+rlb_deep	2054
+rlb_head0	12
+rlb_head1_3	20
+rlb_head4plus	13562
+ont5p_flush	14
+ont3p_flush	0
+ont5p_anywhere	1
+ont3p_anywhere	0

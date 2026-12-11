@@ -1,0 +1,7 @@
+sample	mate	n_noTSO	changed	dropped	category	count
+EXT_HCM31	R1	1180409	31871	0	changed:endmatch_10bp_3p	326
+EXT_HCM31	R1	1180409	31871	0	changed:endmatch_10bp_5p	445
+EXT_HCM31	R1	1180409	31871	0	changed:endmatch_11bp_3p	1
+EXT_HCM31	R1	1180409	31871	0	changed:endmatch_12bp_3p	17945
+EXT_HCM31	R1	1180409	31871	0	changed:endmatch_12bp_5p	61
+EXT_HCM31	R1	1180409	31871	0	changed:no_endmatch_10_12	13093

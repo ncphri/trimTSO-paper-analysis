@@ -1,0 +1,14 @@
+# end74 label=trim_EXT_HCM107_trimTSO (RLB window)_R1 file=work/ext70/out/EXT_HCM107_trimTSO (RLB window)_R1.fastq.gz
+n_reads	1332947
+len_lt13	14
+len_lt50	9853
+len_lt100	427054
+any13_reads	55
+end_reads	0
+int_reads	55
+end_reads_k14plus	0
+int_reads_k14plus	48
+khist_end_13to36	0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	7:0:0:1:2:2:7:2:2:12:0:2:1:4:3:1:0:4:1:0:1:0:1:2
+occ_end_total	0
+occ_int_total	55

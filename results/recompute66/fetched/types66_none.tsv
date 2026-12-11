@@ -1,0 +1,10 @@
+type	col	n	pct_res13	pct_all
+A_p5_prediv	p5_prediv	609486	34.19	19.93
+B_p5_suf	p5_suf	215356	12.08	7.04
+D5_full	p5_full	435125	24.41	14.23
+D3_full	p3_full	163452	9.17	5.35
+C_suf_p3_suf	p3_suf	228159	12.80	7.46
+C_pre_p3_pre	p3_pre	50172	2.81	1.64
+C_sufdiv	p3_sufdiv	60987	3.42	1.99
+TOTAL	res13	1782557	100.00	58.29
+TOTAL	all_reads	3057998		

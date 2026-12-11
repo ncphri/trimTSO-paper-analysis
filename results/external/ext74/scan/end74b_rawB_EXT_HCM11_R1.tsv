@@ -1,0 +1,10 @@
+# end74b label=rawB_EXT_HCM11_R1 file=work/ext70/raw/SRR41469201_1.fastq
+n_reads	1646283
+any13_reads	72347
+term_reads	70665
+int_reads	1858
+both_reads	176
+term_reads_k14plus	29962
+int_reads_k14plus	1355
+khist_term_13to36	40703:1872:13404:290:2892:1851:411:1192:234:191:2761:222:893:169:212:1593:15:1556:16:53:128:2:4:1
+khist_int_13to36	503:188:76:186:51:69:187:39:97:37:44:89:40:83:12:81:7:10:4:6:20:1:2:26

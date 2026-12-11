@@ -1,0 +1,11 @@
+62 old (12+Undet, S13 excluded): ntot=29507262 nres=327 A(p5_prediv)=0 C_suf(p3_suf)=0 p5_full=0 p5_suf=1 B(p3_full)=0 C_pre(p3_pre)=2 C_sufdiv(p3_sufdiv)=22 at_5p=1 at_3p=24
+   p3_sufdiv: 22 (0.75/million)
+   p3_pre: 2 (0.07/million)
+  62 S13 partial row: {'ntot': 2239717, 'nres': 34, 'p5_prediv': 0, 'p3_suf': 0, 'p3_sufdiv': 2}
+64 S13 rerun (max salvage): ntot=2239717 nres=34 A(p5_prediv)=0 C_suf(p3_suf)=0 p5_full=0 p5_suf=0 B(p3_full)=0 C_pre(p3_pre)=0 C_sufdiv(p3_sufdiv)=2 at_5p=0 at_3p=2
+   p3_sufdiv: 2 (0.89/million)
+UPDATED (13+Undet incl. max-salvage S13): ntot=31746979 nres=361 A(p5_prediv)=0 C_suf(p3_suf)=0 p5_full=0 p5_suf=1 B(p3_full)=0 C_pre(p3_pre)=2 C_sufdiv(p3_sufdiv)=24 at_5p=1 at_3p=26
+   p3_sufdiv: 24 (0.76/million)
+   p3_pre: 2 (0.06/million)
+missing_R1_unrecoverable=188211  share_of_updated_group=0.59%
+sensitivity: if ALL missing were A-type -> A rate=5893.5/million vs REAL12 170102/million (ratio 1/29)

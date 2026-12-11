@@ -1,0 +1,15 @@
+total 12906832
+drwxrwxr-x  2 ngsuser ngsuser       4096 Dec  9 20:55 .
+drwxrwxr-x 12 ngsuser ngsuser       4096 Dec  9 20:58 ..
+-rw-rw-r--  1 ngsuser ngsuser  268993666 Dec  9 20:49 SRR40853910.fastq
+-rw-rw-r--  1 ngsuser ngsuser 2128778432 Dec  9 20:54 SRR40853911_1.fastq
+-rw-rw-r--  1 ngsuser ngsuser 2128778432 Dec  9 20:54 SRR40853911_2.fastq
+-rw-rw-r--  1 ngsuser ngsuser  361205362 Dec  9 20:50 SRR40863182.fastq
+-rw-rw-r--  1 ngsuser ngsuser 2057576946 Dec  9 20:58 SRR40863185_1.fastq
+-rw-rw-r--  1 ngsuser ngsuser 2057576946 Dec  9 20:58 SRR40863185_2.fastq
+-rw-rw-r--  1 ngsuser ngsuser  610418824 Dec  9 20:44 SRR41469199_1.fastq
+-rw-rw-r--  1 ngsuser ngsuser  611906056 Dec  9 20:44 SRR41469199_2.fastq
+-rw-rw-r--  1 ngsuser ngsuser  827489214 Dec  9 20:46 SRR41469200_1.fastq
+-rw-rw-r--  1 ngsuser ngsuser  830575226 Dec  9 20:46 SRR41469200_2.fastq
+-rw-rw-r--  1 ngsuser ngsuser  665536078 Dec  9 20:49 SRR41469201_1.fastq
+-rw-rw-r--  1 ngsuser ngsuser  667669556 Dec  9 20:49 SRR41469201_2.fastq

@@ -1,0 +1,45 @@
+ext76 — 解析スクリプト・結果の永続化（internal evaluation record (2026-12-10) §5 必須）
+
+## 収録元と追加分（すべて新規・既存ファイルは不変）
+- results/external/ext70/ ＝ 231 ファイル ≒6.3MB（.32:work/ext70・>20MB 除く）
+  配列判定: scan/end70*_{a,b,b2,c}*.tsv・scan/decision70.tsv・fa/TSO2.fa 584d5443…＋fa/TSO2H2.fa 6a62d40c…
+  ＋fa/TSO2H2_paperNEB.fa 2b6fd524…＋fa/TSO2H2_paperRLB.fa 5df1aa80…（論文 2 配列）
+  採点: score/eb1129_*（16 本）＋arms_present.tsv・out/posclass/pc70_*（30 本）・intern/score 4 本
+  scripts 30 本・logs・times_{dl,run70,intern70}.tsv・raw_md5.txt/raw_listing.txt/out_md5.txt（md5 provenance）
+- results/external/ext71/ ＝ 34 ファイル ≒208KB（公平比較・x10_RLB/x11_RLB 実走）
+  score/comparison9.tsv（56 行・reframe 後 8 arm 表）・score/ratio71.tsv・eb71129_*_new.tsv 14 本・merge71.py・
+  scripts/drv71.sh・drv71_score.sh・times_run71.tsv・md5/（70 基準 pre/post 含む）
+- results/external/ext72/ ＝ 51 ファイル ≒244KB（3 指標統一）
+  metrics3.tsv・ratio3.tsv・scripts/run_eb1129_dec.py・run_eb1129_paper_dec.py（dec 版）mkdec72.py・agg72.py・
+  xcheck72.py・score/dec_* 24 本・work/{dec,orig,vneg}_{our,rlb}.tsv・xcheck_res13.txt（260 行突合全一致）
+- results/external/ext73/ ＝ 87 ファイル ≒1.3MB（過剰トリム＋独立性）
+  len/len73_all.tsv・cut/cut73_all.tsv＋fuzzy_*・work/diag_*（分類＋exemplars）・independence73.tsv・
+  project_counts.tsv・dropped_names.txt・scripts/{run73.sh,pair73.py,fuzzy73.py,diag73.py}・md5/pre_post_7011
+- results/external/ext74/ ＝ 186 ファイル ≒4.6MB（ONT 機構）
+  scan/end74*/end74b*/end74d*.tsv（スキャン 50 出力系）・score/{end74b_summary,ont_candidates74,
+  endfrag_from70c}.tsv・score74/・score74b/・scripts 11 本・work/meta/（SMART-9N×ONT 261 run 表化 metadata・
+  ont_ids.txt・ont_sm9n*・ena_*・trace_*）・fp_in74/・times_run74{,b}.tsv・md5/（70/71/72/73 基準 pre/post）
+- results/recompute66/ ＝ 18 ファイル ≒112KB（ローカル存档 ~/.hermes/cache/scratch/ext66・.32 側は消滅済み）
+  **reproduction_table66.md**（除去前 vs 除去後 並列 1 表＝3 検定とも結論維持）＋fetched/ 8 tsv
+  （wide66・narrowed_primary66・types66_none・arms_terminal66・k2_classified66・resid66_summary・
+  names_consistency66・posclass66）＋scripts 8 本＋ARTIFACTS.txt
+- results/recompute65/ ＝ 6 ファイル ≒32KB（除去工程 scripts 5 本＋ARTIFACTS.txt・同 scratch 由来）
+- internal evaluation records = 44 files (retained in the internal archive;
+  removed from this public archive on 2026-12-11; one record was the
+  2026-12-10 metric-unification update: §6.3 policy confirmed + naming fixes.)
+- md5/ARTIFACTS_76.record・md5/collected_manifest_20261210_additions.txt・
+  md5/collected_manifest_20261210_full.txt・PERSIST_20261210.md
+
+## 除外（正直記録・.32 側は読み取りのみ）
+- >20MB 大容量 ≒30.8GB: ext70 133 ファイル ≒24.6GB（SRA raw fastq＝公開データ再取得可）、
+  ext71 56 ファイル ≒5.1GB・ext74 14 ファイル ≒1.1GB（trim 出力 fastq.gz＝.32:/tmp のみ・消失リスク継続）、
+  ext73 hcm31_names_pair.txt 49MB
+- bin/ = run wrapper scripts only (tool binaries live in the tool repository;
+  internal development-build md5 records are kept in the internal archive.)
+- ext75（pairfix）＝ 収録時点で .32:work/ext75 存在せず＝完了成果物なし＝未収録（並走完了後に別収録）
+- ext68 ＝ .32 消滅済み（数値は internal evaluation record (2026-12-09) で担保）
+
+## 検証
+- 既存 136 ファイル（collected_manifest_20261209.txt）＝ 収録作業前後で md5sum -c 全一致（不変確認）
+- 追加分マニフェスト＋全体マニフェスト＝ md5sum -c ALL_OK（実測値は internal evaluation record (2026-12-10)）
+- rsync 5 ディレクトリ exit code 0・失敗ファイルなし

@@ -1,0 +1,15 @@
+sample	mate	n_noTSO	changed	dropped	category	count
+EXT_HCM31	R1	1180409	63861	48060	changed:endmatch_10bp_3p	8774
+EXT_HCM31	R1	1180409	63861	48060	changed:endmatch_10bp_5p	10531
+EXT_HCM31	R1	1180409	63861	48060	changed:endmatch_11bp_3p	340
+EXT_HCM31	R1	1180409	63861	48060	changed:endmatch_11bp_5p	287
+EXT_HCM31	R1	1180409	63861	48060	changed:endmatch_12bp_3p	17898
+EXT_HCM31	R1	1180409	63861	48060	changed:endmatch_12bp_5p	21416
+EXT_HCM31	R1	1180409	63861	48060	changed:no_endmatch_10_12	4615
+EXT_HCM31	R1	1180409	63861	48060	dropped:endmatch_10bp_3p	23
+EXT_HCM31	R1	1180409	63861	48060	dropped:endmatch_10bp_5p	314
+EXT_HCM31	R1	1180409	63861	48060	dropped:endmatch_11bp_3p	14
+EXT_HCM31	R1	1180409	63861	48060	dropped:endmatch_11bp_5p	10
+EXT_HCM31	R1	1180409	63861	48060	dropped:endmatch_12bp_3p	48
+EXT_HCM31	R1	1180409	63861	48060	dropped:endmatch_12bp_5p	859
+EXT_HCM31	R1	1180409	63861	48060	dropped:no_endmatch_10_12	46792

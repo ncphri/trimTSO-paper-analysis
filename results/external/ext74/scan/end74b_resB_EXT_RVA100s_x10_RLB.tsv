@@ -1,0 +1,10 @@
+# end74b label=resB_EXT_RVA100s_x10_RLB file=work/ext71/out/EXT_RVA100s_x10_RLB_R1.fastq.gz
+n_reads	122846
+any13_reads	316
+term_reads	40
+int_reads	276
+both_reads	0
+term_reads_k14plus	13
+int_reads_k14plus	262
+khist_term_13to36	27:6:0:1:2:0:0:1:0:2:0:0:0:1:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	14:2:5:1:7:8:5:19:29:7:10:3:9:25:3:1:0:1:0:1:3:5:1:117

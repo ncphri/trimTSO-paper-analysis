@@ -1,0 +1,9 @@
+step	sample	sec	rc
+fastp	SRR41463482	11	0
+fastp	SRR41463493	14	0
+trim_x10_RLB	SRR41463482	0	0
+trim_x10_RLB	SRR41463493	0	0
+trim_trimTSO (RLB window)	SRR41463482	0	0
+trim_trimTSO (RLB window)	SRR41463493	0	0
+score74	SRR41463493	0	0
+score74	SRR41463482	0	0

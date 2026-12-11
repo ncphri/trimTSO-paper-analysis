@@ -1,0 +1,9 @@
+# sample=SRR41463482
+sample	arm	mate	n	zero	res13%	exact13%	short1012%	shortonly%	s5_k4%	s3_k4%	s5m_k4%	s3m_k4%	s5_hist	s3_hist
+SRR41463482	none	R1	0	0	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0:0:0:0:0:0:0:0:0:0:0:0:0	0:0:0:0:0:0:0:0:0:0:0:0:0
+SRR41463482	none	R2	0	0	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0:0:0:0:0:0:0:0:0:0:0:0:0	0:0:0:0:0:0:0:0:0:0:0:0:0
+SRR41463482	trimTSO (RLB window)	MISSING	[Errno 2] No such file or directory: 'out74/SRR41463482_trimTSO (RLB window)_R1.fastq.gz'
+SRR41463482	x10_RLB	R1	0	0	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0:0:0:0:0:0:0:0:0:0:0:0:0	0:0:0:0:0:0:0:0:0:0:0:0:0
+SRR41463482	x10_RLB	R2	0	0	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0:0:0:0:0:0:0:0:0:0:0:0:0	0:0:0:0:0:0:0:0:0:0:0:0:0
+LOST	SRR41463482	trimTSO (RLB window)	MISSING
+LOST	SRR41463482	x10_RLB	pairs=0	lost=0	lost%=0.000

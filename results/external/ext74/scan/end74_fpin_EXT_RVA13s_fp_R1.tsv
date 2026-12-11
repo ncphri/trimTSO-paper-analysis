@@ -1,0 +1,14 @@
+# end74 label=fpin_EXT_RVA13s_fp_R1 file=work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+n_reads	126013
+len_lt13	0
+len_lt50	0
+len_lt100	678
+any13_reads	56474
+end_reads	10673
+int_reads	45847
+end_reads_k14plus	5
+int_reads_k14plus	45811
+khist_end_13to36	10668:0:0:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:4
+khist_int_13to36	42:5877:6732:8092:16466:6047:1768:398:83:33:13:33:41:56:10:11:2:2:3:4:3:11:6:313
+occ_end_total	10673
+occ_int_total	46046

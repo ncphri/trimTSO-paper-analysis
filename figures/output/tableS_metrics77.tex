@@ -1,0 +1,28 @@
+% 補足 S7 = 内部 3 指標統一表（生成: figures/tableS_metrics77_gen.py）
+% 転記元 = paperdata/group77.tsv（ext77 群集計・read 加重 wavg）
+%        + internal evaluation record (2026-12-10) §1（群ラベル・RLB 窓注記）§2（突合 17/17）
+\begin{table}[htbp]
+\centering
+\caption{Internal three-metric unified re-aggregation (ext77; read-weighted, both mates; window-residual\,/\,exact13\,/\,shortonly in \%). Our-window rows are the group aggregates; RLB-window rows are identical across all arms because the internal libraries contain no RLB sequence (scoring-window cross-check, not a comparison).}
+\label{tab:metrics77}
+\small
+\begin{tabular}{lllll}
+\hline
+Group & none & trimTSO & x10 & x11 \\
+\hline
+\multicolumn{5}{l}{\textbf{Our window (TSO of the internal libraries)}}\\
+Original 10 ($n=10$, 1{,}544{,}794 reads) & 57.3528 / 57.2741 / 0.0787 & 0.2123 / 0.1896 / 0.0227 & 1.8078 / 1.7416 / 0.0662 & 3.4067 / 3.3638 / 0.0429 \\
+Set B ($n=10$, 7{,}075{,}006 reads) & 51.9055 / 51.8128 / 0.0927 & 0.1551 / 0.1208 / 0.0343 & 1.1935 / 1.1124 / 0.0811 & 3.4776 / 3.4233 / 0.0543 \\
+Never-used 3 ($n=3$, 2{,}102{,}378 reads) & 57.2167 / 57.1342 / 0.0826 & 0.1504 / 0.1341 / 0.0164 & 1.3474 / 1.2785 / 0.0689 & 2.8713 / 2.8311 / 0.0401 \\
+Negative controls 3 (fastp arm, 6{,}578 reads) & 0.0000 / 0.0000 / 0.0000 & 0.0000 / 0.0000 / 0.0000 & 0.0000 / 0.0000 / 0.0000 & 0.0000 / 0.0000 / 0.0000 \\
+\hline
+\multicolumn{5}{l}{\textbf{RLB window (paper RLB 38\,bp sequence; internal libraries carry no RLB adapter)}}\\
+Original 10 & 0.0939 / 0.0172 / 0.0767 & 0.0939 / 0.0172 / 0.0767 & 0.0939 / 0.0172 / 0.0767 & 0.0939 / 0.0172 / 0.0767 \\
+Set B & 0.0566 / 0.0163 / 0.0403 & 0.0566 / 0.0163 / 0.0403 & 0.0566 / 0.0163 / 0.0403 & 0.0566 / 0.0163 / 0.0403 \\
+Never-used 3 & 0.0509 / 0.0000 / 0.0509 & 0.0509 / 0.0000 / 0.0509 & 0.0509 / 0.0000 / 0.0509 & 0.0509 / 0.0000 / 0.0509 \\
+Negative controls 3 & 0.0000 / 0.0000 / 0.0000 & 0.0000 / 0.0000 / 0.0000 & 0.0000 / 0.0000 / 0.0000 & 0.0000 / 0.0000 / 0.0000 \\
+\hline
+\end{tabular}
+\par
+\footnotesize Cross-check against the frozen old-definition master table (window-residual\% $\equiv$ former res13\%): 17/17 checked cells match, maximum relative difference $1.63\%$ (reaggr \S2). The trimTSO-vs-x10 group-weighted ratio is $7.7$--$9.0\times$ on window-residual\% and $9.2$--$9.5\times$ on exact13\% (reaggr \S1).
+\end{table}

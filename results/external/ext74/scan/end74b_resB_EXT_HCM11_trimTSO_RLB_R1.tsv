@@ -1,0 +1,10 @@
+# end74b label=resB_EXT_HCM11_trimTSO (RLB window)_R1 file=work/ext70/out/EXT_HCM11_trimTSO (RLB window)_R1.fastq.gz
+n_reads	1075985
+any13_reads	100
+term_reads	0
+int_reads	100
+both_reads	0
+term_reads_k14plus	0
+int_reads_k14plus	66
+khist_term_13to36	0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	34:11:5:9:3:8:11:6:2:2:5:0:0:1:0:2:0:0:0:0:1:0:0:0

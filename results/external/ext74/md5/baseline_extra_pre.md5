@@ -1,0 +1,11 @@
+10151bf97032e940c3e4674b859c5961  work/ext70/fp_in/CTRL_100sI_fp_R1.fastq.gz
+9c82776511ecf652e4ba6ab9629269de  work/ext70/fp_in/CTRL_13sI_fp_R1.fastq.gz
+9f20531ffa1867889b3b7ad38d841324  work/ext70/fp_in/EXT_HCM107_fp_R1.fastq.gz
+b3c7bf7517f29b6eca8620954d7bc6e2  work/ext70/fp_in/EXT_HCM11_fp_R1.fastq.gz
+8251961aa2dc601c3a9f6fbbd77fa100  work/ext70/fp_in/EXT_HCM31_fp_R1.fastq.gz
+cffd04bcdcc70330de9c15473cd689a6  work/ext70/fp_in/EXT_RVA100s_fp_R1.fastq.gz
+d152b12f98b9275b82f13091bdcdebb1  work/ext70/fp_in/EXT_RVA13s_fp_R1.fastq.gz
+cddd81b289130e0aeaf1f0d02825b817  work/ext70/fp_in/EXT_HCM31_fp_R2.fastq.gz
+34bcde74d93734afc24bb7bfe168e63b  work/ext70/bin/trimTSO
+5df1aa801750de59121ae8a2d2368079  work/ext70/fa/TSO2H2_paperRLB.fa
+af7ca74e7f81bd3c597427b25cdcfc24  work/ext72/scripts/run_eb1129_paper_dec.py

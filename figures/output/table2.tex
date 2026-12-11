@@ -1,0 +1,34 @@
+% 表2 ＝ 主要検定 3 セル＋効果量（凍結仕様 eval_design_20261205.md §9・m=3・Holm）
+% 転記元 ＝ internal evaluation record (2026-12-08) §4（ext53 narrowed_primary53）＋ reproduction_table66.md 除去前列
+% 値 ＝ 除去前凍結値（ext47/53）＝ 本文公式値（2026-12-10 handoff 訂正どおり）
+% ② classified は TOST 同等性のみ＝優位主張禁止規則（§0(b)・§9）継承にゃ
+% ③ lost の読み ＝ 絶対量微小＋中身解析（消失ペアの 87.8% は両 mate アダプタのみ・
+%   実挿入 97 件は全て trimTSO 出力でリード保持 97/97・ext58）＝「代償ではない」にゃ
+\begin{table}[htbp]
+\centering
+\caption{Narrowed primary analysis (Set B, $n=10$; frozen specification, Holm family $m=3$). Values are the frozen pre-removal results (ext47/53); see Supplementary Table~\ref{tab:recompute} for the post-removal recomputation on the public-data set.}
+\label{tab:narrowed_primary}
+\small
+\begin{tabular}{lllllll}
+\hline
+Endpoint & Median (trimTSO) & Median (cutadapt x10) & Median diff. & HL estimate [95\% CI] & Holm $p$ & Interpretation \\
+\hline
+\multirow{2}{*}{Window-residual\% (res13), superiority}
+ & 0.165 & 1.2375 & $-1.055$\,pp & \multicolumn{3}{c}{10/10 samples trimTSO $<$ x10, $W=0$} \\
+ & \multicolumn{3}{c}{raw $p=0.001953$} & $-1.205$ [$-5.018$, $-0.665$] & $p=0.005859$ & significantly lower (trimTSO superior) \\
+\hline
+\multirow{2}{*}{kraken2 classified\%, equivalence (TOST, $\delta=\pm 0.1$\,pp)}
+ & 85.2863 & 85.2713 & $+0.0134$\,pp & \multicolumn{3}{c}{$p_{\mathrm{neg}}=0.00098$, $p_{\mathrm{pos}}=0.0420$} \\
+ & \multicolumn{3}{c}{TOST $p=0.0420$} & $+0.0170$ [$0.0076$, $0.4105$] & $p=0.0420$ & equivalence established (superiority not claimed) \\
+\hline
+\multirow{2}{*}{Lost-pair\%, safety}
+ & 0.0320 & 0.00148 & $+0.0257$\,\% & \multicolumn{3}{c}{10/10 samples trimTSO $>$ x10, $W=0$} \\
+ & \multicolumn{3}{c}{raw $p=0.001953$} & $+0.0407$ [$0.0065$, $0.3887$] & $p=0.005859$ & significantly more pairs lost by trimTSO (absolute amount minimal; not a trade-off) \\
+\hline
+\end{tabular}
+\vspace{2mm}
+\par
+\textbf{Sensitivity analysis (post hoc, stated as such):} per-sample log-ratio paired $t$-test on window-residual\%: geometric mean ratio 0.107 $\approx 1/9.3$, $t=-6.131$, df 9, $p=0.000173$, 95\% CI $[-3.075, -1.394]$.
+\par
+\footnotesize Exact two-sided Wilcoxon signed-rank (complete enumeration $2^{10}$); minimum attainable $p=2/2^{10}=0.001953125\leq 0.05/3=0.0166667$, so significance is attainable by design (families of $m\leq 25$ cells can reach it; the earlier 26- and 34-cell families mathematically could not --- the 20- and 23-cell families could, and primary23 in fact contained a cell significant at Holm $p=0.0469$, but neither was frozen in time). Endpoint 2 is equivalence-only by the frozen rule: superiority for trimTSO is not claimed. Endpoint 3: lost pairs are dominated by adapter-only mates ($87.8\%$ of the excess $849$ pairs are adapter-only on both mates; the $97$ pairs with true insertions are all retained as reads in the trimTSO output, $97/97$), so the loss is pairing-only, not a trade-off for data.\par\smallskip The published trimTSO build reproduces the frozen primary outputs byte-identically (development-build cross-check: 63/63 md5 MATCH, 3/3 held-out EQ; published-build re-run 12/12 streams identical).
+\end{table}

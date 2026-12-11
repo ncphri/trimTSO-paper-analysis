@@ -1,0 +1,5 @@
+sample	mate	arm	read_class	base_n	present	dropped	unchanged	shortened	lengthened	same_len_diff	changed_pct	mean_delta_len	p50_delta_len
+CTRL_100sI	R2	trimTSO (RLB window)	noTSO	4544250	4544250	0	4544125	125	0	0	0.0028	-12.94	-13
+CTRL_100sI	R2	trimTSO (RLB window)	TSO	2	2	0	2	0	0	0	0.0	0.0	0
+CTRL_100sI	R2	x10_RLB	noTSO	4544250	4544250	0	4544248	2	0	0	0.0	-12.0	-12
+CTRL_100sI	R2	x10_RLB	TSO	2	2	0	2	0	0	0	0.0	0.0	0

@@ -1,0 +1,10 @@
+# end74b label=cand74_RLB_SRR41463493 file=raw/SRR41463493.fastq
+n_reads	47581
+any13_reads	13594
+term_reads	1436
+int_reads	12271
+both_reads	113
+term_reads_k14plus	1357
+int_reads_k14plus	11021
+khist_term_13to36	79:61:205:86:76:16:24:33:22:25:17:6:28:108:100:56:484:8:1:1:0:0:0:0
+khist_int_13to36	1250:614:438:1188:299:731:364:1401:1667:1305:1004:209:657:868:34:67:141:6:1:0:1:1:2:23

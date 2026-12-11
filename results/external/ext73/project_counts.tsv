@@ -1,0 +1,2 @@
+PRJNA1553525(SRP751009)	SRA_runs=3	BioSamples=3(内訳= HCM-31/107/11・全ラン使用)	runs_per_sample=1
+PRJNA1535033(SRP740105)	SRA_runs=8	BioSamples=4(100s/13s/242s/267s)	runs_per_sample=2(ONT RLB + Illumina NEBNext)	今回使用=100s/13s の ONT 2ラン＋Illumina CTRL 2ラン

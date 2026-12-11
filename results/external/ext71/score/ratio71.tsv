@@ -1,0 +1,14 @@
+sample	basis	metric	none	trimTSO (RLB window)	x10_RLB	x11_RLB	trimTSO/x10_RLB	trimTSO/x11_RLB	x11_RLB/x10_RLB
+EXT_HCM31	full	res13%_RLBwin_R1	9.46	0.01	1.76	0.22	1/176	1/22	0.125
+EXT_HCM31	full	res13%_RLBwin_R2	9.20	0.01	1.55	0.20	1/155	1/20	0.129
+EXT_HCM107	sub1m	res13%_RLBwin_R1	8.69	0.03	1.88	0.29	1/63	1/10	0.154
+EXT_HCM107	sub1m	res13%_RLBwin_R2	8.94	0.03	1.98	0.28	1/66	1/9	0.141
+EXT_HCM11	sub1m	res13%_RLBwin_R1	5.34	0.01	1.32	0.17	1/132	1/17	0.129
+EXT_HCM11	sub1m	res13%_RLBwin_R2	5.31	0.01	1.32	0.16	1/132	1/16	0.121
+EXT_RVA100s	full	res13%_RLBwin_R1	48.86	0.13	0.27	0.49	1/2.1	1/3.8	1.81
+EXT_RVA13s	full	res13%_RLBwin_R1	46.03	0.15	0.28	0.47	1/1.9	1/3.1	1.68
+CTRL_100sI	sub1m	res13%_RLBwin_R1	0.00	0.00	0.00	0.00	-/-	-/-	-/-
+CTRL_13sI	sub1m	res13%_RLBwin_R1	0.00	0.00	0.00	0.00	-/-	-/-	-/-
+EXT_HCM31	full	posclass_nres13_R1	48372	128	1074	2277	1/8.4	1/17.8	2.12
+EXT_HCM31	full	posclass_nres13_R2	55855	132	1006	2218	1/7.6	1/16.8	2.20
+EXT_RVA100s	full	posclass_nres13_R1	59935	139	293	568	1/2.1	1/4.1	1.94

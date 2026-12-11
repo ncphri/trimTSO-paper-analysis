@@ -1,0 +1,3 @@
+work/ext72/metrics3.tsv: OK
+work/ext72/ratio3.tsv: OK
+work/ext73/independence73.tsv: OK

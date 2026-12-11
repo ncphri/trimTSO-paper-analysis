@@ -1,0 +1,14 @@
+# end74 label=raw_EXT_RVA13s file=work/ext70/raw/SRR40863182.fastq
+n_reads	233829
+len_lt13	0
+len_lt50	0
+len_lt100	0
+any13_reads	151765
+end_reads	491
+int_reads	151277
+end_reads_k14plus	0
+int_reads_k14plus	146432
+khist_end_13to36	491:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+khist_int_13to36	4891:997:1416:6678:505:3671:645:35961:11878:2056:16837:17076:29752:2747:12883:3179:71:36:16:10:6:18:5:580
+occ_end_total	491
+occ_int_total	151914

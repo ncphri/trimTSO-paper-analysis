@@ -1,0 +1,15 @@
+S13_R1 注記文案（ext64 確定・補足資料掲載用・日本語）
+------------------------------------------------------------------
+S13_R1 はファイル破損のため 84.5%（1,025,753/1,213,964 本）のみ解析した。
+欠損 0.59% を全て対象型と仮定しても A 型率は実データの 1/29 以下で、
+陰性対照（A 型 0）に関する結論に影響はない。
+（raw 自体が回復不能破損・末尾 16MiB ゼロ埋め・最大回収 1,025,753 本・
+ 加工データでの代替は不適・同時期の他サンプルは全て既に集計済み）
+
+English draft (for supplementary):
+------------------------------------------------------------------
+Due to unrecoverable corruption of the S13_R1 raw file (trailing 16 MiB
+zero-filled), only 84.5% of its reads (1,025,753 / 1,213,964) could be
+analysed. Even if the missing 0.59% were entirely assigned to the target
+type, the type-A rate would remain below 1/29 of the real-data rate,
+leaving the negative-control conclusion (zero type-A reads) unchanged.
