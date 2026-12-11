@@ -46,7 +46,7 @@ def main():
     L.append(r"\begin{table}[htbp]")
     L.append(r"\centering")
     L.append(r"\caption{Junction-fragment types in the real data (orig10 + Set~B, 8{,}619{,}800 reads) "
-             r"and residuals per arm (verbatim from ext53).}")
+             r"and residuals per arm (verbatim from the internal evaluation record).}")
     L.append(r"\label{tab:real_types}")
     L.append(r"\small")
     # (a) prevalence
@@ -91,7 +91,7 @@ def main():
     L.append(r"\footnotesize trimTSO removes 16{,}378/16{,}378 = 100.00\% (reads kept, junction fragment only removed). "
              r"Total window-residual residual drops from 105{,}664 (x10) to 11{,}481 (trimTSO), $-89.1\%$. "
              r"Development-build arms are not tabulated (internal iterations; the published build reproduces "
-             r"the frozen outputs byte-identically on representative samples, 12/12 stream md5; the 63/63 cross-check in types S2 note, ext54/55, is a development-build lineage comparison).")
+             r"the frozen outputs byte-identically on representative samples, 12/12 stream md5; the 63/63 cross-check in the internal evaluation records is a development-build lineage comparison).")
     L.append(r"\end{table}")
     os.makedirs(OUTDIR, exist_ok=True)
     out = os.path.join(OUTDIR, "table1.tex")

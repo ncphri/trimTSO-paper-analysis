@@ -29,7 +29,7 @@ TIME_ROWS = [
     ("trimTSO / x10 (authoritative)", "1.752 overall; 3-pass mean 1.753, median 1.752; per-pass 1.827 / 1.680 / 1.752", "speed 52"),
     ("trimTSO / x10 (separate session)", "1.844 (3-pass mean 1.845, median 1.847, range 1.760--1.928)", "speedP"),
     (r"Development-lineage build (output byte-identical to the published build) / x10, same session", r"1.815 ($+3.6\%$ vs the authoritative value; same-session timing ratio 1.016$\times$ vs the trimTSO arm)", "speedP"),
-    ("pairfix (external, solo)", "HCM31 908\\,s $\\to$ 16\\,s ($\\approx$57$\\times$); HCM107 22\\,s; HCM11 18\\,s; CTRL 64\\,s $\\to$ 57\\,s (same speed)", "pairfix ext75"),
+    ("pairfix (external, solo)", "HCM31 908\\,s $\\to$ 16\\,s ($\\approx$57$\\times$); HCM107 22\\,s; HCM11 18\\,s; CTRL 64\\,s $\\to$ 57\\,s (same speed)", "published-build pairing fix"),
 ]
 # mastertable 軸5（QUAST auN・10 サンプル平均）＋ 軸2（classified% 中央値）
 ASM = [

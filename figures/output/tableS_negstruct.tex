@@ -3,7 +3,7 @@
 %        + internal evaluation record (2026-12-09) S2（S13_R1 注記文案＝ext64 確定）
 \begin{table}[htbp]
 \centering
-\caption{Negative controls, chance-match rate, locus distribution and the SMART-9N structural signature of the claimed junction types (ext62).}
+\caption{Negative controls, chance-match rate, locus distribution and the SMART-9N structural signature of the claimed junction types.}
 \label{tab:negstruct}
 \small
 \textbf{(a) Negative controls}（same classifier, none arm; per-million rates）:\\[2pt]
@@ -42,4 +42,4 @@ control: 4177-type artifact & 189/190 at a single locus & (top1 $\approx$ 100\%)
 \end{tabular}
 \par\medskip
 \textbf{(d) Structural signature}（primer25 boundary）： Type A 1,559,200 reads, 100\% start at TSOF[0] (a0$=$0); \textbf{66.7\% (1,039,577) branch exactly at 25 bp} $=$ primer25 (AAGCAGTGGTATCAACGCAGAGTAC, the SMART-9N PCR primer); mean 199 bp of genome after the branch (99.75\% $\geq$ 30 bp). C\_suf 569,225 reads: \textbf{63.3\% (360,087) end exactly at 25 bp} $=$ rc(primer25) $=$ TSOR[5:30] (GTACTCTGCGTTGATACCACTGCTT); strand 9,024/9,025 on the rc(primer25) side; mean 158 bp of genome before it (99.47\% $\geq$ 30 bp). Representative read \texttt{AAGCAGTGGTATCAACGCAGAGTAC$|$CCCTCCC\dots} $=$ primer25 + non-templated C + genome, the textbook SMART-9N template-switch structure; bwa-mapped examples MAPQ $\geq$ 50, NM $\leq$ 2.\par
-\footnotesize \textbf{S13\_R1 note (frozen wording, ext64)}: only 84.5\% (1,025,753/1,213,964 reads) of S13\_R1 were analysable due to file corruption; even assuming the missing 0.59\% are all target-type, the Type-A rate stays $\leq 1/29$ of the real-data rate, leaving the conclusion unaffected. Honest records: the negative controls are 2023 MiSeq while the real data are 2026 PaFuM (different sequencer); the top bin of every type is chrM ${\sim}$11 kb (mitochondrial cDNA enrichment); mapping rate 37--51\% (the rest is non-human, clinical metagenome).\end{table}
+\footnotesize \textbf{S13\_R1 note (frozen wording)}: only 84.5\% (1,025,753/1,213,964 reads) of S13\_R1 were analysable due to file corruption; even assuming the missing 0.59\% are all target-type, the Type-A rate stays $\leq 1/29$ of the real-data rate, leaving the conclusion unaffected. Honest records: the negative controls are 2023 MiSeq while the real data are 2026 PaFuM (different sequencer); the top bin of every type is chrM ${\sim}$11 kb (mitochondrial cDNA enrichment); mapping rate 37--51\% (the rest is non-human, clinical metagenome).\end{table}

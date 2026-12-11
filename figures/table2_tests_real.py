@@ -84,7 +84,7 @@ def build_main_table():
     L.append(r"\begin{table}[htbp]")
     L.append(r"\centering")
     L.append(r"\caption{Narrowed primary analysis (Set B, $n=10$; frozen specification, Holm family $m=3$). "
-             r"Values are the frozen pre-removal results (ext47/53); see Supplementary Table~\ref{tab:recompute} "
+             r"Values are the frozen pre-removal results of the internal evaluation record; see Supplementary Table~\ref{tab:recompute} "
              r"for the post-removal recomputation on the public-data set.}")
     L.append(r"\label{tab:narrowed_primary}")
     L.append(r"\small")
@@ -129,7 +129,7 @@ def build_suppl_table():
     L.append(r"\begin{table}[htbp]")
     L.append(r"\centering")
     L.append(r"\caption{Recomputation on the public (post-human-removal) data set "
-             r"(ext66; identical frozen test rules, Set B $n=10$). All three primary conclusions are maintained.}")
+             r"(identical frozen test rules, Set B $n=10$). All three primary conclusions are maintained.}")
     L.append(r"\label{tab:recompute}")
     L.append(r"\small")
     L.append(r"\begin{tabular}{llllll}")

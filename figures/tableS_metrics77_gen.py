@@ -56,7 +56,7 @@ def main():
     L.append(r"%        + internal evaluation record (2026-12-10) §1（群ラベル・RLB 窓注記）§2（突合 17/17）")
     L.append(r"\begin{table}[htbp]")
     L.append(r"\centering")
-    L.append(r"\caption{Internal three-metric unified re-aggregation (ext77; read-weighted, both mates; "
+    L.append(r"\caption{Internal three-metric unified re-aggregation (the internal evaluation record; read-weighted, both mates; "
              r"window-residual\,/\,exact13\,/\,shortonly in \%). Our-window rows are the group aggregates; "
              r"RLB-window rows are identical across all arms because the internal libraries contain no RLB "
              r"sequence (scoring-window cross-check, not a comparison).}")

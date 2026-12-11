@@ -17,7 +17,7 @@ def main():
     L.append(r"\begin{table}[htbp]")
     L.append(r"\centering")
     L.append(r"\caption{Negative controls, chance-match rate, locus distribution and the "
-             r"SMART-9N structural signature of the claimed junction types (ext62).}")
+             r"SMART-9N structural signature of the claimed junction types.}")
     L.append(r"\label{tab:negstruct}")
     L.append(r"\small")
     L.append(r"\textbf{(a) Negative controls}（same classifier, none arm; per-million rates）:\\[2pt]")
@@ -65,7 +65,7 @@ def main():
              r"Representative read \texttt{AAGCAGTGGTATCAACGCAGAGTAC$|$CCCTCCC\dots} $=$ primer25 + "
              r"non-templated C + genome, the textbook SMART-9N template-switch structure; bwa-mapped "
              r"examples MAPQ $\geq$ 50, NM $\leq$ 2.\par")
-    L.append(r"\footnotesize \textbf{S13\_R1 note (frozen wording, ext64)}: only 84.5\% "
+    L.append(r"\footnotesize \textbf{S13\_R1 note (frozen wording)}: only 84.5\% "
              r"(1,025,753/1,213,964 reads) of S13\_R1 were analysable due to file corruption; even "
              r"assuming the missing 0.59\% are all target-type, the Type-A rate stays $\leq 1/29$ of "
              r"the real-data rate, leaving the conclusion unaffected. Honest records: the negative "
