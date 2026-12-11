@@ -64,9 +64,9 @@ def main():
              r"only x10 O5 2.31 $<$ trimTSO 3.69 reflects that effect; k5--12 $\approx$ 0 at O5 in both "
              r"systems), hence appendix-only.\par")
     L.append(r"\textbf{Note}: x10 vs x11 change $-$O and $-$e together, so this comparison cannot "
-             r"isolate which parameter produced the difference (frozen note, paperdata S6.2). "
+             r"isolate which parameter produced the difference (frozen note). "
              r"Rows outside this table are not recorded here (per-node values exist only in "
-             r"osweep\_3axis.tsv / x11\_3axis\_combined.tsv on .32).\end{table}")
+             r"the internal 3-axis run records).\end{table}")
     os.makedirs(OUTDIR, exist_ok=True)
     out = os.path.join(OUTDIR, "tableS_osweep.tex")
     with open(out, "w") as f:

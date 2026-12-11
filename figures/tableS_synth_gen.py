@@ -86,11 +86,11 @@ def main():
     #   削除した development 版の値は internal archive（scoreuniform S3.1-S3.3/S4・group77.tsv）に verbatim 残存。
     L.append(r"\footnotesize \textbf{Claim restriction}: no improvement claim is made from the synthetic "
              r"data --- the new-criterion ordering is trimTSO (83.23) $>$ x11 (44.03) $>$ x10 (37.10) "
-             r"(paperdata S2・scoreuniform S3.3), and the synthetic pool only characterises typing "
+             r"(the internal synthetic-evaluation record), and the synthetic pool only characterises typing "
              r"accuracy and the over-trim mechanism (not an improvement claim). x11 has the best single B-type value among the cutadapt recipes "
              r"(98.37) but is far below trimTSO overall --- reading per-type alone would be misleading, "
              r"hence overall-first.\par")
-    L.append(r"\textbf{Over-trim decomposition (B-type, pair level, scoreuniform S4/paperdata S2)}: "
+    L.append(r"\textbf{Over-trim decomposition (B-type, pair level, internal evaluation record)}: "
              r"trimTSO remaining over-trims $=$ 453 $=$ indistinguishable 96 $+$ true over-trim 357; "
              r"the 357 true over-trims (deep microhomology, dist sets identical across the evaluated "
              r"settings) remain unfixed.")

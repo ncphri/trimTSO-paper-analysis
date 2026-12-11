@@ -81,8 +81,8 @@ def main():
     L.append(r"\par")
     L.append(r"\footnotesize Cross-check against the frozen old-definition master table "
              r"(window-residual\% $\equiv$ former res13\%): 17/17 checked cells match, maximum relative "
-             r"difference $1.63\%$ (reaggr \S2). The trimTSO-vs-x10 group-weighted ratio is $7.7$--$9.0\times$ on "
-r"window-residual\% and $9.2$--$9.5\times$ on exact13\% (reaggr \S1).")
+             r"difference $1.63\%$. The trimTSO-vs-x10 group-weighted ratio is $7.7$--$9.0\times$ on "
+             r"window-residual\% and $9.2$--$9.5\times$ on exact13\%.")
     L.append(r"\end{table}")
     out = os.path.join(OUTDIR, "tableS_metrics77.tex")
     with open(out, "w") as f:

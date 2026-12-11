@@ -176,25 +176,25 @@ def main():
     L.append(r"\hline")
     L.append(r"Read-length distribution & all 5 external libraries shift parallel by $-$1.4 to $-$9.8 bp "
              r"(ONT $-$10 bp), consistent with adapter-stub removal; no distribution collapse; the 2 CTRL "
-             r"libraries are identical across none / trimTSO (RLB window) / x10\_RLB \hfill[overtrim S3/§0]\\")
+             r"libraries are identical across none / trimTSO (RLB window) / x10\_RLB \\")
     L.append(r"Mis-cut rate, TSO-free reads & CTRL: trimTSO (RLB window) 0.0019--0.0028\% (84--127 reads per 4.4--4.5M); "
-             r"x10\_RLB 0.00004--0.00007\% $\Rightarrow$ essentially zero \hfill[overtrim S3.1]\\")
+             r"x10\_RLB 0.00004--0.00007\% $\Rightarrow$ essentially zero \\")
     L.append(r"True mis-cut upper bound & HCM31 0.044\% (trimTSO, RLB window); RVA100s 0.19\% (residual examples all "
              r"adapter-derived, $\leq$1mm/offset error fragments); 92.8--95.4\% of changed trace-free reads "
-             r"are legitimate 10--12 bp RLB terminal fragments \hfill[overtrim S3.2]\\")
+             r"are legitimate 10--12 bp RLB terminal fragments \\")
     L.append(r"ONT exact rate & no known true boundaries $\Rightarrow$ exact over-trim rate not directly "
              r"computable (stated as a limitation); indirect checks: parallel length shift, terminal-junction "
-             r"retention, CTRL-level mis-firing \hfill[overtrim S3/onttrim]\\")
+             r"retention, CTRL-level mis-firing \\")
     L.append(r"ONT $\approx$2$\times$ mechanism & deposited ONT reads (SRR40853910/82) are already "
              r"basecaller adapter-trimmed (ligation adapters 0 at ends/internals); 5' end $=$ TSO tail 8 bp "
              r"(AACATGGG) + insert; 3' end $=$ 27 bp stub (TSOR[0:27], flush 15.9\%, $\approx$74\% with noise "
              r"tails). The class that separates trimTSO from x10 (short 10--12 bp / partial terminal fragments) is "
              r"absent from the deposited data (shortonly: HCM 1.25--1.80\% vs RVA 0.01--0.02\%); the 27 bp stub "
              r"is cut similarly by both arms (48.9\% $\to$ 0.14/0.27\%), so the ratio shrinks from "
-             r"10--165$\times$ to 1.9--2.0$\times$ \hfill[onttrim conclusion 1]\\")
+             r"10--165$\times$ to 1.9--2.0$\times$ \\")
     L.append(r"Untrimmed ONT fastq & does not exist in SRA (submitted files are \emph{filtered}; pair runs "
              r"are Illumina NEBNext non-TSO; 2 additional SMART-9N$\times$ONT runs also pre-trimmed) "
-             r"\hfill[onttrim conclusion 2]\\")
+             r"\hfill\\")
     L.append(r"\hline")
     L.append(r"\end{tabular}")
     L.append(r"\end{table}")

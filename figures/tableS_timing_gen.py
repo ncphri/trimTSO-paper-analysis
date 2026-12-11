@@ -26,9 +26,9 @@ TIME_ROWS = [
     #   権威値 1.752・別セッション 1.844（同一計時基準）、1.815 ＝ 開発系譜ビルド（公開版と
     #   byte-identical・types S2 注・同一セッション timing 比 1.016×・summary §2.4）＝ 正直ラベル化。
     #   削除行の値は internal evaluation record (2026-12-07) §1・eval_design §5-4（internal archive）に残存。
-    ("trimTSO / x10 (authoritative)", "1.752 overall; 3-pass mean 1.753, median 1.752; per-pass 1.827 / 1.680 / 1.752", "speed 52"),
-    ("trimTSO / x10 (separate session)", "1.844 (3-pass mean 1.845, median 1.847, range 1.760--1.928)", "speedP"),
-    (r"Development-lineage build (output byte-identical to the published build) / x10, same session", r"1.815 ($+3.6\%$ vs the authoritative value; same-session timing ratio 1.016$\times$ vs the trimTSO arm)", "speedP"),
+    ("trimTSO / x10 (authoritative)", "1.752 overall; 3-pass mean 1.753, median 1.752; per-pass 1.827 / 1.680 / 1.752", "internal timing record"),
+    ("trimTSO / x10 (separate session)", "1.844 (3-pass mean 1.845, median 1.847, range 1.760--1.928)", "internal timing record"),
+    (r"Development-lineage build (output byte-identical to the published build) / x10, same session", r"1.815 ($+3.6\%$ vs the authoritative value; same-session timing ratio 1.016$\times$ vs the trimTSO arm)", "internal timing record"),
     ("pairfix (external, solo)", "HCM31 908\\,s $\\to$ 16\\,s ($\\approx$57$\\times$); HCM107 22\\,s; HCM11 18\\,s; CTRL 64\\,s $\\to$ 57\\,s (same speed)", "published-build pairing fix"),
 ]
 # mastertable 軸5（QUAST auN・10 サンプル平均）＋ 軸2（classified% 中央値）
@@ -78,7 +78,7 @@ def main():
     L.append(r"\begin{table}[htbp]")
     L.append(r"\centering")
     L.append(r"\caption{Downstream one-liners per arm (Set B, medians / 10-sample means): kraken2 "
-             r"classified\% and megahit$+$QUAST auN. Verbatim from mastertable (axis 2, axis 5).}")
+             r"classified\% and megahit$+$QUAST auN. Verbatim from the internal master comparison record (axis 2, axis 5).}")
     L.append(r"\label{tab:timingdown}")
     L.append(r"\small")
     L.append(r"\begin{tabular}{lrrr}")

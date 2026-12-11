@@ -16,9 +16,9 @@
 \hline
 Measurement & Recorded value & Source \\
 \hline
-trimTSO / x10 (authoritative) & 1.752 overall; 3-pass mean 1.753, median 1.752; per-pass 1.827 / 1.680 / 1.752 & speed 52 \\
-trimTSO / x10 (separate session) & 1.844 (3-pass mean 1.845, median 1.847, range 1.760--1.928) & speedP \\
-Development-lineage build (output byte-identical to the published build) / x10, same session & 1.815 ($+3.6\%$ vs the authoritative value; same-session timing ratio 1.016$\times$ vs the trimTSO arm) & speedP \\
+trimTSO / x10 (authoritative) & 1.752 overall; 3-pass mean 1.753, median 1.752; per-pass 1.827 / 1.680 / 1.752 & internal timing record \\
+trimTSO / x10 (separate session) & 1.844 (3-pass mean 1.845, median 1.847, range 1.760--1.928) & internal timing record \\
+Development-lineage build (output byte-identical to the published build) / x10, same session & 1.815 ($+3.6\%$ vs the authoritative value; same-session timing ratio 1.016$\times$ vs the trimTSO arm) & internal timing record \\
 pairfix (external, solo) & HCM31 908\,s $\to$ 16\,s ($\approx$57$\times$); HCM107 22\,s; HCM11 18\,s; CTRL 64\,s $\to$ 57\,s (same speed) & published-build pairing fix \\
 \hline
 \end{tabular}
@@ -26,7 +26,7 @@ pairfix (external, solo) & HCM31 908\,s $\to$ 16\,s ($\approx$57$\times$); HCM10
 \footnotesize Headline claim: trimTSO is ${\sim}$1.75--1.84$\times$ slower than x10 (handoff: ``約 1.75〜1.84 倍''), i.e.\ a small overhead for $-$89.1\% residual; the pairfix version additionally removes a quadratic fallback path (908\,s $\to$ 16\,s on HCM31).\end{table}
 \begin{table}[htbp]
 \centering
-\caption{Downstream one-liners per arm (Set B, medians / 10-sample means): kraken2 classified\% and megahit$+$QUAST auN. Verbatim from mastertable (axis 2, axis 5).}
+\caption{Downstream one-liners per arm (Set B, medians / 10-sample means): kraken2 classified\% and megahit$+$QUAST auN. Verbatim from the internal master comparison record (axis 2, axis 5).}
 \label{tab:timingdown}
 \small
 \begin{tabular}{lrrr}
